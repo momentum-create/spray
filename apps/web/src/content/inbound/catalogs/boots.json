@@ -5,7 +5,7 @@
     "title": "Boots",
     "titleJa": "ブーツ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct297/",
-    "totalProducts": 51
+    "totalProducts": 50
   },
   "brands": [
     {
@@ -24,37 +24,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct318/",
-      "productCount": 24
-    },
-    {
-      "slug": "deeluxe",
-      "name": "DEELUXE",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct319/",
-      "productCount": 8
-    },
-    {
-      "slug": "vans",
-      "name": "VANS",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct333/",
-      "productCount": 2
-    },
-    {
-      "slug": "flux",
-      "name": "FLUX",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct317/",
-      "productCount": 6
-    },
-    {
-      "slug": "k2",
-      "name": "K2",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct316/",
-      "productCount": 5
-    },
-    {
-      "slug": "burton",
-      "name": "BURTON",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct318/",
-      "productCount": 24
+      "productCount": 23
     },
     {
       "slug": "deeluxe",
@@ -455,15 +425,6 @@
       "name": "【BURTON】 バートン 【Swath BOA】 スワス BOA 25-26 メンズ 男性用 BOOTS ブーツ SNOWBOARD スノーボード",
       "priceJpy": 48400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003166/ct297/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.942Z"
-    },
-    {
-      "slug": "boots-000000003174",
-      "makeshopId": "000000003174",
-      "brandSlug": "burton",
-      "name": "【BURTON】 バートン 【Moto BOA】 モト BOA ワイド Black 25-26 メンズ 男性用 BOOTS ブーツ SNOWBOARD スノーボード",
-      "priceJpy": 28160,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003174/ct297/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.942Z"
     },
     {
@@ -1103,5 +1064,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-28T22:39:10.508Z"
+  "syncedAt": "2026-11-28T23:20:33.001Z"
 }

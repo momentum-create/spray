@@ -10,6 +10,24 @@
   "brands": [],
   "products": [
     {
+      "slug": "spray-original-000000004422",
+      "makeshopId": "000000004422",
+      "brandSlug": "spray",
+      "name": "【SPRAY別注】FIELDEARTH Q158 SPRAY 30TH ANNIVERSARY MODEL 2026-2027 【30周年記念モデル】フィールドアース / バックカントリー / スノーボード",
+      "priceJpy": 108900,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004422/ct271/page1/order/",
+      "updatedAt": "2026-10-04T20:51:00.014Z"
+    },
+    {
+      "slug": "spray-original-000000004620",
+      "makeshopId": "000000004620",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×等高線ロゴ④】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004620/ct271/page1/order/",
+      "updatedAt": "2026-11-13T23:13:21.076Z"
+    },
+    {
       "slug": "spray-original-000000004619",
       "makeshopId": "000000004619",
       "brandSlug": "owl-spray",
@@ -26,15 +44,6 @@
       "priceJpy": 27500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004618/ct271/page1/order/",
       "updatedAt": "2026-11-13T23:13:21.076Z"
-    },
-    {
-      "slug": "spray-original-000000004422",
-      "makeshopId": "000000004422",
-      "brandSlug": "spray",
-      "name": "【SPRAY別注】FIELDEARTH Q158 SPRAY 30TH ANNIVERSARY MODEL 2026-2027 【30周年記念モデル】フィールドアース / バックカントリー / スノーボード",
-      "priceJpy": 108900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004422/ct271/page1/order/",
-      "updatedAt": "2026-10-04T20:51:00.014Z"
     },
     {
       "slug": "spray-original-000000004421",
@@ -62,15 +71,6 @@
       "priceJpy": 1980,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004123/ct271/page1/order/",
       "updatedAt": "2026-07-12T19:01:30.037Z"
-    },
-    {
-      "slug": "spray-original-000000004620",
-      "makeshopId": "000000004620",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×等高線ロゴ④】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004620/ct271/page1/order/",
-      "updatedAt": "2026-11-13T23:13:21.076Z"
     },
     {
       "slug": "spray-original-000000004124",
@@ -1310,5 +1310,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-28T22:38:58.683Z"
+  "syncedAt": "2026-11-28T23:20:26.241Z"
 }

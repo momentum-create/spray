@@ -137,6 +137,15 @@
   ],
   "products": [
     {
+      "slug": "binding-000000002935",
+      "makeshopId": "000000002935",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【ST 2nd Board Kit 】 セカンドボードキット 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 13200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002935/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
       "slug": "binding-000000002823",
       "makeshopId": "000000002823",
       "brandSlug": "spark-r-d",
@@ -189,15 +198,6 @@
       "priceJpy": 3960,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004702/ct296/page1/order/",
       "updatedAt": "2026-11-21T22:45:01.275Z"
-    },
-    {
-      "slug": "binding-000000002935",
-      "makeshopId": "000000002935",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【ST 2nd Board Kit 】 セカンドボードキット 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 13200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002935/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
       "slug": "binding-000000002927",
@@ -2353,5 +2353,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-28T22:39:10.506Z"
+  "syncedAt": "2026-11-28T23:20:32.024Z"
 }

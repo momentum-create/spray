@@ -563,6 +563,24 @@
   ],
   "products": [
     {
+      "slug": "snowboard-000000004422",
+      "makeshopId": "000000004422",
+      "brandSlug": "spray",
+      "name": "【SPRAY別注】FIELDEARTH Q158 SPRAY 30TH ANNIVERSARY MODEL 2026-2027 【30周年記念モデル】フィールドアース / バックカントリー / スノーボード",
+      "priceJpy": 108900,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004422/I61077/page1/order/",
+      "updatedAt": "2026-10-04T20:51:02.963Z"
+    },
+    {
+      "slug": "snowboard-000000004607",
+      "makeshopId": "000000004607",
+      "brandSlug": "korua-shapes",
+      "name": "【KORUA SHAPES】コルアシェイプス 【OTTO BRUSHED】オット ブラッシュド 2026-2027 MODEL スノーボード カービング バックカントリー",
+      "priceJpy": 101200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004607/I61077/page1/order/",
+      "updatedAt": "2026-11-28T23:20:29.951Z"
+    },
+    {
       "slug": "snowboard-000000004724",
       "makeshopId": "000000004724",
       "brandSlug": "burton",
@@ -669,15 +687,6 @@
       "priceJpy": 143000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004720/I61077/page1/order/",
       "updatedAt": "2026-11-27T01:28:26.726Z"
-    },
-    {
-      "slug": "snowboard-000000004422",
-      "makeshopId": "000000004422",
-      "brandSlug": "spray",
-      "name": "【SPRAY別注】FIELDEARTH Q158 SPRAY 30TH ANNIVERSARY MODEL 2026-2027 【30周年記念モデル】フィールドアース / バックカントリー / スノーボード",
-      "priceJpy": 108900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004422/I61077/page1/order/",
-      "updatedAt": "2026-10-04T20:51:02.963Z"
     },
     {
       "slug": "snowboard-000000004421",
@@ -839,15 +848,6 @@
       "name": "【KORUA SHAPES】コルアシェイプス 【QUILL SPLIT】 クィル スプリット 2026-2027 MODEL スノーボード スプリットボード バックカントリー",
       "priceJpy": 181500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004609/I61077/page1/order/",
-      "updatedAt": "2026-11-12T23:11:39.836Z"
-    },
-    {
-      "slug": "snowboard-000000004607",
-      "makeshopId": "000000004607",
-      "brandSlug": "korua-shapes",
-      "name": "【KORUA SHAPES】コルアシェイプス 【OTTO】オット 2026-2027 MODEL スノーボード カービング バックカントリー",
-      "priceJpy": 101200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004607/I61077/page1/order/",
       "updatedAt": "2026-11-12T23:11:39.836Z"
     },
     {
@@ -3760,5 +3760,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-28T22:39:09.721Z"
+  "syncedAt": "2026-11-28T23:20:29.951Z"
 }
