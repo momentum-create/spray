@@ -893,15 +893,6 @@
       "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
-      "slug": "binding-000000003078",
-      "makeshopId": "000000003078",
-      "brandSlug": "karakoram",
-      "name": "【KARAKORAM】 カラコラム 【AIRPOD ANKLE STRAP】 エアポッド・アンクルストラップ バックカントリー スノーボード ソリッドボード スプリットボード",
-      "priceJpy": 19250,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003078/ct296/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.487Z"
-    },
-    {
       "slug": "binding-000000003020",
       "makeshopId": "000000003020",
       "brandSlug": "burton",
@@ -971,6 +962,15 @@
       "name": "【KARAKORAM】 カラコラム 【Split30 Binding Hardware】 スプリット30 バインディングハードウェア バックカントリー スノーボード ソリッドボード スプリットボード",
       "priceJpy": 1980,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003086/ct296/page1/order/",
+      "updatedAt": "2026-05-29T06:08:22.487Z"
+    },
+    {
+      "slug": "binding-000000003078",
+      "makeshopId": "000000003078",
+      "brandSlug": "karakoram",
+      "name": "【KARAKORAM】 カラコラム 【AIRPOD ANKLE STRAP】 エアポッド・アンクルストラップ バックカントリー スノーボード ソリッドボード スプリットボード",
+      "priceJpy": 19250,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003078/ct296/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
@@ -2353,5 +2353,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-28T23:20:32.024Z"
+  "syncedAt": "2026-11-29T23:40:46.650Z"
 }

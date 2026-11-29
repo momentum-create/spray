@@ -5,7 +5,7 @@
     "title": "Wear",
     "titleJa": "ウェア",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct298/",
-    "totalProducts": 56
+    "totalProducts": 55
   },
   "brands": [
     {
@@ -18,7 +18,7 @@
       "slug": "patagonia",
       "name": "Patagonia",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct324/",
-      "productCount": 12
+      "productCount": 11
     },
     {
       "slug": "burton",
@@ -60,7 +60,7 @@
       "slug": "patagonia",
       "name": "Patagonia",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct324/",
-      "productCount": 12
+      "productCount": 11
     },
     {
       "slug": "burton",
@@ -560,15 +560,6 @@
       "name": "【BURTON】 バートン 【Kid's Hillslope Jacket】 キッズ ヒルスロープ ジャケット 25-26 スノーボード ウェア 子供用",
       "priceJpy": 23100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003241/ct298/page1/order/",
-      "updatedAt": "2026-05-29T06:08:23.356Z"
-    },
-    {
-      "slug": "wear-000000002646",
-      "makeshopId": "000000002646",
-      "brandSlug": "patagonia",
-      "name": "パタゴニア 【patagonia】 ウィメンズ・ストーム・シフト・パンツ 【Women's Storm Shift Pants】 31780",
-      "priceJpy": 44880,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002646/ct298/page1/order/",
       "updatedAt": "2026-05-29T06:08:23.356Z"
     },
     {
@@ -1218,5 +1209,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-28T23:20:34.435Z"
+  "syncedAt": "2026-11-29T23:40:49.269Z"
 }

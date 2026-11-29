@@ -10,6 +10,33 @@
   "brands": [],
   "products": [
     {
+      "slug": "wax-maintenance-000000004124",
+      "makeshopId": "000000004124",
+      "brandSlug": "slab-spray",
+      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：M】カーボンス クレーパー サイズ：M ワックス / WAX / メンテナンス",
+      "priceJpy": 1980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004124/ct357/page1/order/",
+      "updatedAt": "2026-07-12T19:01:37.852Z"
+    },
+    {
+      "slug": "wax-maintenance-000000003199",
+      "makeshopId": "000000003199",
+      "brandSlug": "coslabo-wax",
+      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE TOP HF 100ml】リキッド ザ トップ / 液体 / メンテナンス",
+      "priceJpy": 6820,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003199/ct357/page1/order/",
+      "updatedAt": "2026-11-15T22:27:44.216Z"
+    },
+    {
+      "slug": "wax-maintenance-000000003196",
+      "makeshopId": "000000003196",
+      "brandSlug": "coslabo-wax",
+      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE BASE 100ml】リキッド ザ ベース / 液体 / メンテナンス",
+      "priceJpy": 3300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003196/ct357/page1/order/",
+      "updatedAt": "2026-11-15T22:27:44.216Z"
+    },
+    {
       "slug": "wax-maintenance-000000004315",
       "makeshopId": "000000004315",
       "brandSlug": "slab",
@@ -17,6 +44,15 @@
       "priceJpy": 14850,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004315/ct357/page1/order/",
       "updatedAt": "2026-08-30T20:31:53.595Z"
+    },
+    {
+      "slug": "wax-maintenance-000000004122",
+      "makeshopId": "000000004122",
+      "brandSlug": "slab",
+      "name": "【SLAB】エスラボ 【REBRU #28】レブラ28 ブラシ / ワックス / WAX / メンテナンス",
+      "priceJpy": 13200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004122/ct357/page1/order/",
+      "updatedAt": "2026-07-12T19:01:37.852Z"
     },
     {
       "slug": "wax-maintenance-000000003198",
@@ -37,15 +73,6 @@
       "updatedAt": "2026-10-23T20:58:05.660Z"
     },
     {
-      "slug": "wax-maintenance-000000003196",
-      "makeshopId": "000000003196",
-      "brandSlug": "coslabo-wax",
-      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE BASE 100ml】リキッド ザ ベース / 液体 / メンテナンス",
-      "priceJpy": 3300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003196/ct357/page1/order/",
-      "updatedAt": "2026-11-15T22:27:44.216Z"
-    },
-    {
       "slug": "wax-maintenance-000000003202",
       "makeshopId": "000000003202",
       "brandSlug": "coslabo-wax",
@@ -64,24 +91,6 @@
       "updatedAt": "2026-07-12T19:01:37.852Z"
     },
     {
-      "slug": "wax-maintenance-000000004124",
-      "makeshopId": "000000004124",
-      "brandSlug": "slab-spray",
-      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：M】カーボンス クレーパー サイズ：M ワックス / WAX / メンテナンス",
-      "priceJpy": 1980,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004124/ct357/page1/order/",
-      "updatedAt": "2026-07-12T19:01:37.852Z"
-    },
-    {
-      "slug": "wax-maintenance-000000004122",
-      "makeshopId": "000000004122",
-      "brandSlug": "slab",
-      "name": "【SLAB】エスラボ 【REBRU #28】レブラ28 ブラシ / ワックス / WAX / メンテナンス",
-      "priceJpy": 13200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004122/ct357/page1/order/",
-      "updatedAt": "2026-07-12T19:01:37.852Z"
-    },
-    {
       "slug": "wax-maintenance-000000003201",
       "makeshopId": "000000003201",
       "brandSlug": "coslabo-wax",
@@ -89,15 +98,6 @@
       "priceJpy": 4620,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003201/ct357/page1/order/",
       "updatedAt": "2026-05-29T06:08:25.388Z"
-    },
-    {
-      "slug": "wax-maintenance-000000003199",
-      "makeshopId": "000000003199",
-      "brandSlug": "coslabo-wax",
-      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE TOP HF 100ml】リキッド ザ トップ / 液体 / メンテナンス",
-      "priceJpy": 6820,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003199/ct357/page1/order/",
-      "updatedAt": "2026-11-15T22:27:44.216Z"
     },
     {
       "slug": "wax-maintenance-000000003197",
@@ -154,15 +154,6 @@
       "updatedAt": "2026-10-08T22:52:01.044Z"
     },
     {
-      "slug": "wax-maintenance-000000002485",
-      "makeshopId": "000000002485",
-      "brandSlug": "",
-      "name": "STORM 【ストーム】 アパレルケアキット 洗剤 クリーニング 撥水 ウェア",
-      "priceJpy": 3080,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002485/ct357/page1/order/",
-      "updatedAt": "2026-05-29T06:08:25.388Z"
-    },
-    {
       "slug": "wax-maintenance-000000003539",
       "makeshopId": "000000003539",
       "brandSlug": "kossymix",
@@ -187,6 +178,15 @@
       "name": "【Fieldearth】フィールドアース 【LIQUID TOP WAX】リキッド トップ ワックス 液体WAX スノーボード スキー",
       "priceJpy": 6050,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003236/ct357/page1/order/",
+      "updatedAt": "2026-05-29T06:08:25.388Z"
+    },
+    {
+      "slug": "wax-maintenance-000000002485",
+      "makeshopId": "000000002485",
+      "brandSlug": "",
+      "name": "STORM 【ストーム】 アパレルケアキット 洗剤 クリーニング 撥水 ウェア",
+      "priceJpy": 3080,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002485/ct357/page1/order/",
       "updatedAt": "2026-05-29T06:08:25.388Z"
     }
   ],
@@ -363,5 +363,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-28T23:20:40.801Z"
+  "syncedAt": "2026-11-29T23:40:56.318Z"
 }

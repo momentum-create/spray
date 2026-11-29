@@ -5,7 +5,7 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 160
+    "totalProducts": 163
   },
   "brands": [
     {
@@ -114,7 +114,7 @@
       "slug": "secca",
       "name": "SECCA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct309/",
-      "productCount": 0
+      "productCount": 3
     },
     {
       "slug": "salomon",
@@ -252,7 +252,7 @@
       "slug": "secca",
       "name": "SECCA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct309/",
-      "productCount": 0
+      "productCount": 3
     },
     {
       "slug": "salomon",
@@ -390,7 +390,7 @@
       "slug": "secca",
       "name": "SECCA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct309/",
-      "productCount": 0
+      "productCount": 3
     },
     {
       "slug": "salomon",
@@ -528,7 +528,7 @@
       "slug": "secca",
       "name": "SECCA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct309/",
-      "productCount": 0
+      "productCount": 3
     },
     {
       "slug": "salomon",
@@ -562,6 +562,42 @@
     }
   ],
   "products": [
+    {
+      "slug": "snowboard-000000003808",
+      "makeshopId": "000000003808",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【BABY MANTARAY 148】ベビーマンタレイ 148cm 2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 158400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003808/I61077/page1/order/",
+      "updatedAt": "2026-08-03T19:26:37.868Z"
+    },
+    {
+      "slug": "snowboard-000000004726",
+      "makeshopId": "000000004726",
+      "brandSlug": "secca",
+      "name": "【SECCA】セッカ 【RHYTHM 149】リズム 149cm スノーボード / レディース / バックカントリー",
+      "priceJpy": 130900,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004726/I61077/page1/order/",
+      "updatedAt": "2026-11-29T23:40:43.998Z"
+    },
+    {
+      "slug": "snowboard-000000004727",
+      "makeshopId": "000000004727",
+      "brandSlug": "secca",
+      "name": "【SECCA】セッカ 【FANTASTIC 150】ファンタスティック 150cm スノーボード / レディース / バックカントリー",
+      "priceJpy": 126500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004727/I61077/page1/order/",
+      "updatedAt": "2026-11-29T23:40:43.998Z"
+    },
+    {
+      "slug": "snowboard-000000004725",
+      "makeshopId": "000000004725",
+      "brandSlug": "secca",
+      "name": "【SECCA】セッカ 【EMERALD 154】エメラルド 154cm スノーボード / レディース / バックカントリー",
+      "priceJpy": 133100,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004725/I61077/page1/order/",
+      "updatedAt": "2026-11-29T23:40:43.998Z"
+    },
     {
       "slug": "snowboard-000000004422",
       "makeshopId": "000000004422",
@@ -1668,15 +1704,6 @@
       "priceJpy": 134200,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004339/I61077/page1/order/",
       "updatedAt": "2026-09-04T20:15:14.175Z"
-    },
-    {
-      "slug": "snowboard-000000003808",
-      "makeshopId": "000000003808",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【BABY MANTARAY 148】ベビーマンタレイ 148cm 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 158400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003808/I61077/page1/order/",
-      "updatedAt": "2026-08-03T19:26:37.868Z"
     },
     {
       "slug": "snowboard-000000004300",
@@ -3760,5 +3787,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-28T23:20:29.951Z"
+  "syncedAt": "2026-11-29T23:40:43.998Z"
 }
