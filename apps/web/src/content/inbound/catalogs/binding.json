@@ -137,6 +137,24 @@
   ],
   "products": [
     {
+      "slug": "binding-000000002927",
+      "makeshopId": "000000002927",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【SPARK POCKET TOOL】 スパークポケットツール バインディング スノーボード スプリットボード",
+      "priceJpy": 3300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002927/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
+      "slug": "binding-000000002994",
+      "makeshopId": "000000002994",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【ST Bracket Kit】 ST ブラケット キット バインディング 26-27 スノーボード スプリットボード",
+      "priceJpy": 9350,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002994/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
       "slug": "binding-000000002935",
       "makeshopId": "000000002935",
       "brandSlug": "spark-r-d",
@@ -200,15 +218,6 @@
       "updatedAt": "2026-11-21T22:45:01.275Z"
     },
     {
-      "slug": "binding-000000002927",
-      "makeshopId": "000000002927",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【SPARK POCKET TOOL】 スパークポケットツール バインディング スノーボード スプリットボード",
-      "priceJpy": 3300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002927/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
       "slug": "binding-000000003091",
       "makeshopId": "000000003091",
       "brandSlug": "karakoram",
@@ -251,15 +260,6 @@
       "name": "【SPARK R&D】 スパーク 【PRO Backcountry Kit】 プロ バックカントリーキット 26-27 バインディング スノーボード スプリットボード",
       "priceJpy": 11000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004511/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
-      "slug": "binding-000000002994",
-      "makeshopId": "000000002994",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【ST Bracket Kit】 ST ブラケット キット バインディング 26-27 スノーボード スプリットボード",
-      "priceJpy": 9350,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002994/ct296/page1/order/",
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
@@ -2353,5 +2353,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-29T23:40:46.650Z"
+  "syncedAt": "2026-12-01T08:18:37.787Z"
 }

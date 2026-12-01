@@ -5,10 +5,19 @@
     "title": "Layering & Inner",
     "titleJa": "レイヤリング・インナー",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct302/",
-    "totalProducts": 43
+    "totalProducts": 44
   },
   "brands": [],
   "products": [
+    {
+      "slug": "layering-000000004471",
+      "makeshopId": "000000004471",
+      "brandSlug": "mont-bell",
+      "name": "【mont-bell】モンベル 【Superior Down Pants Women's】 スペリオダウンパンツ ウィメンズ #1101472 / ウィメンズ / 女性用 / パッカブル / アウトドア / 登山",
+      "priceJpy": 16700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004471/ct302/page1/order/",
+      "updatedAt": "2026-12-01T08:18:48.080Z"
+    },
     {
       "slug": "layering-000000004626",
       "makeshopId": "000000004626",
@@ -906,5 +915,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-29T23:40:57.290Z"
+  "syncedAt": "2026-12-01T08:18:48.080Z"
 }

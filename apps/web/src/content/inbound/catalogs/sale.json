@@ -5,7 +5,7 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 220
+    "totalProducts": 219
   },
   "brands": [],
   "products": [
@@ -592,15 +592,6 @@
       "name": "【G-SHOCK】 Gショック GA-V01-2AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
       "priceJpy": 17160,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003441/I61093/page1/order/",
-      "updatedAt": "2026-07-16T19:05:56.319Z"
-    },
-    {
-      "slug": "sale-000000003531",
-      "makeshopId": "000000003531",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMD-B300SC-7JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 14080,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003531/I61093/page1/order/",
       "updatedAt": "2026-07-16T19:05:56.319Z"
     },
     {
@@ -5921,5 +5912,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-29T23:41:15.844Z"
+  "syncedAt": "2026-12-01T08:19:07.998Z"
 }

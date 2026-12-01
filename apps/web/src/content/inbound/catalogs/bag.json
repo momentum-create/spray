@@ -5,10 +5,37 @@
     "title": "Bags",
     "titleJa": "バッグ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61075/",
-    "totalProducts": 35
+    "totalProducts": 38
   },
   "brands": [],
   "products": [
+    {
+      "slug": "bag-000000002864",
+      "makeshopId": "000000002864",
+      "brandSlug": "ebs",
+      "name": "エビス【eb's】 ボウハウス【BOW-HOUSE】 アクションカメラ バッグ",
+      "priceJpy": 6600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002864/I61075/page1/order/",
+      "updatedAt": "2026-12-01T08:18:52.590Z"
+    },
+    {
+      "slug": "bag-000000004325",
+      "makeshopId": "000000004325",
+      "brandSlug": "ebs",
+      "name": "【eb's】エビス 【BOOTS TOTE】ブーツトート スノーボード / バックカントリー / バッグ / 2026/2027",
+      "priceJpy": 8580,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004325/I61075/page1/order/",
+      "updatedAt": "2026-12-01T08:18:52.590Z"
+    },
+    {
+      "slug": "bag-000000004324",
+      "makeshopId": "000000004324",
+      "brandSlug": "ebs",
+      "name": "【eb's】エビス 【ARLOW BAG】アーローバッグ スノーボード / バックカントリー / バッグ / 2026/2027",
+      "priceJpy": 8360,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004324/I61075/page1/order/",
+      "updatedAt": "2026-12-01T08:18:52.590Z"
+    },
     {
       "slug": "bag-000000003472",
       "makeshopId": "000000003472",
@@ -751,5 +778,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-29T23:41:01.151Z"
+  "syncedAt": "2026-12-01T08:18:52.590Z"
 }

@@ -5,10 +5,19 @@
     "title": "Backpacks",
     "titleJa": "バックパック",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct300/",
-    "totalProducts": 17
+    "totalProducts": 18
   },
   "brands": [],
   "products": [
+    {
+      "slug": "backpack-000000004730",
+      "makeshopId": "000000004730",
+      "brandSlug": "spray",
+      "name": "【SPRAY別注】RAIN OR SHINE ”SPRAY 30TH ANNIVERSARY MODEL” SC PACK 13L【30周年記念モデル】バックパック / バックカントリー",
+      "priceJpy": 28600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004730/ct300/page1/order/",
+      "updatedAt": "2026-12-01T08:18:44.352Z"
+    },
     {
       "slug": "backpack-000000003029",
       "makeshopId": "000000003029",
@@ -372,5 +381,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-29T23:40:53.093Z"
+  "syncedAt": "2026-12-01T08:18:44.352Z"
 }

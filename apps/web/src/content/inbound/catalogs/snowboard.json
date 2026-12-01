@@ -563,6 +563,15 @@
   ],
   "products": [
     {
+      "slug": "snowboard-000000003719",
+      "makeshopId": "000000003719",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【SPOON FISH 146 】スプーンフィッシュ 146cm 2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 136400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003719/I61077/page1/order/",
+      "updatedAt": "2026-09-19T20:00:54.969Z"
+    },
+    {
       "slug": "snowboard-000000003808",
       "makeshopId": "000000003808",
       "brandSlug": "gentemstick",
@@ -650,15 +659,6 @@
       "name": "【FIELD EARTH】フィールド アース 【F4】2026-2027MODEL スノーボード バックカントリー カービング",
       "priceJpy": 99000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003863/I61077/page1/order/",
-      "updatedAt": "2026-11-27T01:28:26.726Z"
-    },
-    {
-      "slug": "snowboard-000000003864",
-      "makeshopId": "000000003864",
-      "brandSlug": "field-earth",
-      "name": "【FIELD EARTH】フィールド アース 【F5】2026-2027MODEL スノーボード バックカントリー カービング",
-      "priceJpy": 99000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003864/I61077/page1/order/",
       "updatedAt": "2026-11-27T01:28:26.726Z"
     },
     {
@@ -1526,15 +1526,6 @@
       "updatedAt": "2026-09-19T20:00:54.969Z"
     },
     {
-      "slug": "snowboard-000000003719",
-      "makeshopId": "000000003719",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【SPOON FISH 146 】スプーンフィッシュ 146cm 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 136400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003719/I61077/page1/order/",
-      "updatedAt": "2026-09-19T20:00:54.969Z"
-    },
-    {
       "slug": "snowboard-000000003789",
       "makeshopId": "000000003789",
       "brandSlug": "gentemstick",
@@ -2019,6 +2010,15 @@
       "priceJpy": 94050,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002689/I61077/page1/order/",
       "updatedAt": "2026-05-29T06:08:21.317Z"
+    },
+    {
+      "slug": "snowboard-000000003864",
+      "makeshopId": "000000003864",
+      "brandSlug": "field-earth",
+      "name": "【FIELD EARTH】フィールド アース 【F5】2026-2027MODEL スノーボード バックカントリー カービング",
+      "priceJpy": 99000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003864/I61077/page1/order/",
+      "updatedAt": "2026-11-27T01:28:26.726Z"
     },
     {
       "slug": "snowboard-000000004719",
@@ -3787,5 +3787,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-29T23:40:43.998Z"
+  "syncedAt": "2026-12-01T08:18:35.656Z"
 }

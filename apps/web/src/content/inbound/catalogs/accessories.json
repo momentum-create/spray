@@ -5,7 +5,7 @@
     "title": "Accessories",
     "titleJa": "小物・アクセサリー他",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61079/",
-    "totalProducts": 136
+    "totalProducts": 137
   },
   "brands": [
     {
@@ -29,6 +29,15 @@
   ],
   "products": [
     {
+      "slug": "accessories-000000002864",
+      "makeshopId": "000000002864",
+      "brandSlug": "ebs",
+      "name": "エビス【eb's】 ボウハウス【BOW-HOUSE】 アクションカメラ バッグ",
+      "priceJpy": 6600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002864/I61079/page1/order/",
+      "updatedAt": "2026-12-01T08:19:03.277Z"
+    },
+    {
       "slug": "accessories-000000003401",
       "makeshopId": "000000003401",
       "brandSlug": "uchiko",
@@ -38,13 +47,22 @@
       "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
-      "slug": "accessories-000000004690",
-      "makeshopId": "000000004690",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【Skin wax】スキンワックス バックカントリー スプリットボードスキン",
+      "slug": "accessories-000000001900",
+      "makeshopId": "000000001900",
+      "brandSlug": "dumbo",
+      "name": "SPRAY Original AINU Logo Cutting Sticker カッティングステッカー",
+      "priceJpy": 770,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001900/I61079/page1/order/",
+      "updatedAt": "2026-12-01T08:19:03.277Z"
+    },
+    {
+      "slug": "accessories-000000004254",
+      "makeshopId": "000000004254",
+      "brandSlug": "dumbo",
+      "name": "SPRAY Original BC Logo ワッペン（マジックテープタイプ）/ パッチ",
       "priceJpy": 1100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004690/I61079/page1/order/",
-      "updatedAt": "2026-11-18T00:30:39.000Z"
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004254/I61079/page1/order/",
+      "updatedAt": "2026-12-01T08:19:03.277Z"
     },
     {
       "slug": "accessories-000000004689",
@@ -53,6 +71,15 @@
       "name": "【contour】コンツァー 【Cleaning spray】クリーニングスプレー バックカントリー スプリットボードスキン",
       "priceJpy": 4840,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004689/I61079/page1/order/",
+      "updatedAt": "2026-11-18T00:30:39.000Z"
+    },
+    {
+      "slug": "accessories-000000004690",
+      "makeshopId": "000000004690",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【Skin wax】スキンワックス バックカントリー スプリットボードスキン",
+      "priceJpy": 1100,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004690/I61079/page1/order/",
       "updatedAt": "2026-11-18T00:30:39.000Z"
     },
     {
@@ -477,24 +504,6 @@
       "priceJpy": 1430,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004223/I61079/page1/order/",
       "updatedAt": "2026-09-13T20:18:51.587Z"
-    },
-    {
-      "slug": "accessories-000000001900",
-      "makeshopId": "000000001900",
-      "brandSlug": "dumbo",
-      "name": "SPRAY Original AINU Logo Cutting Sticker ステッカー",
-      "priceJpy": 770,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001900/I61079/page1/order/",
-      "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000004254",
-      "makeshopId": "000000004254",
-      "brandSlug": "dumbo",
-      "name": "SPRAY Original BC Logo ワッペン（マジックテープタイプ）",
-      "priceJpy": 1100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004254/I61079/page1/order/",
-      "updatedAt": "2026-08-06T23:56:03.323Z"
     },
     {
       "slug": "accessories-000000002335",
@@ -2616,5 +2625,5 @@
       ]
     }
   },
-  "syncedAt": "2026-11-29T23:41:10.720Z"
+  "syncedAt": "2026-12-01T08:19:03.277Z"
 }
