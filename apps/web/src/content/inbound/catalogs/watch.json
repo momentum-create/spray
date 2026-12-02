@@ -5,20 +5,20 @@
     "title": "Watches",
     "titleJa": "時計",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61066/",
-    "totalProducts": 140
+    "totalProducts": 142
   },
   "brands": [
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 108
+      "productCount": 109
     },
     {
       "slug": "baby-g",
       "name": "Baby-G",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61084/",
-      "productCount": 7
+      "productCount": 8
     },
     {
       "slug": "pro-trek",
@@ -42,13 +42,13 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 108
+      "productCount": 109
     },
     {
       "slug": "baby-g",
       "name": "Baby-G",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61084/",
-      "productCount": 7
+      "productCount": 8
     },
     {
       "slug": "pro-trek",
@@ -72,13 +72,13 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 108
+      "productCount": 109
     },
     {
       "slug": "baby-g",
       "name": "Baby-G",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61084/",
-      "productCount": 7
+      "productCount": 8
     },
     {
       "slug": "pro-trek",
@@ -100,6 +100,24 @@
     }
   ],
   "products": [
+    {
+      "slug": "watch-000000004746",
+      "makeshopId": "000000004746",
+      "brandSlug": "baby-g",
+      "name": "【BABY-G】BABY-G＋PLUS ベビーG BGD-10KPM-7JR 【CASIO】 カシオ ベビージー 「Baby Molly」コラボレーションモデル レディース 腕時計 国内正規品",
+      "priceJpy": 16500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004746/I61066/page1/order/",
+      "updatedAt": "2026-12-02T14:53:25.117Z"
+    },
+    {
+      "slug": "watch-000000004744",
+      "makeshopId": "000000004744",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック DWE-5600MTM-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
+      "priceJpy": 28050,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004744/I61066/page1/order/",
+      "updatedAt": "2026-12-02T14:53:25.117Z"
+    },
     {
       "slug": "watch-000000004743",
       "makeshopId": "000000004743",
@@ -4213,5 +4231,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-01T08:18:55.294Z"
+  "syncedAt": "2026-12-02T14:53:25.117Z"
 }
