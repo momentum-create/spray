@@ -5,7 +5,7 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 163
+    "totalProducts": 162
   },
   "brands": [
     {
@@ -18,7 +18,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 34
+      "productCount": 33
     },
     {
       "slug": "tj-brand",
@@ -156,7 +156,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 34
+      "productCount": 33
     },
     {
       "slug": "tj-brand",
@@ -294,7 +294,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 34
+      "productCount": 33
     },
     {
       "slug": "tj-brand",
@@ -432,7 +432,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 34
+      "productCount": 33
     },
     {
       "slug": "tj-brand",
@@ -2010,15 +2010,6 @@
       "priceJpy": 94050,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002689/I61077/page1/order/",
       "updatedAt": "2026-05-29T06:08:21.317Z"
-    },
-    {
-      "slug": "snowboard-000000003864",
-      "makeshopId": "000000003864",
-      "brandSlug": "field-earth",
-      "name": "【FIELD EARTH】フィールド アース 【F5】2026-2027MODEL スノーボード バックカントリー カービング",
-      "priceJpy": 99000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003864/I61077/page1/order/",
-      "updatedAt": "2026-11-27T01:28:26.726Z"
     },
     {
       "slug": "snowboard-000000004719",
@@ -3787,5 +3778,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-02T14:53:03.042Z"
+  "syncedAt": "2026-12-03T19:18:24.663Z"
 }

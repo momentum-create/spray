@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "wax-maintenance-000000003200",
+      "makeshopId": "000000003200",
+      "brandSlug": "coslabo-wax",
+      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE SUMI 100ml】リキッド ザ スミ / 液体 / メンテナンス",
+      "priceJpy": 4400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003200/ct357/page1/order/",
+      "updatedAt": "2026-11-15T22:27:44.216Z"
+    },
+    {
       "slug": "wax-maintenance-000000004315",
       "makeshopId": "000000004315",
       "brandSlug": "slab",
@@ -107,15 +116,6 @@
       "priceJpy": 3300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003197/ct357/page1/order/",
       "updatedAt": "2026-05-29T06:08:25.388Z"
-    },
-    {
-      "slug": "wax-maintenance-000000003200",
-      "makeshopId": "000000003200",
-      "brandSlug": "coslabo-wax",
-      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE SUMI 100ml】リキッド ザ スミ / 液体 / メンテナンス",
-      "priceJpy": 4400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003200/ct357/page1/order/",
-      "updatedAt": "2026-11-15T22:27:44.216Z"
     },
     {
       "slug": "wax-maintenance-000000002417",
@@ -363,5 +363,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-02T14:53:16.732Z"
+  "syncedAt": "2026-12-03T19:18:35.648Z"
 }

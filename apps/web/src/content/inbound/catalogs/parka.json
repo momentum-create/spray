@@ -5,7 +5,7 @@
     "title": "Parkas",
     "titleJa": "パーカー",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct304/",
-    "totalProducts": 10
+    "totalProducts": 9
   },
   "brands": [],
   "products": [
@@ -44,15 +44,6 @@
       "priceJpy": 19360,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003937/ct304/page1/order/",
       "updatedAt": "2026-05-30T19:10:34.986Z"
-    },
-    {
-      "slug": "parka-000000003907",
-      "makeshopId": "000000003907",
-      "brandSlug": "millet",
-      "name": "【MILLET】 ミレー 【THROUGH WARM HOODIE】 スルー ウォーム フーディ MIV02058",
-      "priceJpy": 16720,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003907/ct304/page1/order/",
-      "updatedAt": "2026-05-29T06:08:26.533Z"
     },
     {
       "slug": "parka-000000003162",
@@ -219,5 +210,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-02T14:53:19.520Z"
+  "syncedAt": "2026-12-03T19:18:38.369Z"
 }
