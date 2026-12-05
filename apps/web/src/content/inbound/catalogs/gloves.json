@@ -5,14 +5,14 @@
     "title": "Gloves",
     "titleJa": "グローブ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct299/",
-    "totalProducts": 55
+    "totalProducts": 56
   },
   "brands": [
     {
       "slug": "hestra",
       "name": "HESTRA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct336/",
-      "productCount": 15
+      "productCount": 14
     },
     {
       "slug": "deathgrip",
@@ -48,13 +48,13 @@
       "slug": "green-clothing",
       "name": "green clothing",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct361/",
-      "productCount": 1
+      "productCount": 3
     },
     {
       "slug": "hestra",
       "name": "HESTRA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct336/",
-      "productCount": 15
+      "productCount": 14
     },
     {
       "slug": "deathgrip",
@@ -90,10 +90,28 @@
       "slug": "green-clothing",
       "name": "green clothing",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct361/",
-      "productCount": 1
+      "productCount": 3
     }
   ],
   "products": [
+    {
+      "slug": "gloves-000000004765",
+      "makeshopId": "000000004765",
+      "brandSlug": "green-clothing",
+      "name": "【green clothing】グリーン クロージング 【Fur Over Mitt】ファーオーバーミット マタギ 2026-2027 / グローブ / ミトン / スノーボード",
+      "priceJpy": 19800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004765/ct299/page1/order/",
+      "updatedAt": "2026-12-05T23:49:11.617Z"
+    },
+    {
+      "slug": "gloves-000000004764",
+      "makeshopId": "000000004764",
+      "brandSlug": "green-clothing",
+      "name": "【green clothing】グリーン クロージング 【Rib Mitt】リブミット 2026-2027 / グローブ / ミトン / スノーボード",
+      "priceJpy": 19800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004764/ct299/page1/order/",
+      "updatedAt": "2026-12-05T23:49:11.617Z"
+    },
     {
       "slug": "gloves-000000004759",
       "makeshopId": "000000004759",
@@ -254,15 +272,6 @@
       "name": "【HESTRA】へストラ 【Hand Cuff】ハンドカフ 91881 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
       "priceJpy": 1870,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004446/ct299/page1/order/",
-      "updatedAt": "2026-10-08T22:51:58.544Z"
-    },
-    {
-      "slug": "gloves-000000004444",
-      "makeshopId": "000000004444",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【Touch Point Thermo】タッチポイントサーモ 2026-2027MODEL 3005110 グローブ 手袋 インナー 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 6600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004444/ct299/page1/order/",
       "updatedAt": "2026-10-08T22:51:58.544Z"
     },
     {
@@ -1212,5 +1221,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T22:53:57.537Z"
+  "syncedAt": "2026-12-05T23:49:11.617Z"
 }

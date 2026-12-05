@@ -5,14 +5,14 @@
     "title": "Watches",
     "titleJa": "時計",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61066/",
-    "totalProducts": 143
+    "totalProducts": 141
   },
   "brands": [
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 109
+      "productCount": 107
     },
     {
       "slug": "baby-g",
@@ -42,7 +42,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 109
+      "productCount": 107
     },
     {
       "slug": "baby-g",
@@ -72,7 +72,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 109
+      "productCount": 107
     },
     {
       "slug": "baby-g",
@@ -1118,15 +1118,6 @@
       "updatedAt": "2026-05-29T06:08:30.635Z"
     },
     {
-      "slug": "watch-000000003372",
-      "makeshopId": "000000003372",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GA-2100CM-5AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 18810,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003372/I61066/page1/order/",
-      "updatedAt": "2026-05-29T06:08:30.635Z"
-    },
-    {
       "slug": "watch-000000003373",
       "makeshopId": "000000003373",
       "brandSlug": "g-shock",
@@ -1268,15 +1259,6 @@
       "name": "【G-SHOCK】 Gショック GD-010BEG-1JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
       "priceJpy": 13365,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003703/I61066/page1/order/",
-      "updatedAt": "2026-05-29T06:08:30.635Z"
-    },
-    {
-      "slug": "watch-000000003705",
-      "makeshopId": "000000003705",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック DW-5600AKA-4JR 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 19800,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003705/I61066/page1/order/",
       "updatedAt": "2026-05-29T06:08:30.635Z"
     },
     {
@@ -4380,5 +4362,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T22:54:09.560Z"
+  "syncedAt": "2026-12-05T23:49:23.898Z"
 }

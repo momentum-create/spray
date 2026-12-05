@@ -137,6 +137,15 @@
   ],
   "products": [
     {
+      "slug": "binding-000000002823",
+      "makeshopId": "000000002823",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Solid Board Pucks Canted】 ソリッドボードパックス カンテッド 26-27 バックカントリー スプリットボード",
+      "priceJpy": 14850,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002823/ct296/page1/order/",
+      "updatedAt": "2026-10-17T20:05:18.155Z"
+    },
+    {
       "slug": "binding-000000002995",
       "makeshopId": "000000002995",
       "brandSlug": "spark-r-d",
@@ -153,15 +162,6 @@
       "priceJpy": 3300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002927/ct296/page1/order/",
       "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
-      "slug": "binding-000000002823",
-      "makeshopId": "000000002823",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Solid Board Pucks Canted】 ソリッドボードパックス カンテッド 26-27 バックカントリー スプリットボード",
-      "priceJpy": 14850,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002823/ct296/page1/order/",
-      "updatedAt": "2026-10-17T20:05:18.155Z"
     },
     {
       "slug": "binding-000000002994",
@@ -2335,5 +2335,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T22:53:54.792Z"
+  "syncedAt": "2026-12-05T23:49:05.841Z"
 }

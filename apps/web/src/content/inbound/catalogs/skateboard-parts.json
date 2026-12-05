@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "skateboard-parts-000000003786",
+      "makeshopId": "000000003786",
+      "brandSlug": "independent",
+      "name": "【INDEPENDENT】 インディペンデント 【139 STAGE 11 FORGED HOLLOW SILVER TRUCKS】 スケートボード トラック 139",
+      "priceJpy": 9900,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003786/ct307/page1/order/",
+      "updatedAt": "2026-05-29T06:08:32.598Z"
+    },
+    {
       "slug": "skateboard-parts-000000003891",
       "makeshopId": "000000003891",
       "brandSlug": "zulu-wheels",
@@ -196,15 +205,6 @@
       "name": "【NINJA BEARINGS】 ニンジャ ベアリングス 【SPEEDOIL SHORT RED】 スピードオイル ショート(RED/10ml) スケートボード SK8",
       "priceJpy": 500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003827/ct307/page1/order/",
-      "updatedAt": "2026-05-29T06:08:32.598Z"
-    },
-    {
-      "slug": "skateboard-parts-000000003786",
-      "makeshopId": "000000003786",
-      "brandSlug": "independent",
-      "name": "【INDEPENDENT】 インディペンデント 【139 STAGE 11 FORGED HOLLOW SILVER TRUCKS】 スケートボード トラック 139",
-      "priceJpy": 9900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003786/ct307/page1/order/",
       "updatedAt": "2026-05-29T06:08:32.598Z"
     },
     {
@@ -1390,5 +1390,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T22:54:10.446Z"
+  "syncedAt": "2026-12-05T23:49:28.989Z"
 }

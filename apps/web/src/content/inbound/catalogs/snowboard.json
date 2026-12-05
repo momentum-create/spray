@@ -5,14 +5,14 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 162
+    "totalProducts": 161
   },
   "brands": [
     {
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 43
+      "productCount": 42
     },
     {
       "slug": "field-earth",
@@ -150,7 +150,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 43
+      "productCount": 42
     },
     {
       "slug": "field-earth",
@@ -288,7 +288,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 43
+      "productCount": 42
     },
     {
       "slug": "field-earth",
@@ -426,7 +426,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 43
+      "productCount": 42
     },
     {
       "slug": "field-earth",
@@ -777,15 +777,6 @@
       "priceJpy": 115500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004706/I61077/page1/order/",
       "updatedAt": "2026-11-22T23:12:51.589Z"
-    },
-    {
-      "slug": "snowboard-000000004393",
-      "makeshopId": "000000004393",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【BABY MANTARAY / BABY STINGRAY / MANTARAY 142 / 145 / 149 KNIT CASE】ベビーマンタレイ ベビースティングレイ マンタレイ ニットケース スノーボード カバー",
-      "priceJpy": 11550,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004393/I61077/page1/order/",
-      "updatedAt": "2026-09-27T20:52:04.783Z"
     },
     {
       "slug": "snowboard-000000003781",
@@ -3808,5 +3799,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T22:53:54.787Z"
+  "syncedAt": "2026-12-05T23:49:03.301Z"
 }

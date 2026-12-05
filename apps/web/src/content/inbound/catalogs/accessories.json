@@ -5,7 +5,7 @@
     "title": "Accessories",
     "titleJa": "小物・アクセサリー他",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61079/",
-    "totalProducts": 138
+    "totalProducts": 136
   },
   "brands": [
     {
@@ -29,6 +29,24 @@
   ],
   "products": [
     {
+      "slug": "accessories-000000001925",
+      "makeshopId": "000000001925",
+      "brandSlug": "dumbo",
+      "name": "SPRAY Original AINU Logo Deck Pad-L",
+      "priceJpy": 1200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001925/I61079/page1/order/",
+      "updatedAt": "2026-05-29T06:08:33.633Z"
+    },
+    {
+      "slug": "accessories-000000001926",
+      "makeshopId": "000000001926",
+      "brandSlug": "dumbo",
+      "name": "SPRAY Original AINU Logo Deck Pad-S",
+      "priceJpy": 1000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001926/I61079/page1/order/",
+      "updatedAt": "2026-05-29T06:08:33.633Z"
+    },
+    {
       "slug": "accessories-000000001881",
       "makeshopId": "000000001881",
       "brandSlug": "orange",
@@ -36,6 +54,15 @@
       "priceJpy": 1650,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/I61079/page1/order/",
       "updatedAt": "2026-09-12T20:10:25.914Z"
+    },
+    {
+      "slug": "accessories-000000003588",
+      "makeshopId": "000000003588",
+      "brandSlug": "the-north-face",
+      "name": "【THE NORTH FACE】 ザ・ノース・フェイス 【BC Fuse Box Eco Tote】 BCヒューズボックスエコトート NN32328",
+      "priceJpy": 6600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003588/I61079/page1/order/",
+      "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
       "slug": "accessories-000000004752",
@@ -153,15 +180,6 @@
       "priceJpy": 3960,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004702/I61079/page1/order/",
       "updatedAt": "2026-11-21T22:45:22.799Z"
-    },
-    {
-      "slug": "accessories-000000004393",
-      "makeshopId": "000000004393",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【BABY MANTARAY / BABY STINGRAY / MANTARAY 142 / 145 / 149 KNIT CASE】ベビーマンタレイ ベビースティングレイ マンタレイ ニットケース スノーボード カバー",
-      "priceJpy": 11550,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004393/I61079/page1/order/",
-      "updatedAt": "2026-09-27T20:52:24.147Z"
     },
     {
       "slug": "accessories-000000004209",
@@ -368,15 +386,6 @@
       "name": "【HESTRA】へストラ 【Hand Cuff】ハンドカフ 91881 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
       "priceJpy": 1870,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004446/I61079/page1/order/",
-      "updatedAt": "2026-10-08T22:52:11.507Z"
-    },
-    {
-      "slug": "accessories-000000004444",
-      "makeshopId": "000000004444",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【Touch Point Thermo】タッチポイントサーモ 2026-2027MODEL 3005110 グローブ 手袋 インナー 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 6600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004444/I61079/page1/order/",
       "updatedAt": "2026-10-08T22:52:11.507Z"
     },
     {
@@ -767,15 +776,6 @@
       "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
-      "slug": "accessories-000000003588",
-      "makeshopId": "000000003588",
-      "brandSlug": "the-north-face",
-      "name": "【THE NORTH FACE】 ザ・ノース・フェイス 【BC Fuse Box Eco Tote】 BCヒューズボックスエコトート NN32328",
-      "priceJpy": 6600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003588/I61079/page1/order/",
-      "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
       "slug": "accessories-000000003950",
       "makeshopId": "000000003950",
       "brandSlug": "the-north-face",
@@ -944,15 +944,6 @@
       "name": "SPRAY Original MIZU V7 Bottle AINU Logo",
       "priceJpy": 5500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002018/I61079/page1/order/",
-      "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000001926",
-      "makeshopId": "000000001926",
-      "brandSlug": "dumbo",
-      "name": "SPRAY Original AINU Logo Deck Pad-S",
-      "priceJpy": 1000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001926/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
@@ -1169,15 +1160,6 @@
       "name": "LET'S GO SNOWBOARD5 レッツゴースノーボード5 ハウツームービー DVD",
       "priceJpy": 3300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000001698/I61079/page1/order/",
-      "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000001925",
-      "makeshopId": "000000001925",
-      "brandSlug": "dumbo",
-      "name": "SPRAY Original AINU Logo Deck Pad-L",
-      "priceJpy": 1200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001925/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
@@ -2644,5 +2626,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T22:54:10.917Z"
+  "syncedAt": "2026-12-05T23:49:32.993Z"
 }
