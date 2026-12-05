@@ -29,6 +29,15 @@
   ],
   "products": [
     {
+      "slug": "accessories-000000001881",
+      "makeshopId": "000000001881",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【Protection Sheet 2】 プロテクションシート2 スノーボード デッキ保護シール トップシート保護シール",
+      "priceJpy": 1650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/I61079/page1/order/",
+      "updatedAt": "2026-09-12T20:10:25.914Z"
+    },
+    {
       "slug": "accessories-000000004752",
       "makeshopId": "000000004752",
       "brandSlug": "owl",
@@ -108,15 +117,6 @@
       "priceJpy": 39000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/I61079/page1/order/",
       "updatedAt": "2026-11-18T00:30:39.000Z"
-    },
-    {
-      "slug": "accessories-000000002999",
-      "makeshopId": "000000002999",
-      "brandSlug": "msr",
-      "name": "【MSR】 エム エス アール 【Snowshoe Bag】 スノーシューバッグ スノーシュー バックカントリー 登山 スノーボード スキー",
-      "priceJpy": 8800,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002999/I61079/page1/order/",
-      "updatedAt": "2026-11-17T01:33:59.120Z"
     },
     {
       "slug": "accessories-000000003375",
@@ -558,15 +558,6 @@
       "priceJpy": 1650,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004303/I61079/page1/order/",
       "updatedAt": "2026-08-28T02:01:47.459Z"
-    },
-    {
-      "slug": "accessories-000000001881",
-      "makeshopId": "000000001881",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【Protection Sheet 2】 プロテクションシート2 スノーボード デッキ保護シール トップシート保護シール",
-      "priceJpy": 1650,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/I61079/page1/order/",
-      "updatedAt": "2026-09-12T20:10:25.914Z"
     },
     {
       "slug": "accessories-000000004345",
@@ -1251,6 +1242,15 @@
       "priceJpy": 2970,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002557/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
+    },
+    {
+      "slug": "accessories-000000002999",
+      "makeshopId": "000000002999",
+      "brandSlug": "msr",
+      "name": "【MSR】 エム エス アール 【Snowshoe Bag】 スノーシューバッグ スノーシュー バックカントリー 登山 スノーボード スキー",
+      "priceJpy": 8800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002999/I61079/page1/order/",
+      "updatedAt": "2026-11-17T01:33:59.120Z"
     },
     {
       "slug": "accessories-000000003679",
@@ -2634,5 +2634,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-03T19:18:51.177Z"
+  "syncedAt": "2026-12-05T00:37:25.438Z"
 }

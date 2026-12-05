@@ -5,7 +5,7 @@
     "title": "Wear",
     "titleJa": "ウェア",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct298/",
-    "totalProducts": 55
+    "totalProducts": 56
   },
   "brands": [
     {
@@ -36,7 +36,7 @@
       "slug": "volcom",
       "name": "VOLCOM",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct364/",
-      "productCount": 17
+      "productCount": 18
     },
     {
       "slug": "h-i-d",
@@ -78,7 +78,7 @@
       "slug": "volcom",
       "name": "VOLCOM",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct364/",
-      "productCount": 17
+      "productCount": 18
     },
     {
       "slug": "h-i-d",
@@ -94,6 +94,15 @@
     }
   ],
   "products": [
+    {
+      "slug": "wear-000000004757",
+      "makeshopId": "000000004757",
+      "brandSlug": "volcom",
+      "name": "【VOLCOM】ボルコム 【V.CO Sparta Bib Overall】スパルタ ビブ オーバーオール COLOR：CAMO 2026-2027MODEL / パンツ / ウェア / スノーボード / G1352663",
+      "priceJpy": 42900,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004757/ct298/page1/order/",
+      "updatedAt": "2026-12-05T00:37:08.165Z"
+    },
     {
       "slug": "wear-000000004564",
       "makeshopId": "000000004564",
@@ -1209,5 +1218,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-03T19:18:29.470Z"
+  "syncedAt": "2026-12-05T00:37:08.165Z"
 }

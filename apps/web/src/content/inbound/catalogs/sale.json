@@ -5,7 +5,7 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 217
+    "totalProducts": 215
   },
   "brands": [],
   "products": [
@@ -1099,15 +1099,6 @@
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
-      "slug": "sale-000000003092",
-      "makeshopId": "000000003092",
-      "brandSlug": "revolt",
-      "name": "【REVOLT】リボルト 【Super Light Frame】スーパーライトフレーム Black Gross Matte ブラック グロス マット R26BLK 調光レンズ goggles ゴーグル",
-      "priceJpy": 23760,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003092/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
       "slug": "sale-000000003105",
       "makeshopId": "000000003105",
       "brandSlug": "dakine",
@@ -1249,15 +1240,6 @@
       "name": "【oran'ge】 オレンジ 【SHUTTLE ROLLER BOARD BAG】 シャトルローラーボードバッグ アウトドア / スキー / スノーボード / #200134 / バックカントリー",
       "priceJpy": 19360,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003459/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003460",
-      "makeshopId": "000000003460",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【KNIT COVER LONG NOSE】 ニットカバー ロングノーズ /ボードケース /ニットケース /#200139",
-      "priceJpy": 8624,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003460/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5894,5 +5876,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-03T19:18:55.150Z"
+  "syncedAt": "2026-12-05T00:37:28.623Z"
 }

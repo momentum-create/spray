@@ -5,14 +5,14 @@
     "title": "Watches",
     "titleJa": "時計",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61066/",
-    "totalProducts": 141
+    "totalProducts": 143
   },
   "brands": [
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 108
+      "productCount": 109
     },
     {
       "slug": "baby-g",
@@ -36,13 +36,13 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 23
+      "productCount": 24
     },
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 108
+      "productCount": 109
     },
     {
       "slug": "baby-g",
@@ -66,13 +66,13 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 23
+      "productCount": 24
     },
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 108
+      "productCount": 109
     },
     {
       "slug": "baby-g",
@@ -96,10 +96,28 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 23
+      "productCount": 24
     }
   ],
   "products": [
+    {
+      "slug": "watch-000000004760",
+      "makeshopId": "000000004760",
+      "brandSlug": "casio",
+      "name": "【CASIO】 カシオ CASIO CLASSIC LA680WEMG-9AJF 腕時計 国内正規品",
+      "priceJpy": 8800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004760/I61066/page1/order/",
+      "updatedAt": "2026-12-05T00:37:19.215Z"
+    },
+    {
+      "slug": "watch-000000004756",
+      "makeshopId": "000000004756",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GM-6900XG-8JR XGコラボレーションモデル 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
+      "priceJpy": 39600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004756/I61066/page1/order/",
+      "updatedAt": "2026-12-05T00:37:19.215Z"
+    },
     {
       "slug": "watch-000000004746",
       "makeshopId": "000000004746",
@@ -4222,5 +4240,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-03T19:18:43.198Z"
+  "syncedAt": "2026-12-05T00:37:19.215Z"
 }

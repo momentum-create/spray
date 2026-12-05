@@ -5,7 +5,7 @@
     "title": "Gloves",
     "titleJa": "グローブ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct299/",
-    "totalProducts": 54
+    "totalProducts": 55
   },
   "brands": [
     {
@@ -48,7 +48,7 @@
       "slug": "green-clothing",
       "name": "green clothing",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct361/",
-      "productCount": 0
+      "productCount": 1
     },
     {
       "slug": "hestra",
@@ -90,10 +90,19 @@
       "slug": "green-clothing",
       "name": "green clothing",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct361/",
-      "productCount": 0
+      "productCount": 1
     }
   ],
   "products": [
+    {
+      "slug": "gloves-000000004759",
+      "makeshopId": "000000004759",
+      "brandSlug": "green-clothing",
+      "name": "【green clothing】グリーン クロージング 【Under Mitt】アンダーミット 2026-2027 / グローブ / ミトン / スノーボード",
+      "priceJpy": 18040,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004759/ct299/page1/order/",
+      "updatedAt": "2026-12-05T00:37:10.822Z"
+    },
     {
       "slug": "gloves-000000004192",
       "makeshopId": "000000004192",
@@ -1193,5 +1202,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-03T19:18:32.616Z"
+  "syncedAt": "2026-12-05T00:37:10.822Z"
 }

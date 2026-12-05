@@ -10,6 +10,24 @@
   "brands": [],
   "products": [
     {
+      "slug": "spray-original-000000004124",
+      "makeshopId": "000000004124",
+      "brandSlug": "slab-spray",
+      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：M】カーボンス クレーパー サイズ：M ワックス / WAX / メンテナンス",
+      "priceJpy": 1980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004124/ct271/page1/order/",
+      "updatedAt": "2026-07-12T19:01:30.037Z"
+    },
+    {
+      "slug": "spray-original-000000001881",
+      "makeshopId": "000000001881",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【Protection Sheet 2】 プロテクションシート2 スノーボード デッキ保護シール トップシート保護シール",
+      "priceJpy": 1650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/ct271/page1/order/",
+      "updatedAt": "2026-09-12T20:10:06.495Z"
+    },
+    {
       "slug": "spray-original-000000004730",
       "makeshopId": "000000004730",
       "brandSlug": "spray",
@@ -80,15 +98,6 @@
       "priceJpy": 1100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004254/ct271/page1/order/",
       "updatedAt": "2026-12-01T08:18:30.877Z"
-    },
-    {
-      "slug": "spray-original-000000004124",
-      "makeshopId": "000000004124",
-      "brandSlug": "slab-spray",
-      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：M】カーボンス クレーパー サイズ：M ワックス / WAX / メンテナンス",
-      "priceJpy": 1980,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004124/ct271/page1/order/",
-      "updatedAt": "2026-07-12T19:01:30.037Z"
     },
     {
       "slug": "spray-original-000000004422",
@@ -197,15 +206,6 @@
       "priceJpy": 880,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002040/ct271/page1/order/",
       "updatedAt": "2026-05-29T06:08:20.775Z"
-    },
-    {
-      "slug": "spray-original-000000001881",
-      "makeshopId": "000000001881",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【Protection Sheet 2】 プロテクションシート2 スノーボード デッキ保護シール トップシート保護シール",
-      "priceJpy": 1650,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/ct271/page1/order/",
-      "updatedAt": "2026-09-12T20:10:06.495Z"
     },
     {
       "slug": "spray-original-000000001892",
@@ -1319,5 +1319,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-03T19:18:20.208Z"
+  "syncedAt": "2026-12-05T00:37:00.666Z"
 }
