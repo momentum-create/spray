@@ -10,6 +10,51 @@
   "brands": [],
   "products": [
     {
+      "slug": "spray-original-000000001925",
+      "makeshopId": "000000001925",
+      "brandSlug": "other",
+      "name": "SPRAY Original AINU Logo Deck Pad-L",
+      "priceJpy": 1430,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001925/ct271/page1/order/",
+      "updatedAt": "2026-12-06T23:54:02.240Z"
+    },
+    {
+      "slug": "spray-original-000000001926",
+      "makeshopId": "000000001926",
+      "brandSlug": "other",
+      "name": "SPRAY Original AINU Logo Deck Pad-S",
+      "priceJpy": 1320,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001926/ct271/page1/order/",
+      "updatedAt": "2026-12-06T23:54:02.240Z"
+    },
+    {
+      "slug": "spray-original-000000004123",
+      "makeshopId": "000000004123",
+      "brandSlug": "slab-spray",
+      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：S】カーボンス クレーパー サイズ：S ワックス / WAX / メンテナンス",
+      "priceJpy": 1980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004123/ct271/page1/order/",
+      "updatedAt": "2026-07-12T19:01:30.037Z"
+    },
+    {
+      "slug": "spray-original-000000004730",
+      "makeshopId": "000000004730",
+      "brandSlug": "spray",
+      "name": "【SPRAY別注】RAIN OR SHINE ”SPRAY 30TH ANNIVERSARY MODEL” SC PACK 13L【30周年記念モデル】バックパック / バックカントリー",
+      "priceJpy": 28600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004730/ct271/page1/order/",
+      "updatedAt": "2026-12-01T08:18:30.877Z"
+    },
+    {
+      "slug": "spray-original-000000004617",
+      "makeshopId": "000000004617",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×アイヌロゴネイビー②】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004617/ct271/page1/order/",
+      "updatedAt": "2026-11-13T23:13:21.076Z"
+    },
+    {
       "slug": "spray-original-000000004619",
       "makeshopId": "000000004619",
       "brandSlug": "owl-spray",
@@ -17,24 +62,6 @@
       "priceJpy": 27500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004619/ct271/page1/order/",
       "updatedAt": "2026-11-13T23:13:21.076Z"
-    },
-    {
-      "slug": "spray-original-000000001925",
-      "makeshopId": "000000001925",
-      "brandSlug": "other",
-      "name": "SPRAY Original AINU Logo Deck Pad-L",
-      "priceJpy": 1200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001925/ct271/page1/order/",
-      "updatedAt": "2026-05-29T06:08:20.775Z"
-    },
-    {
-      "slug": "spray-original-000000001926",
-      "makeshopId": "000000001926",
-      "brandSlug": "other",
-      "name": "SPRAY Original AINU Logo Deck Pad-S",
-      "priceJpy": 1000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001926/ct271/page1/order/",
-      "updatedAt": "2026-05-29T06:08:20.775Z"
     },
     {
       "slug": "spray-original-000000001881",
@@ -64,15 +91,6 @@
       "updatedAt": "2026-07-12T19:01:30.037Z"
     },
     {
-      "slug": "spray-original-000000004730",
-      "makeshopId": "000000004730",
-      "brandSlug": "spray",
-      "name": "【SPRAY別注】RAIN OR SHINE ”SPRAY 30TH ANNIVERSARY MODEL” SC PACK 13L【30周年記念モデル】バックパック / バックカントリー",
-      "priceJpy": 28600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004730/ct271/page1/order/",
-      "updatedAt": "2026-12-01T08:18:30.877Z"
-    },
-    {
       "slug": "spray-original-000000004620",
       "makeshopId": "000000004620",
       "brandSlug": "owl-spray",
@@ -88,15 +106,6 @@
       "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×アイヌロゴホワイト①】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
       "priceJpy": 27500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004615/ct271/page1/order/",
-      "updatedAt": "2026-11-13T23:13:21.076Z"
-    },
-    {
-      "slug": "spray-original-000000004617",
-      "makeshopId": "000000004617",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×アイヌロゴネイビー②】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004617/ct271/page1/order/",
       "updatedAt": "2026-11-13T23:13:21.076Z"
     },
     {
@@ -134,15 +143,6 @@
       "priceJpy": 108900,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004421/ct271/page1/order/",
       "updatedAt": "2026-10-04T20:51:00.014Z"
-    },
-    {
-      "slug": "spray-original-000000004123",
-      "makeshopId": "000000004123",
-      "brandSlug": "slab-spray",
-      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：S】カーボンス クレーパー サイズ：S ワックス / WAX / メンテナンス",
-      "priceJpy": 1980,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004123/ct271/page1/order/",
-      "updatedAt": "2026-07-12T19:01:30.037Z"
     },
     {
       "slug": "spray-original-000000004318",
@@ -1329,5 +1329,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T23:48:58.845Z"
+  "syncedAt": "2026-12-06T23:54:02.240Z"
 }

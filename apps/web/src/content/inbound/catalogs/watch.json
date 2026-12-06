@@ -12,7 +12,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 107
+      "productCount": 106
     },
     {
       "slug": "baby-g",
@@ -36,13 +36,13 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 24
+      "productCount": 25
     },
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 107
+      "productCount": 106
     },
     {
       "slug": "baby-g",
@@ -66,13 +66,13 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 24
+      "productCount": 25
     },
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 107
+      "productCount": 106
     },
     {
       "slug": "baby-g",
@@ -96,10 +96,118 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 24
+      "productCount": 25
     }
   ],
   "products": [
+    {
+      "slug": "watch-000000004744",
+      "makeshopId": "000000004744",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック DWE-5600MTM-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
+      "priceJpy": 25245,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004744/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004743",
+      "makeshopId": "000000004743",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック DW-6900MTM-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
+      "priceJpy": 15345,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004743/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004742",
+      "makeshopId": "000000004742",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック DW-5900MTM-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
+      "priceJpy": 14355,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004742/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004741",
+      "makeshopId": "000000004741",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック DW-5600MTM-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
+      "priceJpy": 14355,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004741/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004738",
+      "makeshopId": "000000004738",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GAC-2500-9AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品 アナログ",
+      "priceJpy": 18810,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004738/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004737",
+      "makeshopId": "000000004737",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GAC-2500-7AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品 アナログ",
+      "priceJpy": 18810,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004737/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004736",
+      "makeshopId": "000000004736",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GAC-2500-3AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品 アナログ",
+      "priceJpy": 18810,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004736/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004567",
+      "makeshopId": "000000004567",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GDG-B100-1JF MUDMAN 【CASIO】 カシオ ジーショック マッドマン 腕時計 国内正規品 MASTER OF G",
+      "priceJpy": 34650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004567/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004566",
+      "makeshopId": "000000004566",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GDG-B100-1A5JF MUDMAN 【CASIO】 カシオ ジーショック マッドマン 腕時計 国内正規品 MASTER OF G",
+      "priceJpy": 34650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004566/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004565",
+      "makeshopId": "000000004565",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GDG-B100-1A3JF MUDMAN 【CASIO】 カシオ ジーショック マッドマン 腕時計 国内正規品 MASTER OF G",
+      "priceJpy": 34650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004565/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004524",
+      "makeshopId": "000000004524",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GMA-S2100PR-4AJR 【CASIO】 カシオ ジーショック 腕時計 国内正規品 ピンクリボン",
+      "priceJpy": 16830,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004524/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
+    },
+    {
+      "slug": "watch-000000004735",
+      "makeshopId": "000000004735",
+      "brandSlug": "casio",
+      "name": "【CASIO】 カシオ CASIO CLASSIC LF-40W-8AJF 腕時計 国内正規品",
+      "priceJpy": 4400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004735/I61066/page1/order/",
+      "updatedAt": "2026-12-01T08:18:55.294Z"
+    },
     {
       "slug": "watch-000000004760",
       "makeshopId": "000000004760",
@@ -108,6 +216,15 @@
       "priceJpy": 8800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004760/I61066/page1/order/",
       "updatedAt": "2026-12-05T00:37:19.215Z"
+    },
+    {
+      "slug": "watch-000000004769",
+      "makeshopId": "000000004769",
+      "brandSlug": "casio",
+      "name": "【CASIO】 カシオ CASIO CLASSIC LA680WEMG-9AJF 腕時計 国内正規品",
+      "priceJpy": 13200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004769/I61066/page1/order/",
+      "updatedAt": "2026-12-06T23:54:25.419Z"
     },
     {
       "slug": "watch-000000004756",
@@ -126,78 +243,6 @@
       "priceJpy": 16500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004746/I61066/page1/order/",
       "updatedAt": "2026-12-02T14:53:25.117Z"
-    },
-    {
-      "slug": "watch-000000004744",
-      "makeshopId": "000000004744",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック DWE-5600MTM-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 28050,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004744/I61066/page1/order/",
-      "updatedAt": "2026-12-02T14:53:25.117Z"
-    },
-    {
-      "slug": "watch-000000004743",
-      "makeshopId": "000000004743",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック DW-6900MTM-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 17050,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004743/I61066/page1/order/",
-      "updatedAt": "2026-12-01T08:18:55.294Z"
-    },
-    {
-      "slug": "watch-000000004742",
-      "makeshopId": "000000004742",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック DW-5900MTM-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 15950,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004742/I61066/page1/order/",
-      "updatedAt": "2026-12-01T08:18:55.294Z"
-    },
-    {
-      "slug": "watch-000000004741",
-      "makeshopId": "000000004741",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック DW-5600MTM-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 15950,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004741/I61066/page1/order/",
-      "updatedAt": "2026-12-01T08:18:55.294Z"
-    },
-    {
-      "slug": "watch-000000004738",
-      "makeshopId": "000000004738",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GAC-2500-9AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品 アナログ",
-      "priceJpy": 20900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004738/I61066/page1/order/",
-      "updatedAt": "2026-12-01T08:18:55.294Z"
-    },
-    {
-      "slug": "watch-000000004737",
-      "makeshopId": "000000004737",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GAC-2500-7AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品 アナログ",
-      "priceJpy": 20900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004737/I61066/page1/order/",
-      "updatedAt": "2026-12-01T08:18:55.294Z"
-    },
-    {
-      "slug": "watch-000000004736",
-      "makeshopId": "000000004736",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GAC-2500-3AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品 アナログ",
-      "priceJpy": 20900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004736/I61066/page1/order/",
-      "updatedAt": "2026-12-01T08:18:55.294Z"
-    },
-    {
-      "slug": "watch-000000004735",
-      "makeshopId": "000000004735",
-      "brandSlug": "casio",
-      "name": "【CASIO】 カシオ CASIO CLASSIC LF-40W-8AJF 腕時計 国内正規品",
-      "priceJpy": 4400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004735/I61066/page1/order/",
-      "updatedAt": "2026-12-01T08:18:55.294Z"
     },
     {
       "slug": "watch-000000004734",
@@ -695,15 +740,6 @@
       "updatedAt": "2026-10-23T20:58:11.871Z"
     },
     {
-      "slug": "watch-000000004524",
-      "makeshopId": "000000004524",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMA-S2100PR-4AJR 【CASIO】 カシオ ジーショック 腕時計 国内正規品 ピンクリボン",
-      "priceJpy": 18700,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004524/I61066/page1/order/",
-      "updatedAt": "2026-10-23T20:58:11.871Z"
-    },
-    {
       "slug": "watch-000000004525",
       "makeshopId": "000000004525",
       "brandSlug": "g-shock",
@@ -711,42 +747,6 @@
       "priceJpy": 19800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004525/I61066/page1/order/",
       "updatedAt": "2026-10-23T20:58:11.871Z"
-    },
-    {
-      "slug": "watch-000000004565",
-      "makeshopId": "000000004565",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GDG-B100-1A3JF MUDMAN 【CASIO】 カシオ ジーショック マッドマン 腕時計 国内正規品 MASTER OF G",
-      "priceJpy": 38500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004565/I61066/page1/order/",
-      "updatedAt": "2026-11-07T21:26:07.021Z"
-    },
-    {
-      "slug": "watch-000000004566",
-      "makeshopId": "000000004566",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GDG-B100-1A5JF MUDMAN 【CASIO】 カシオ ジーショック マッドマン 腕時計 国内正規品 MASTER OF G",
-      "priceJpy": 38500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004566/I61066/page1/order/",
-      "updatedAt": "2026-11-07T21:26:07.021Z"
-    },
-    {
-      "slug": "watch-000000004567",
-      "makeshopId": "000000004567",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GDG-B100-1JF MUDMAN 【CASIO】 カシオ ジーショック マッドマン 腕時計 国内正規品 MASTER OF G",
-      "priceJpy": 38500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004567/I61066/page1/order/",
-      "updatedAt": "2026-11-07T21:26:07.021Z"
-    },
-    {
-      "slug": "watch-000000003591",
-      "makeshopId": "000000003591",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GA-100FL-1AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 15400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003591/I61066/page1/order/",
-      "updatedAt": "2026-07-03T19:17:42.829Z"
     },
     {
       "slug": "watch-000000003710",
@@ -4362,5 +4362,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T23:49:23.898Z"
+  "syncedAt": "2026-12-06T23:54:25.419Z"
 }

@@ -5,10 +5,55 @@
     "title": "Wax & Maintenance",
     "titleJa": "WAX＆メンテナンス",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct357/",
-    "totalProducts": 20
+    "totalProducts": 22
   },
   "brands": [],
   "products": [
+    {
+      "slug": "wax-maintenance-000000004315",
+      "makeshopId": "000000004315",
+      "brandSlug": "slab",
+      "name": "【SLAB】エスラボ 【REBRU #36】レブラ36 ブラシ / ワックス / WAX / メンテナンス",
+      "priceJpy": 14850,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004315/ct357/page1/order/",
+      "updatedAt": "2026-08-30T20:31:53.595Z"
+    },
+    {
+      "slug": "wax-maintenance-000000004123",
+      "makeshopId": "000000004123",
+      "brandSlug": "slab-spray",
+      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：S】カーボンス クレーパー サイズ：S ワックス / WAX / メンテナンス",
+      "priceJpy": 1980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004123/ct357/page1/order/",
+      "updatedAt": "2026-07-12T19:01:37.852Z"
+    },
+    {
+      "slug": "wax-maintenance-000000003219",
+      "makeshopId": "000000003219",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【LEATHER BALM】レザー バーム 91700 WAX ワックス グローブ 手袋 ブーツ / 皮 / 革 / 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 2200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003219/ct357/page1/order/",
+      "updatedAt": "2026-10-08T22:52:01.044Z"
+    },
+    {
+      "slug": "wax-maintenance-000000004771",
+      "makeshopId": "000000004771",
+      "brandSlug": "topcoat",
+      "name": "【TOPCOAT】トップコート いぐっちゃん監修 スノーボード コーティング",
+      "priceJpy": 2980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004771/ct357/page1/order/",
+      "updatedAt": "2026-12-06T23:54:17.773Z"
+    },
+    {
+      "slug": "wax-maintenance-000000004770",
+      "makeshopId": "000000004770",
+      "brandSlug": "snowcoat",
+      "name": "【SNOWCOAT】スノーコート いぐっちゃん監修 スノーボード コーティング",
+      "priceJpy": 5490,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004770/ct357/page1/order/",
+      "updatedAt": "2026-12-06T23:54:17.773Z"
+    },
     {
       "slug": "wax-maintenance-000000004124",
       "makeshopId": "000000004124",
@@ -26,15 +71,6 @@
       "priceJpy": 4400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003200/ct357/page1/order/",
       "updatedAt": "2026-11-15T22:27:44.216Z"
-    },
-    {
-      "slug": "wax-maintenance-000000004315",
-      "makeshopId": "000000004315",
-      "brandSlug": "slab",
-      "name": "【SLAB】エスラボ 【REBRU #36】レブラ36 ブラシ / ワックス / WAX / メンテナンス",
-      "priceJpy": 14850,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004315/ct357/page1/order/",
-      "updatedAt": "2026-08-30T20:31:53.595Z"
     },
     {
       "slug": "wax-maintenance-000000004122",
@@ -91,15 +127,6 @@
       "updatedAt": "2026-05-29T06:08:25.388Z"
     },
     {
-      "slug": "wax-maintenance-000000004123",
-      "makeshopId": "000000004123",
-      "brandSlug": "slab-spray",
-      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：S】カーボンス クレーパー サイズ：S ワックス / WAX / メンテナンス",
-      "priceJpy": 1980,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004123/ct357/page1/order/",
-      "updatedAt": "2026-07-12T19:01:37.852Z"
-    },
-    {
       "slug": "wax-maintenance-000000003201",
       "makeshopId": "000000003201",
       "brandSlug": "coslabo-wax",
@@ -143,15 +170,6 @@
       "priceJpy": 2200,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003000/ct357/page1/order/",
       "updatedAt": "2026-10-18T20:04:36.388Z"
-    },
-    {
-      "slug": "wax-maintenance-000000003219",
-      "makeshopId": "000000003219",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【LEATHER BALM】レザー バーム 91700 WAX ワックス グローブ 手袋 ブーツ / 皮 / 革 / 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 2200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003219/ct357/page1/order/",
-      "updatedAt": "2026-10-08T22:52:01.044Z"
     },
     {
       "slug": "wax-maintenance-000000003539",
@@ -363,5 +381,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T23:49:16.080Z"
+  "syncedAt": "2026-12-06T23:54:17.773Z"
 }

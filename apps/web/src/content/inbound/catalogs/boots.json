@@ -41,6 +41,15 @@
   ],
   "products": [
     {
+      "slug": "boots-000000003219",
+      "makeshopId": "000000003219",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【LEATHER BALM】レザー バーム 91700 WAX ワックス グローブ 手袋 ブーツ / 皮 / 革 / 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 2200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003219/ct297/page1/order/",
+      "updatedAt": "2026-10-08T22:51:56.259Z"
+    },
+    {
       "slug": "boots-000000004574",
       "makeshopId": "000000004574",
       "brandSlug": "k2",
@@ -75,15 +84,6 @@
       "priceJpy": 68420,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004515/ct297/page1/order/",
       "updatedAt": "2026-10-22T21:10:51.933Z"
-    },
-    {
-      "slug": "boots-000000003219",
-      "makeshopId": "000000003219",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【LEATHER BALM】レザー バーム 91700 WAX ワックス グローブ 手袋 ブーツ / 皮 / 革 / 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 2200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003219/ct297/page1/order/",
-      "updatedAt": "2026-10-08T22:51:56.259Z"
     },
     {
       "slug": "boots-000000003217",
@@ -1055,5 +1055,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T23:49:06.531Z"
+  "syncedAt": "2026-12-06T23:54:09.912Z"
 }

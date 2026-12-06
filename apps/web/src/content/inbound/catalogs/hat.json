@@ -59,6 +59,15 @@
   ],
   "products": [
     {
+      "slug": "hat-000000003490",
+      "makeshopId": "000000003490",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【LIGHT BALACLAVA 2】 ライトバラクラバ2 / バラクラバ / 目出し帽 / スキー / スノーボード / マスク",
+      "priceJpy": 3080,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003490/I61098/page1/order/",
+      "updatedAt": "2026-05-29T06:08:31.320Z"
+    },
+    {
       "slug": "hat-000000004333",
       "makeshopId": "000000004333",
       "brandSlug": "ebs",
@@ -362,15 +371,6 @@
       "name": "【oran'ge】 オレンジ 【THE TROOPER HAT】 ザトルーパーハット / フライトキャップ / パイロットキャップ / スキー / スノーボード / 帽子",
       "priceJpy": 5192,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003489/I61098/page1/order/",
-      "updatedAt": "2026-05-29T06:08:31.320Z"
-    },
-    {
-      "slug": "hat-000000003490",
-      "makeshopId": "000000003490",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【LIGHT BALACLAVA 2】 ライトバラクラバ2 / バラクラバ / 目出し帽 / スキー / スノーボード / マスク",
-      "priceJpy": 3080,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003490/I61098/page1/order/",
       "updatedAt": "2026-05-29T06:08:31.320Z"
     },
     {
@@ -1130,5 +1130,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T23:49:26.135Z"
+  "syncedAt": "2026-12-06T23:54:27.672Z"
 }

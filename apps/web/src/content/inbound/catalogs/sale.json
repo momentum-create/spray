@@ -5,10 +5,28 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 215
+    "totalProducts": 214
   },
   "brands": [],
   "products": [
+    {
+      "slug": "sale-000000003490",
+      "makeshopId": "000000003490",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【LIGHT BALACLAVA 2】 ライトバラクラバ2 / バラクラバ / 目出し帽 / スキー / スノーボード / マスク",
+      "priceJpy": 3080,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003490/I61093/page1/order/",
+      "updatedAt": "2026-05-29T06:08:35.490Z"
+    },
+    {
+      "slug": "sale-000000003486",
+      "makeshopId": "000000003486",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【GOGGLE GUARD】 ゴーグルガード / アウトドア / スキー / スノーボード / ブーツバッグ",
+      "priceJpy": 2200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003486/I61093/page1/order/",
+      "updatedAt": "2026-05-29T06:08:35.490Z"
+    },
     {
       "slug": "sale-000000003547",
       "makeshopId": "000000003547",
@@ -278,24 +296,6 @@
       "priceJpy": 11088,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003472/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003486",
-      "makeshopId": "000000003486",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【GOGGLE GUARD】 ゴーグルガード / アウトドア / スキー / スノーボード / ブーツバッグ",
-      "priceJpy": 2200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003486/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003591",
-      "makeshopId": "000000003591",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GA-100FL-1AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 15400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003591/I61093/page1/order/",
-      "updatedAt": "2026-07-03T19:17:50.648Z"
     },
     {
       "slug": "sale-000000003594",
@@ -1348,15 +1348,6 @@
       "name": "【oran'ge】 オレンジ 【THE TROOPER HAT】 ザトルーパーハット / フライトキャップ / パイロットキャップ / スキー / スノーボード / 帽子",
       "priceJpy": 5192,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003489/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003490",
-      "makeshopId": "000000003490",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【LIGHT BALACLAVA 2】 ライトバラクラバ2 / バラクラバ / 目出し帽 / スキー / スノーボード / マスク",
-      "priceJpy": 3080,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003490/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5876,5 +5867,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-05T23:49:37.920Z"
+  "syncedAt": "2026-12-06T23:54:37.958Z"
 }
