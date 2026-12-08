@@ -5,14 +5,14 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 161
+    "totalProducts": 164
   },
   "brands": [
     {
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 42
+      "productCount": 43
     },
     {
       "slug": "field-earth",
@@ -36,7 +36,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 12
+      "productCount": 14
     },
     {
       "slug": "moss-snowstick",
@@ -144,13 +144,13 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 7
+      "productCount": 9
     },
     {
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 42
+      "productCount": 43
     },
     {
       "slug": "field-earth",
@@ -174,7 +174,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 12
+      "productCount": 14
     },
     {
       "slug": "moss-snowstick",
@@ -282,13 +282,13 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 7
+      "productCount": 9
     },
     {
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 42
+      "productCount": 43
     },
     {
       "slug": "field-earth",
@@ -312,7 +312,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 12
+      "productCount": 14
     },
     {
       "slug": "moss-snowstick",
@@ -420,13 +420,13 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 7
+      "productCount": 9
     },
     {
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 42
+      "productCount": 43
     },
     {
       "slug": "field-earth",
@@ -450,7 +450,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 12
+      "productCount": 14
     },
     {
       "slug": "moss-snowstick",
@@ -558,10 +558,37 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 7
+      "productCount": 9
     }
   ],
   "products": [
+    {
+      "slug": "snowboard-000000004782",
+      "makeshopId": "000000004782",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Smalls Mint Coral】 スモールズ ミントコーラル 2026-2027 MODEL キッズ 子供用 SNOWBOARD スノーボード",
+      "priceJpy": 48400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004782/I61077/page1/order/",
+      "updatedAt": "2026-12-08T05:57:43.834Z"
+    },
+    {
+      "slug": "snowboard-000000002729",
+      "makeshopId": "000000002729",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Smalls Brown / Blue】 スモールズ ブラウン/ブルー 2026-2027 MODEL キッズ 子供用 SNOWBOARD スノーボード",
+      "priceJpy": 48400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002729/I61077/page1/order/",
+      "updatedAt": "2026-12-08T05:57:43.834Z"
+    },
+    {
+      "slug": "snowboard-000000004774",
+      "makeshopId": "000000004774",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【SPOON FISH 141 】スプーンフィッシュ 141cm 2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 135300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004774/I61077/page1/order/",
+      "updatedAt": "2026-12-08T05:57:43.834Z"
+    },
     {
       "slug": "snowboard-000000003719",
       "makeshopId": "000000003719",
@@ -3799,5 +3826,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-06T23:54:06.036Z"
+  "syncedAt": "2026-12-08T05:57:43.834Z"
 }

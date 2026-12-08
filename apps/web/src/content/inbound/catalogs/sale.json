@@ -5,10 +5,19 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 214
+    "totalProducts": 210
   },
   "brands": [],
   "products": [
+    {
+      "slug": "sale-000000003601",
+      "makeshopId": "000000003601",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GMD-S5610RS-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
+      "priceJpy": 10780,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003601/I61093/page1/order/",
+      "updatedAt": "2026-07-02T19:21:02.391Z"
+    },
     {
       "slug": "sale-000000003490",
       "makeshopId": "000000003490",
@@ -424,15 +433,6 @@
       "updatedAt": "2026-09-03T20:29:01.208Z"
     },
     {
-      "slug": "sale-000000003601",
-      "makeshopId": "000000003601",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMD-S5610RS-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 10780,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003601/I61093/page1/order/",
-      "updatedAt": "2026-07-02T19:21:02.391Z"
-    },
-    {
       "slug": "sale-000000003438",
       "makeshopId": "000000003438",
       "brandSlug": "g-shock",
@@ -556,15 +556,6 @@
       "name": "【G-SHOCK】 Gショック GBX-100S-2JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
       "priceJpy": 22880,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002521/I61093/page1/order/",
-      "updatedAt": "2026-07-16T19:05:56.319Z"
-    },
-    {
-      "slug": "sale-000000003693",
-      "makeshopId": "000000003693",
-      "brandSlug": "baby-g",
-      "name": "【BABY-G】 ベビーG BGD-565GC-2JF 【CASIO】 カシオ ベビージー レディース 腕時計 国内正規品",
-      "priceJpy": 10120,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003693/I61093/page1/order/",
       "updatedAt": "2026-07-16T19:05:56.319Z"
     },
     {
@@ -1207,30 +1198,12 @@
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
-      "slug": "sale-000000003387",
-      "makeshopId": "000000003387",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】 へストラ 【EXTREME MITT】 エクストリーム ミット 35161 グローブ 手袋 / 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 25047,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003387/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
       "slug": "sale-000000003388",
       "makeshopId": "000000003388",
       "brandSlug": "hestra",
       "name": "【HESTRA】 へストラ 【HIGHLAND MITT】 ハイランド ミット 31221 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
       "priceJpy": 24750,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003388/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003389",
-      "makeshopId": "000000003389",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】 へストラ 【Heli Ski Mitt】 へリスキー ミット 30571 ミトン グローブ 手袋 / 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 18810,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003389/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -1627,15 +1600,6 @@
       "name": "【THE NORTH FACE】 ザ・ノース・フェイス 【Shukabra Pant】 シュカブラパンツ ユニセックス/スノーボードウェア/パンツ NS62517",
       "priceJpy": 33400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003380/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003018",
-      "makeshopId": "000000003018",
-      "brandSlug": "burton",
-      "name": "【BURTON】 バートン 【MissionRe:Flex】 ミッション 25-26 メンズ 男性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
-      "priceJpy": 30800,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003018/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5867,5 +5831,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-06T23:54:37.958Z"
+  "syncedAt": "2026-12-08T05:58:13.338Z"
 }

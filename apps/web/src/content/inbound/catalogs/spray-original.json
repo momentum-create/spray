@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "spray-original-000000003060",
+      "makeshopId": "000000003060",
+      "brandSlug": "gogglesoc",
+      "name": "★送料無料★ ゴーグルソック 【gogglesoc】 SPRAY Original gogglesoc スキー スノーボード バックカントリー ゴーグル",
+      "priceJpy": 3000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/ct271/page1/order/",
+      "updatedAt": "2026-05-29T06:08:20.775Z"
+    },
+    {
       "slug": "spray-original-000000001925",
       "makeshopId": "000000001925",
       "brandSlug": "other",
@@ -161,15 +170,6 @@
       "priceJpy": 7700,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004570/ct271/page1/order/",
       "updatedAt": "2026-11-07T21:25:46.080Z"
-    },
-    {
-      "slug": "spray-original-000000003060",
-      "makeshopId": "000000003060",
-      "brandSlug": "gogglesoc",
-      "name": "★送料無料★ ゴーグルソック 【gogglesoc】 SPRAY Original gogglesoc スキー スノーボード バックカントリー ゴーグル",
-      "priceJpy": 3000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/ct271/page1/order/",
-      "updatedAt": "2026-05-29T06:08:20.775Z"
     },
     {
       "slug": "spray-original-000000002417",
@@ -1329,5 +1329,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-06T23:54:02.240Z"
+  "syncedAt": "2026-12-08T05:57:40.263Z"
 }

@@ -5,7 +5,7 @@
     "title": "Bindings",
     "titleJa": "バインディング",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct296/",
-    "totalProducts": 110
+    "totalProducts": 112
   },
   "brands": [
     {
@@ -24,7 +24,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 15
+      "productCount": 17
     },
     {
       "slug": "flux",
@@ -66,7 +66,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 15
+      "productCount": 17
     },
     {
       "slug": "flux",
@@ -108,7 +108,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 15
+      "productCount": 17
     },
     {
       "slug": "flux",
@@ -136,6 +136,42 @@
     }
   ],
   "products": [
+    {
+      "slug": "binding-000000004783",
+      "makeshopId": "000000004783",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Step On Smalls Black】 ステップオン スモールズ ブラック 2026-2027 MODEL キッズ 子供用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004783/ct296/page1/order/",
+      "updatedAt": "2026-12-08T05:57:46.095Z"
+    },
+    {
+      "slug": "binding-000000004775",
+      "makeshopId": "000000004775",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Step ON Grom】 ステップオン グロム 2026-2027 MODEL キッズ 子供用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 22000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004775/ct296/page1/order/",
+      "updatedAt": "2026-12-08T05:57:46.095Z"
+    },
+    {
+      "slug": "binding-000000004778",
+      "makeshopId": "000000004778",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Smalls Re:Flex】 スモールズ 2026-2027 MODEL キッズ 子供用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 24200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004778/ct296/page1/order/",
+      "updatedAt": "2026-12-08T05:57:46.095Z"
+    },
+    {
+      "slug": "binding-000000004511",
+      "makeshopId": "000000004511",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【PRO Backcountry Kit】 プロ バックカントリーキット 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 11000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004511/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
     {
       "slug": "binding-000000002823",
       "makeshopId": "000000002823",
@@ -252,15 +288,6 @@
       "priceJpy": 58000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004629/ct296/page1/order/",
       "updatedAt": "2026-11-14T21:57:23.604Z"
-    },
-    {
-      "slug": "binding-000000004511",
-      "makeshopId": "000000004511",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【PRO Backcountry Kit】 プロ バックカントリーキット 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 11000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004511/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
       "slug": "binding-000000004510",
@@ -854,15 +881,6 @@
       "name": "サロモン SALOMON 【DISTRICT】 23-24 MODEL ユニセックス スノーボード ビンディング バインディング スノーボード",
       "priceJpy": 32340,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002293/ct296/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.487Z"
-    },
-    {
-      "slug": "binding-000000003018",
-      "makeshopId": "000000003018",
-      "brandSlug": "burton",
-      "name": "【BURTON】 バートン 【MissionRe:Flex】 ミッション 25-26 メンズ 男性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
-      "priceJpy": 30800,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003018/ct296/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
@@ -2335,5 +2353,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-06T23:54:08.826Z"
+  "syncedAt": "2026-12-08T05:57:46.095Z"
 }

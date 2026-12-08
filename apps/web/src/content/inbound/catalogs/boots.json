@@ -5,7 +5,7 @@
     "title": "Boots",
     "titleJa": "ブーツ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct297/",
-    "totalProducts": 49
+    "totalProducts": 53
   },
   "brands": [
     {
@@ -24,7 +24,37 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct318/",
-      "productCount": 22
+      "productCount": 26
+    },
+    {
+      "slug": "deeluxe",
+      "name": "DEELUXE",
+      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct319/",
+      "productCount": 8
+    },
+    {
+      "slug": "vans",
+      "name": "VANS",
+      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct333/",
+      "productCount": 2
+    },
+    {
+      "slug": "flux",
+      "name": "FLUX",
+      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct317/",
+      "productCount": 6
+    },
+    {
+      "slug": "k2",
+      "name": "K2",
+      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct316/",
+      "productCount": 5
+    },
+    {
+      "slug": "burton",
+      "name": "BURTON",
+      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct318/",
+      "productCount": 26
     },
     {
       "slug": "deeluxe",
@@ -40,6 +70,42 @@
     }
   ],
   "products": [
+    {
+      "slug": "boots-000000004780",
+      "makeshopId": "000000004780",
+      "brandSlug": "burton",
+      "name": "【BURTON 】 バートン 【Smalls BOA Black】 スモールズ BOA ブラック 2026-2027 MODEL キッズ 子供用 KIDS BOOTS ブーツ SNOWBOARD スノーボード",
+      "priceJpy": 25000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004780/ct297/page1/order/",
+      "updatedAt": "2026-12-08T05:57:47.544Z"
+    },
+    {
+      "slug": "boots-000000004777",
+      "makeshopId": "000000004777",
+      "brandSlug": "burton",
+      "name": "【BURTON 】 バートン 【Mini Grom Boots】 ミニグロム ブーツ 2026-2027 MODEL キッズ 子供用 トドラー KIDS BOOTS ブーツ SNOWBOARD スノーボード",
+      "priceJpy": 16500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004777/ct297/page1/order/",
+      "updatedAt": "2026-12-08T05:57:47.544Z"
+    },
+    {
+      "slug": "boots-000000004776",
+      "makeshopId": "000000004776",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Grom Step On Boots】グロム ステップオン ブーツ 2026-2027 MODEL キッズ 子供用 Black BOOTS ブーツ SNOWBOARD スノーボード",
+      "priceJpy": 29000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004776/ct297/page1/order/",
+      "updatedAt": "2026-12-08T05:57:47.544Z"
+    },
+    {
+      "slug": "boots-000000004773",
+      "makeshopId": "000000004773",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Grom BOA 】 グロム BOA Black 2026-2027 MODEL キッズ 子供用 KIDS BOOTS ブーツ SNOWBOARD スノーボード",
+      "priceJpy": 23100,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004773/ct297/page1/order/",
+      "updatedAt": "2026-12-08T05:57:47.544Z"
+    },
     {
       "slug": "boots-000000003219",
       "makeshopId": "000000003219",
@@ -1055,5 +1121,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-06T23:54:09.912Z"
+  "syncedAt": "2026-12-08T05:57:47.544Z"
 }
