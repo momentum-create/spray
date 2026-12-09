@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "backcountry-000000004688",
+      "makeshopId": "000000004688",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
+      "priceJpy": 39000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/ct301/page1/order/",
+      "updatedAt": "2026-11-18T00:30:26.791Z"
+    },
+    {
       "slug": "backcountry-000000002876",
       "makeshopId": "000000002876",
       "brandSlug": "bca",
@@ -53,15 +62,6 @@
       "priceJpy": 8800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002999/ct301/page1/order/",
       "updatedAt": "2026-11-17T01:33:43.781Z"
-    },
-    {
-      "slug": "backcountry-000000004688",
-      "makeshopId": "000000004688",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
-      "priceJpy": 39000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/ct301/page1/order/",
-      "updatedAt": "2026-11-18T00:30:26.791Z"
     },
     {
       "slug": "backcountry-000000002823",
@@ -2042,5 +2042,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-08T05:57:54.669Z"
+  "syncedAt": "2026-12-09T03:12:15.795Z"
 }

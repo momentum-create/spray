@@ -59,6 +59,15 @@
   ],
   "products": [
     {
+      "slug": "hat-000000003494",
+      "makeshopId": "000000003494",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【E-97 BALACLAVA】 E-97 バラクラバ / バラクラバ / 目出し帽 / スキー / スノーボード / マスク",
+      "priceJpy": 3080,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003494/I61098/page1/order/",
+      "updatedAt": "2026-05-29T06:08:31.320Z"
+    },
+    {
       "slug": "hat-000000003490",
       "makeshopId": "000000003490",
       "brandSlug": "orange",
@@ -75,15 +84,6 @@
       "priceJpy": 4510,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004333/I61098/page1/order/",
       "updatedAt": "2026-10-19T21:59:06.819Z"
-    },
-    {
-      "slug": "hat-000000003494",
-      "makeshopId": "000000003494",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【E-97 BALACLAVA】 E-97 バラクラバ / バラクラバ / 目出し帽 / スキー / スノーボード / マスク",
-      "priceJpy": 3080,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003494/I61098/page1/order/",
-      "updatedAt": "2026-05-29T06:08:31.320Z"
     },
     {
       "slug": "hat-000000004331",
@@ -1130,5 +1130,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-08T05:58:04.561Z"
+  "syncedAt": "2026-12-09T03:12:25.050Z"
 }

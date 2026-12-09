@@ -5,14 +5,14 @@
     "title": "Gloves",
     "titleJa": "グローブ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct299/",
-    "totalProducts": 56
+    "totalProducts": 59
   },
   "brands": [
     {
       "slug": "hestra",
       "name": "HESTRA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct336/",
-      "productCount": 14
+      "productCount": 17
     },
     {
       "slug": "deathgrip",
@@ -54,7 +54,7 @@
       "slug": "hestra",
       "name": "HESTRA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct336/",
-      "productCount": 14
+      "productCount": 17
     },
     {
       "slug": "deathgrip",
@@ -94,6 +94,33 @@
     }
   ],
   "products": [
+    {
+      "slug": "gloves-000000004789",
+      "makeshopId": "000000004789",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】 へストラ 【ARMY LEATHER GORE-TEX MITT】アーミー レザー ゴアテックス ミット 3003021 グローブ / バックカントリー / スキー / スノーボード / ミトン",
+      "priceJpy": 28600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004789/ct299/page1/order/",
+      "updatedAt": "2026-12-09T03:12:12.764Z"
+    },
+    {
+      "slug": "gloves-000000003156",
+      "makeshopId": "000000003156",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【ARMY LEATHER GORE-TEX 3-FINGER】アーミー レザー ゴアテックス スリーフィンガー 3003022 グローブ / 手袋 / 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 28600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003156/ct299/page1/order/",
+      "updatedAt": "2026-12-09T03:12:12.764Z"
+    },
+    {
+      "slug": "gloves-000000004787",
+      "makeshopId": "000000004787",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【Powder Gauntlet Mitt】パウダー ガントレット ミット 2026-2027MODEL 31651 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 15400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004787/ct299/page1/order/",
+      "updatedAt": "2026-12-09T03:12:12.764Z"
+    },
     {
       "slug": "gloves-000000003387",
       "makeshopId": "000000003387",
@@ -1221,5 +1248,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-08T05:57:51.883Z"
+  "syncedAt": "2026-12-09T03:12:12.764Z"
 }

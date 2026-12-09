@@ -5,7 +5,7 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 164
+    "totalProducts": 165
   },
   "brands": [
     {
@@ -36,7 +36,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 14
+      "productCount": 15
     },
     {
       "slug": "moss-snowstick",
@@ -144,7 +144,7 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 9
+      "productCount": 10
     },
     {
       "slug": "gentemstick",
@@ -174,7 +174,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 14
+      "productCount": 15
     },
     {
       "slug": "moss-snowstick",
@@ -282,7 +282,7 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 9
+      "productCount": 10
     },
     {
       "slug": "gentemstick",
@@ -312,7 +312,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 14
+      "productCount": 15
     },
     {
       "slug": "moss-snowstick",
@@ -420,7 +420,7 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 9
+      "productCount": 10
     },
     {
       "slug": "gentemstick",
@@ -450,7 +450,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 14
+      "productCount": 15
     },
     {
       "slug": "moss-snowstick",
@@ -558,10 +558,19 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 9
+      "productCount": 10
     }
   ],
   "products": [
+    {
+      "slug": "snowboard-000000004786",
+      "makeshopId": "000000004786",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Smalls Brown / Blue】 スモールズ ブラウン/ブルー 2026-2027 MODEL キッズ 子供用 SNOWBOARD スノーボード",
+      "priceJpy": 48400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004786/I61077/page1/order/",
+      "updatedAt": "2026-12-09T03:12:03.301Z"
+    },
     {
       "slug": "snowboard-000000004782",
       "makeshopId": "000000004782",
@@ -3826,5 +3835,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-08T05:57:43.834Z"
+  "syncedAt": "2026-12-09T03:12:03.301Z"
 }

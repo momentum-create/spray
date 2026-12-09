@@ -5,7 +5,7 @@
     "title": "Bindings",
     "titleJa": "バインディング",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct296/",
-    "totalProducts": 112
+    "totalProducts": 115
   },
   "brands": [
     {
@@ -24,7 +24,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 17
+      "productCount": 20
     },
     {
       "slug": "flux",
@@ -66,7 +66,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 17
+      "productCount": 20
     },
     {
       "slug": "flux",
@@ -108,7 +108,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 17
+      "productCount": 20
     },
     {
       "slug": "flux",
@@ -137,21 +137,48 @@
   ],
   "products": [
     {
-      "slug": "binding-000000004783",
-      "makeshopId": "000000004783",
+      "slug": "binding-000000004790",
+      "makeshopId": "000000004790",
       "brandSlug": "burton",
-      "name": "【BURTON】 バートン 【Step On Smalls Black】 ステップオン スモールズ ブラック 2026-2027 MODEL キッズ 子供用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004783/ct296/page1/order/",
-      "updatedAt": "2026-12-08T05:57:46.095Z"
+      "name": "【BURTON】 バートン 【Step On Cartel X Re:Flex】 ステップオン カーテル X 2026-2027 MODEL メンズ 男性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 52800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004790/ct296/page1/order/",
+      "updatedAt": "2026-12-09T03:12:06.144Z"
+    },
+    {
+      "slug": "binding-000000004788",
+      "makeshopId": "000000004788",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Cartel X Re:Flex】 カーテル X 2026-2027 MODEL メンズ 男性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 52800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004788/ct296/page1/order/",
+      "updatedAt": "2026-12-09T03:12:06.144Z"
     },
     {
       "slug": "binding-000000004775",
       "makeshopId": "000000004775",
       "brandSlug": "burton",
       "name": "【BURTON】 バートン 【Step ON Grom】 ステップオン グロム 2026-2027 MODEL キッズ 子供用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
-      "priceJpy": 22000,
+      "priceJpy": 24200,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004775/ct296/page1/order/",
+      "updatedAt": "2026-12-09T03:12:06.144Z"
+    },
+    {
+      "slug": "binding-000000004785",
+      "makeshopId": "000000004785",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Cartel Re:Flex】 カーテル 2026-2027 MODEL メンズ 男性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 46200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004785/ct296/page1/order/",
+      "updatedAt": "2026-12-09T03:12:06.144Z"
+    },
+    {
+      "slug": "binding-000000004783",
+      "makeshopId": "000000004783",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Step On Smalls Black】 ステップオン スモールズ ブラック 2026-2027 MODEL キッズ 子供用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004783/ct296/page1/order/",
       "updatedAt": "2026-12-08T05:57:46.095Z"
     },
     {
@@ -2353,5 +2380,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-08T05:57:46.095Z"
+  "syncedAt": "2026-12-09T03:12:06.144Z"
 }
