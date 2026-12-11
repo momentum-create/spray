@@ -29,6 +29,33 @@
   ],
   "products": [
     {
+      "slug": "accessories-000000004752",
+      "makeshopId": "000000004752",
+      "brandSlug": "owl",
+      "name": "【OWL】アウル 【GOGGLE CASE】ゴーグルケース goggles / ゴーグル",
+      "priceJpy": 2500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004752/I61079/page1/order/",
+      "updatedAt": "2026-12-03T19:18:51.177Z"
+    },
+    {
+      "slug": "accessories-000000003486",
+      "makeshopId": "000000003486",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【GOGGLE GUARD】 ゴーグルガード / アウトドア / スキー / スノーボード / ブーツバッグ",
+      "priceJpy": 2200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003486/I61079/page1/order/",
+      "updatedAt": "2026-05-29T06:08:33.633Z"
+    },
+    {
+      "slug": "accessories-000000003060",
+      "makeshopId": "000000003060",
+      "brandSlug": "gogglesoc",
+      "name": "★送料無料★ ゴーグルソック 【gogglesoc】 SPRAY Original gogglesoc スキー スノーボード バックカントリー ゴーグル",
+      "priceJpy": 3000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/I61079/page1/order/",
+      "updatedAt": "2026-05-29T06:08:33.633Z"
+    },
+    {
       "slug": "accessories-000000004688",
       "makeshopId": "000000004688",
       "brandSlug": "contour",
@@ -54,15 +81,6 @@
       "priceJpy": 4840,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004689/I61079/page1/order/",
       "updatedAt": "2026-11-18T00:30:39.000Z"
-    },
-    {
-      "slug": "accessories-000000003060",
-      "makeshopId": "000000003060",
-      "brandSlug": "gogglesoc",
-      "name": "★送料無料★ ゴーグルソック 【gogglesoc】 SPRAY Original gogglesoc スキー スノーボード バックカントリー ゴーグル",
-      "priceJpy": 3000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/I61079/page1/order/",
-      "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
       "slug": "accessories-000000001925",
@@ -92,15 +110,6 @@
       "updatedAt": "2026-11-17T01:33:59.120Z"
     },
     {
-      "slug": "accessories-000000003486",
-      "makeshopId": "000000003486",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【GOGGLE GUARD】 ゴーグルガード / アウトドア / スキー / スノーボード / ブーツバッグ",
-      "priceJpy": 2200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003486/I61079/page1/order/",
-      "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
       "slug": "accessories-000000003219",
       "makeshopId": "000000003219",
       "brandSlug": "hestra",
@@ -126,15 +135,6 @@
       "priceJpy": 6600,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003588/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000004752",
-      "makeshopId": "000000004752",
-      "brandSlug": "owl",
-      "name": "【OWL】アウル 【GOGGLE CASE】ゴーグルケース goggles / ゴーグル",
-      "priceJpy": 2500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004752/I61079/page1/order/",
-      "updatedAt": "2026-12-03T19:18:51.177Z"
     },
     {
       "slug": "accessories-000000002998",
@@ -2626,5 +2626,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-10T07:20:06.074Z"
+  "syncedAt": "2026-12-11T08:52:35.055Z"
 }

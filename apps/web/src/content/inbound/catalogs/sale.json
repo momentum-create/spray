@@ -5,10 +5,19 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 210
+    "totalProducts": 209
   },
   "brands": [],
   "products": [
+    {
+      "slug": "sale-000000003486",
+      "makeshopId": "000000003486",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【GOGGLE GUARD】 ゴーグルガード / アウトドア / スキー / スノーボード / ブーツバッグ",
+      "priceJpy": 2200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003486/I61093/page1/order/",
+      "updatedAt": "2026-05-29T06:08:35.490Z"
+    },
     {
       "slug": "sale-000000003494",
       "makeshopId": "000000003494",
@@ -34,15 +43,6 @@
       "name": "【oran'ge】 オレンジ 【LIGHT BALACLAVA 2】 ライトバラクラバ2 / バラクラバ / 目出し帽 / スキー / スノーボード / マスク",
       "priceJpy": 3080,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003490/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003486",
-      "makeshopId": "000000003486",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【GOGGLE GUARD】 ゴーグルガード / アウトドア / スキー / スノーボード / ブーツバッグ",
-      "priceJpy": 2200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003486/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -286,15 +286,6 @@
       "name": "【G-SHOCK】 Gショック GMA-P2100PC-4AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
       "priceJpy": 14960,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004156/I61093/page1/order/",
-      "updatedAt": "2026-07-17T19:03:36.152Z"
-    },
-    {
-      "slug": "sale-000000004157",
-      "makeshopId": "000000004157",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMA-P2100PC-7AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 14960,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004157/I61093/page1/order/",
       "updatedAt": "2026-07-17T19:03:36.152Z"
     },
     {
@@ -5831,5 +5822,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-10T07:20:10.062Z"
+  "syncedAt": "2026-12-11T08:52:38.509Z"
 }

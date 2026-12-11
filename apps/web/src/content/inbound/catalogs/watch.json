@@ -5,14 +5,14 @@
     "title": "Watches",
     "titleJa": "時計",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61066/",
-    "totalProducts": 139
+    "totalProducts": 138
   },
   "brands": [
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 105
+      "productCount": 104
     },
     {
       "slug": "baby-g",
@@ -42,7 +42,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 105
+      "productCount": 104
     },
     {
       "slug": "baby-g",
@@ -72,7 +72,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 105
+      "productCount": 104
     },
     {
       "slug": "baby-g",
@@ -100,6 +100,15 @@
     }
   ],
   "products": [
+    {
+      "slug": "watch-000000003359",
+      "makeshopId": "000000003359",
+      "brandSlug": "casio",
+      "name": "【CASIO】 カシオ CASIO CLASSIC LF-30W-1AJF 腕時計 国内正規品",
+      "priceJpy": 4400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003359/I61066/page1/order/",
+      "updatedAt": "2026-05-29T06:08:30.635Z"
+    },
     {
       "slug": "watch-000000003601",
       "makeshopId": "000000003601",
@@ -683,15 +692,6 @@
       "name": "【G-SHOCK】 Gショック GMA-P2100PC-4AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
       "priceJpy": 14960,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004156/I61066/page1/order/",
-      "updatedAt": "2026-07-17T19:03:24.533Z"
-    },
-    {
-      "slug": "watch-000000004157",
-      "makeshopId": "000000004157",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMA-P2100PC-7AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 14960,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004157/I61066/page1/order/",
       "updatedAt": "2026-07-17T19:03:24.533Z"
     },
     {
@@ -1286,15 +1286,6 @@
       "name": "【CASIO】 カシオ CASIO CLASSIC LF-30W-2AJF 腕時計 国内正規品",
       "priceJpy": 4400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003360/I61066/page1/order/",
-      "updatedAt": "2026-05-29T06:08:30.635Z"
-    },
-    {
-      "slug": "watch-000000003359",
-      "makeshopId": "000000003359",
-      "brandSlug": "casio",
-      "name": "【CASIO】 カシオ CASIO CLASSIC LF-30W-1AJF 腕時計 国内正規品",
-      "priceJpy": 4400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003359/I61066/page1/order/",
       "updatedAt": "2026-05-29T06:08:30.635Z"
     },
     {
@@ -4344,5 +4335,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-10T07:19:59.220Z"
+  "syncedAt": "2026-12-11T08:52:29.028Z"
 }

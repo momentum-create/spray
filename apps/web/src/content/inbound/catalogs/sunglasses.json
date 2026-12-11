@@ -5,7 +5,7 @@
     "title": "Sunglasses",
     "titleJa": "サングラス",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61109/",
-    "totalProducts": 32
+    "totalProducts": 31
   },
   "brands": [],
   "products": [
@@ -214,15 +214,6 @@
       "name": "【OAKLEY】 オークリー 【Castel】 カステル Matte Black/Prizm Dark Golf OO9147",
       "priceJpy": 24310,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003973/I61109/page1/order/",
-      "updatedAt": "2026-06-09T20:05:24.074Z"
-    },
-    {
-      "slug": "sunglasses-000000003974",
-      "makeshopId": "000000003974",
-      "brandSlug": "oakley",
-      "name": "【OAKLEY】 オークリー 【Frogskins (A)】 フロッグスキン Polished Clear/Prizm Violet OO9245",
-      "priceJpy": 20020,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003974/I61109/page1/order/",
       "updatedAt": "2026-06-09T20:05:24.074Z"
     },
     {
@@ -710,5 +701,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-10T07:20:00.024Z"
+  "syncedAt": "2026-12-11T08:52:29.583Z"
 }
