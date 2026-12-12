@@ -5,7 +5,7 @@
     "title": "Accessories",
     "titleJa": "小物・アクセサリー他",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61079/",
-    "totalProducts": 136
+    "totalProducts": 135
   },
   "brands": [
     {
@@ -28,6 +28,15 @@
     }
   ],
   "products": [
+    {
+      "slug": "accessories-000000004688",
+      "makeshopId": "000000004688",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
+      "priceJpy": 39000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/I61079/page1/order/",
+      "updatedAt": "2026-11-18T00:30:39.000Z"
+    },
     {
       "slug": "accessories-000000004752",
       "makeshopId": "000000004752",
@@ -54,15 +63,6 @@
       "priceJpy": 3000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000004688",
-      "makeshopId": "000000004688",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
-      "priceJpy": 39000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/I61079/page1/order/",
-      "updatedAt": "2026-11-18T00:30:39.000Z"
     },
     {
       "slug": "accessories-000000003401",
@@ -783,15 +783,6 @@
       "priceJpy": 330,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000000309/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000003950",
-      "makeshopId": "000000003950",
-      "brandSlug": "the-north-face",
-      "name": "【THE NORTH FACE】 ザ・ノース・フェイス 【TNF Care Repair Patch】 TNFケアリペアパッチ NN32440 補修シール",
-      "priceJpy": 2200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003950/I61079/page1/order/",
-      "updatedAt": "2026-05-31T19:14:12.312Z"
     },
     {
       "slug": "accessories-000000003410",
@@ -2626,5 +2617,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-11T08:52:35.055Z"
+  "syncedAt": "2026-12-12T09:09:41.229Z"
 }

@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "spray-original-000000004618",
+      "makeshopId": "000000004618",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×Spray166③】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004618/ct271/page1/order/",
+      "updatedAt": "2026-11-13T23:13:21.076Z"
+    },
+    {
       "slug": "spray-original-000000004124",
       "makeshopId": "000000004124",
       "brandSlug": "slab-spray",
@@ -80,15 +89,6 @@
       "priceJpy": 1650,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/ct271/page1/order/",
       "updatedAt": "2026-09-12T20:10:06.495Z"
-    },
-    {
-      "slug": "spray-original-000000004618",
-      "makeshopId": "000000004618",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×Spray166③】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004618/ct271/page1/order/",
-      "updatedAt": "2026-11-13T23:13:21.076Z"
     },
     {
       "slug": "spray-original-000000004620",
@@ -1329,5 +1329,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-11T08:52:07.133Z"
+  "syncedAt": "2026-12-12T09:09:11.143Z"
 }

@@ -5,7 +5,7 @@
     "title": "Bindings",
     "titleJa": "バインディング",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct296/",
-    "totalProducts": 115
+    "totalProducts": 117
   },
   "brands": [
     {
@@ -18,13 +18,13 @@
       "slug": "spark-r-amp-d",
       "name": "SPARK R&amp;D",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct315/",
-      "productCount": 37
+      "productCount": 36
     },
     {
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 20
+      "productCount": 23
     },
     {
       "slug": "flux",
@@ -60,13 +60,13 @@
       "slug": "spark-r-amp-d",
       "name": "SPARK R&amp;D",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct315/",
-      "productCount": 37
+      "productCount": 36
     },
     {
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 20
+      "productCount": 23
     },
     {
       "slug": "flux",
@@ -102,13 +102,13 @@
       "slug": "spark-r-amp-d",
       "name": "SPARK R&amp;D",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct315/",
-      "productCount": 37
+      "productCount": 36
     },
     {
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 20
+      "productCount": 23
     },
     {
       "slug": "flux",
@@ -136,6 +136,33 @@
     }
   ],
   "products": [
+    {
+      "slug": "binding-000000004800",
+      "makeshopId": "000000004800",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Step On Genesis Re:Flex】 ステップオン ジェネシス 2026-2027 MODEL メンズ 男性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 66000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004800/ct296/page1/order/",
+      "updatedAt": "2026-12-12T09:09:17.775Z"
+    },
+    {
+      "slug": "binding-000000004799",
+      "makeshopId": "000000004799",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Genesis Re:Flex】 ジェネシス 2026-2027 MODEL メンズ 男性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 66000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004799/ct296/page1/order/",
+      "updatedAt": "2026-12-12T09:09:17.775Z"
+    },
+    {
+      "slug": "binding-000000004798",
+      "makeshopId": "000000004798",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Freestyle Re:Flex】 フリースタイル 2026-2027 MODEL メンズ 男性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 24200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004798/ct296/page1/order/",
+      "updatedAt": "2026-12-12T09:09:17.775Z"
+    },
     {
       "slug": "binding-000000004790",
       "makeshopId": "000000004790",
@@ -836,15 +863,6 @@
       "name": "【UNION】ユニオン 【Strata】ストラータ 25-26 MODEL / Black ビンディング バインディング スノーボード",
       "priceJpy": 34300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003542/ct296/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.487Z"
-    },
-    {
-      "slug": "binding-000000002278",
-      "makeshopId": "000000002278",
-      "brandSlug": "arc-st",
-      "name": "スパーク SPARK R&D 【Arc ST】 Splitboard Bindings バインディング スノーボード スプリットボード",
-      "priceJpy": 73700,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002278/ct296/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
@@ -2380,5 +2398,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-11T08:52:13.624Z"
+  "syncedAt": "2026-12-12T09:09:17.775Z"
 }

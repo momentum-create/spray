@@ -5,7 +5,7 @@
     "title": "Boots",
     "titleJa": "ブーツ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct297/",
-    "totalProducts": 54
+    "totalProducts": 56
   },
   "brands": [
     {
@@ -24,7 +24,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct318/",
-      "productCount": 27
+      "productCount": 29
     },
     {
       "slug": "deeluxe",
@@ -54,7 +54,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct318/",
-      "productCount": 27
+      "productCount": 29
     },
     {
       "slug": "deeluxe",
@@ -70,6 +70,24 @@
     }
   ],
   "products": [
+    {
+      "slug": "boots-000000004802",
+      "makeshopId": "000000004802",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Highshot Step On Boots】ハイショット ステップオン ブーツ 2026-2027 MODEL Black メンズ 男性用 BOOTS ブーツ SNOWBOARD スノーボード",
+      "priceJpy": 49500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004802/ct297/page1/order/",
+      "updatedAt": "2026-12-12T09:09:18.854Z"
+    },
+    {
+      "slug": "boots-000000004801",
+      "makeshopId": "000000004801",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Highshot Plus Step On Boots】ハイショット プラス ステップオン ブーツ 2026-2027 MODEL メンズ 男性用 BOOTS ブーツ SNOWBOARD スノーボード",
+      "priceJpy": 62700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004801/ct297/page1/order/",
+      "updatedAt": "2026-12-12T09:09:18.854Z"
+    },
     {
       "slug": "boots-000000004773",
       "makeshopId": "000000004773",
@@ -1130,5 +1148,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-11T08:52:14.828Z"
+  "syncedAt": "2026-12-12T09:09:18.854Z"
 }

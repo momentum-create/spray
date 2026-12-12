@@ -5,10 +5,19 @@
     "title": "Jackets & Outerwear",
     "titleJa": "ジャケット・アウター",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct308/",
-    "totalProducts": 36
+    "totalProducts": 37
   },
   "brands": [],
   "products": [
+    {
+      "slug": "jacket-000000004805",
+      "makeshopId": "000000004805",
+      "brandSlug": "afdicegear-poler",
+      "name": "【AFDICEGEAR×POLER】 AFD×ポーラー 【AFD×POLER COACH JACKET】26-27 コーチジャケット コラボモデル 263MCV0010",
+      "priceJpy": 25300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004805/ct308/page1/order/",
+      "updatedAt": "2026-12-12T09:09:29.557Z"
+    },
     {
       "slug": "jacket-000000004755",
       "makeshopId": "000000004755",
@@ -788,5 +797,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-11T08:52:25.142Z"
+  "syncedAt": "2026-12-12T09:09:29.557Z"
 }
