@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "sunglasses-000000004000",
+      "makeshopId": "000000004000",
+      "brandSlug": "fullon",
+      "name": "【Fullon】 フローン 【FGL 005-1】 サングラス 偏光 調光レンズ",
+      "priceJpy": 6930,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004000/I61109/page1/order/",
+      "updatedAt": "2026-07-22T19:13:03.658Z"
+    },
+    {
       "slug": "sunglasses-000000004130",
       "makeshopId": "000000004130",
       "brandSlug": "dang-shades",
@@ -79,15 +88,6 @@
       "name": "【Fullon】 フローン 【FGL 005-3】 サングラス 偏光 調光レンズ",
       "priceJpy": 6930,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004002/I61109/page1/order/",
-      "updatedAt": "2026-07-22T19:13:03.658Z"
-    },
-    {
-      "slug": "sunglasses-000000004000",
-      "makeshopId": "000000004000",
-      "brandSlug": "fullon",
-      "name": "【Fullon】 フローン 【FGL 005-1】 サングラス 偏光 調光レンズ",
-      "priceJpy": 6930,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004000/I61109/page1/order/",
       "updatedAt": "2026-07-22T19:13:03.658Z"
     },
     {
@@ -701,5 +701,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-13T06:42:04.506Z"
+  "syncedAt": "2026-12-13T07:18:25.519Z"
 }

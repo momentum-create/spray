@@ -29,6 +29,24 @@
   ],
   "products": [
     {
+      "slug": "accessories-000000003060",
+      "makeshopId": "000000003060",
+      "brandSlug": "gogglesoc",
+      "name": "★送料無料★ ゴーグルソック 【gogglesoc】 SPRAY Original gogglesoc スキー スノーボード バックカントリー ゴーグル",
+      "priceJpy": 3000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/I61079/page1/order/",
+      "updatedAt": "2026-05-29T06:08:33.633Z"
+    },
+    {
+      "slug": "accessories-000000004689",
+      "makeshopId": "000000004689",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【Cleaning spray】クリーニングスプレー バックカントリー スプリットボードスキン",
+      "priceJpy": 4840,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004689/I61079/page1/order/",
+      "updatedAt": "2026-11-18T00:30:39.000Z"
+    },
+    {
       "slug": "accessories-000000004688",
       "makeshopId": "000000004688",
       "brandSlug": "contour",
@@ -56,15 +74,6 @@
       "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
-      "slug": "accessories-000000003060",
-      "makeshopId": "000000003060",
-      "brandSlug": "gogglesoc",
-      "name": "★送料無料★ ゴーグルソック 【gogglesoc】 SPRAY Original gogglesoc スキー スノーボード バックカントリー ゴーグル",
-      "priceJpy": 3000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/I61079/page1/order/",
-      "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
       "slug": "accessories-000000003401",
       "makeshopId": "000000003401",
       "brandSlug": "uchiko",
@@ -72,15 +81,6 @@
       "priceJpy": 4980,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003401/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000004689",
-      "makeshopId": "000000004689",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【Cleaning spray】クリーニングスプレー バックカントリー スプリットボードスキン",
-      "priceJpy": 4840,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004689/I61079/page1/order/",
-      "updatedAt": "2026-11-18T00:30:39.000Z"
     },
     {
       "slug": "accessories-000000001925",
@@ -2617,5 +2617,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-13T06:42:04.879Z"
+  "syncedAt": "2026-12-13T07:18:31.951Z"
 }

@@ -10,13 +10,22 @@
   "brands": [],
   "products": [
     {
-      "slug": "wax-maintenance-000000003200",
-      "makeshopId": "000000003200",
-      "brandSlug": "coslabo-wax",
-      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE SUMI 100ml】リキッド ザ スミ / 液体 / メンテナンス",
-      "priceJpy": 4400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003200/ct357/page1/order/",
-      "updatedAt": "2026-11-15T22:27:44.216Z"
+      "slug": "wax-maintenance-000000004771",
+      "makeshopId": "000000004771",
+      "brandSlug": "topcoat",
+      "name": "【TOPCOAT】トップコート いぐっちゃん監修 スノーボード コーティング",
+      "priceJpy": 2980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004771/ct357/page1/order/",
+      "updatedAt": "2026-12-06T23:54:17.773Z"
+    },
+    {
+      "slug": "wax-maintenance-000000004770",
+      "makeshopId": "000000004770",
+      "brandSlug": "snowcoat",
+      "name": "【SNOWCOAT】スノーコート いぐっちゃん監修 スノーボード コーティング",
+      "priceJpy": 5490,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004770/ct357/page1/order/",
+      "updatedAt": "2026-12-06T23:54:17.773Z"
     },
     {
       "slug": "wax-maintenance-000000003202",
@@ -26,6 +35,15 @@
       "priceJpy": 1100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003202/ct357/page1/order/",
       "updatedAt": "2026-05-29T06:08:25.388Z"
+    },
+    {
+      "slug": "wax-maintenance-000000003200",
+      "makeshopId": "000000003200",
+      "brandSlug": "coslabo-wax",
+      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE SUMI 100ml】リキッド ザ スミ / 液体 / メンテナンス",
+      "priceJpy": 4400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003200/ct357/page1/order/",
+      "updatedAt": "2026-11-15T22:27:44.216Z"
     },
     {
       "slug": "wax-maintenance-000000004124",
@@ -62,24 +80,6 @@
       "priceJpy": 2200,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003219/ct357/page1/order/",
       "updatedAt": "2026-10-08T22:52:01.044Z"
-    },
-    {
-      "slug": "wax-maintenance-000000004771",
-      "makeshopId": "000000004771",
-      "brandSlug": "topcoat",
-      "name": "【TOPCOAT】トップコート いぐっちゃん監修 スノーボード コーティング",
-      "priceJpy": 2980,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004771/ct357/page1/order/",
-      "updatedAt": "2026-12-06T23:54:17.773Z"
-    },
-    {
-      "slug": "wax-maintenance-000000004770",
-      "makeshopId": "000000004770",
-      "brandSlug": "snowcoat",
-      "name": "【SNOWCOAT】スノーコート いぐっちゃん監修 スノーボード コーティング",
-      "priceJpy": 5490,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004770/ct357/page1/order/",
-      "updatedAt": "2026-12-06T23:54:17.773Z"
     },
     {
       "slug": "wax-maintenance-000000004122",
@@ -401,5 +401,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-13T06:42:03.423Z"
+  "syncedAt": "2026-12-13T07:18:17.023Z"
 }

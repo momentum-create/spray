@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "backcountry-000000004689",
+      "makeshopId": "000000004689",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【Cleaning spray】クリーニングスプレー バックカントリー スプリットボードスキン",
+      "priceJpy": 4840,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004689/ct301/page1/order/",
+      "updatedAt": "2026-11-18T00:30:26.791Z"
+    },
+    {
       "slug": "backcountry-000000004688",
       "makeshopId": "000000004688",
       "brandSlug": "contour",
@@ -44,15 +53,6 @@
       "priceJpy": 11000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004511/ct301/page1/order/",
       "updatedAt": "2026-10-18T20:04:35.791Z"
-    },
-    {
-      "slug": "backcountry-000000004689",
-      "makeshopId": "000000004689",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【Cleaning spray】クリーニングスプレー バックカントリー スプリットボードスキン",
-      "priceJpy": 4840,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004689/ct301/page1/order/",
-      "updatedAt": "2026-11-18T00:30:26.791Z"
     },
     {
       "slug": "backcountry-000000002999",
@@ -2033,5 +2033,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-13T06:42:02.471Z"
+  "syncedAt": "2026-12-13T07:18:16.166Z"
 }

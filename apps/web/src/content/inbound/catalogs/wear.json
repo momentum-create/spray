@@ -5,7 +5,7 @@
     "title": "Wear",
     "titleJa": "ウェア",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct298/",
-    "totalProducts": 56
+    "totalProducts": 58
   },
   "brands": [
     {
@@ -94,6 +94,24 @@
     }
   ],
   "products": [
+    {
+      "slug": "wear-000000004809",
+      "makeshopId": "000000004809",
+      "brandSlug": "afdicegear-poler",
+      "name": "【AFDICEGEAR×POLER】 AFD×ポーラー 【3.0L STORM PROOF CARGO BIB PANTS】 26-27 263MCV0002 スノーボード ビブパンツ コラボモデル",
+      "priceJpy": 51700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004809/ct298/page1/order/",
+      "updatedAt": "2026-12-13T07:18:09.752Z"
+    },
+    {
+      "slug": "wear-000000004808",
+      "makeshopId": "000000004808",
+      "brandSlug": "afdicegear-poler",
+      "name": "【AFDICEGEAR×POLER】 AFD×ポーラー 【AFD×POLER 3.0L M65 STORM PROOF JACKET】 26-27 263MCV0001 スノーボード コラボモデル",
+      "priceJpy": 53900,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004808/ct298/page1/order/",
+      "updatedAt": "2026-12-13T07:18:09.752Z"
+    },
     {
       "slug": "wear-000000004757",
       "makeshopId": "000000004757",
@@ -1228,5 +1246,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-13T06:41:58.853Z"
+  "syncedAt": "2026-12-13T07:18:09.752Z"
 }

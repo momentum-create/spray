@@ -5,7 +5,7 @@
     "title": "Boots",
     "titleJa": "ブーツ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct297/",
-    "totalProducts": 56
+    "totalProducts": 55
   },
   "brands": [
     {
@@ -24,7 +24,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct318/",
-      "productCount": 29
+      "productCount": 28
     },
     {
       "slug": "deeluxe",
@@ -54,7 +54,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct318/",
-      "productCount": 29
+      "productCount": 28
     },
     {
       "slug": "deeluxe",
@@ -383,15 +383,6 @@
       "name": "【DEELUXE】ディーラックス 【CTF LINER】カスタム サーモフィット ライナー 2025-2026 スノーボード ブーツ インナー 熱成型 シーティーエフ",
       "priceJpy": 33000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003230/ct297/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.942Z"
-    },
-    {
-      "slug": "boots-000000003377",
-      "makeshopId": "000000003377",
-      "brandSlug": "burton",
-      "name": "【BURTON 】 バートン 【Smalls BOA】 スモールズ BOA Black 25-26 キッズ 子供用 KIDS ブーツ SNOWBOARD スノーボード",
-      "priceJpy": 22000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003377/ct297/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.942Z"
     },
     {
@@ -1218,5 +1209,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-13T06:41:58.851Z"
+  "syncedAt": "2026-12-13T07:18:07.767Z"
 }

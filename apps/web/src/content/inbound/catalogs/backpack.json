@@ -5,7 +5,7 @@
     "title": "Backpacks",
     "titleJa": "バックパック",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct300/",
-    "totalProducts": 18
+    "totalProducts": 19
   },
   "brands": [],
   "products": [
@@ -17,6 +17,15 @@
       "priceJpy": 28600,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004730/ct300/page1/order/",
       "updatedAt": "2026-12-01T08:18:44.352Z"
+    },
+    {
+      "slug": "backpack-000000004807",
+      "makeshopId": "000000004807",
+      "brandSlug": "rain-or-shine",
+      "name": "【RAIN OR SHINE】レイン オア シャイン 【SC13L POLeR Collaboration】ポーラー コラボレーション アウトドア / スキー / スノーボード / バックカントリー / バックパック",
+      "priceJpy": 28600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004807/ct300/page1/order/",
+      "updatedAt": "2026-12-13T07:18:13.547Z"
     },
     {
       "slug": "backpack-000000003029",
@@ -391,5 +400,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-13T06:42:02.470Z"
+  "syncedAt": "2026-12-13T07:18:13.547Z"
 }

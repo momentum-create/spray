@@ -5,7 +5,7 @@
     "title": "Bindings",
     "titleJa": "バインディング",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct296/",
-    "totalProducts": 117
+    "totalProducts": 116
   },
   "brands": [
     {
@@ -36,7 +36,7 @@
       "slug": "union",
       "name": "UNION",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct329/",
-      "productCount": 15
+      "productCount": 14
     },
     {
       "slug": "salomon",
@@ -78,7 +78,7 @@
       "slug": "union",
       "name": "UNION",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct329/",
-      "productCount": 15
+      "productCount": 14
     },
     {
       "slug": "salomon",
@@ -120,7 +120,7 @@
       "slug": "union",
       "name": "UNION",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct329/",
-      "productCount": 15
+      "productCount": 14
     },
     {
       "slug": "salomon",
@@ -854,15 +854,6 @@
       "name": "【FLUX】フラックス 【DSL】 2022-2023 MODEL ビンディング バインディング スノーボード",
       "priceJpy": 29260,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003541/ct296/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.487Z"
-    },
-    {
-      "slug": "binding-000000003542",
-      "makeshopId": "000000003542",
-      "brandSlug": "union",
-      "name": "【UNION】ユニオン 【Strata】ストラータ 25-26 MODEL / Black ビンディング バインディング スノーボード",
-      "priceJpy": 34300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003542/ct296/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
@@ -2488,5 +2479,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-13T06:41:55.542Z"
+  "syncedAt": "2026-12-13T07:18:06.225Z"
 }
