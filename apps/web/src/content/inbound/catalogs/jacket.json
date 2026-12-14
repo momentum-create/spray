@@ -5,10 +5,28 @@
     "title": "Jackets & Outerwear",
     "titleJa": "ジャケット・アウター",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct308/",
-    "totalProducts": 37
+    "totalProducts": 38
   },
   "brands": [],
   "products": [
+    {
+      "slug": "jacket-000000004811",
+      "makeshopId": "000000004811",
+      "brandSlug": "afdicegear-poler",
+      "name": "【AFDICEGEAR×POLER】 AFD×ポーラー 【AFD×POLER REVERSIBLE QUILTED JACKET】 26-27 263MCV0006 カーディガン キルティングジャケット",
+      "priceJpy": 29700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004811/ct308/page1/order/",
+      "updatedAt": "2026-12-14T07:22:02.483Z"
+    },
+    {
+      "slug": "jacket-000000004494",
+      "makeshopId": "000000004494",
+      "brandSlug": "mont-bell",
+      "name": "【mont-bell】 モンベル 【Thermaland Parka Men's】 サーマランド パーカ Men's #1101566 / メンズ / 男性用 / リバーシブル / アウトドア / 登山",
+      "priceJpy": 14801,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004494/ct308/page1/order/",
+      "updatedAt": "2026-10-16T20:29:11.635Z"
+    },
     {
       "slug": "jacket-000000004805",
       "makeshopId": "000000004805",
@@ -79,15 +97,6 @@
       "name": "【mont-bell】 モンベル 【Thermaland Parka Women's】 サーマランド パーカ Women's #1101567 / ウィメンズ / 女性用 / リバーシブル / アウトドア / 登山",
       "priceJpy": 14300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004495/ct308/page1/order/",
-      "updatedAt": "2026-10-16T20:29:11.635Z"
-    },
-    {
-      "slug": "jacket-000000004494",
-      "makeshopId": "000000004494",
-      "brandSlug": "mont-bell",
-      "name": "【mont-bell】 モンベル 【Thermaland Parka Men's】 サーマランド パーカ Men's #1101566 / メンズ / 男性用 / リバーシブル / アウトドア / 登山",
-      "priceJpy": 14801,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004494/ct308/page1/order/",
       "updatedAt": "2026-10-16T20:29:11.635Z"
     },
     {
@@ -807,5 +816,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-13T07:18:19.936Z"
+  "syncedAt": "2026-12-14T07:22:02.483Z"
 }

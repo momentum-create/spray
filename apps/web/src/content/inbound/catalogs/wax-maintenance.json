@@ -10,6 +10,24 @@
   "brands": [],
   "products": [
     {
+      "slug": "wax-maintenance-000000003198",
+      "makeshopId": "000000003198",
+      "brandSlug": "coslabo-wax",
+      "name": "【COSLABO WAX】コスラボ ワックス 【POWER FIT CORK 2】パワー フィット コルク 2 / 液体 / 固形 / メンテナンス",
+      "priceJpy": 1100,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003198/ct357/page1/order/",
+      "updatedAt": "2026-11-17T01:33:44.177Z"
+    },
+    {
+      "slug": "wax-maintenance-000000004123",
+      "makeshopId": "000000004123",
+      "brandSlug": "slab-spray",
+      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：S】カーボンス クレーパー サイズ：S ワックス / WAX / メンテナンス",
+      "priceJpy": 1980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004123/ct357/page1/order/",
+      "updatedAt": "2026-07-12T19:01:37.852Z"
+    },
+    {
       "slug": "wax-maintenance-000000004771",
       "makeshopId": "000000004771",
       "brandSlug": "topcoat",
@@ -64,15 +82,6 @@
       "updatedAt": "2026-08-30T20:31:53.595Z"
     },
     {
-      "slug": "wax-maintenance-000000004123",
-      "makeshopId": "000000004123",
-      "brandSlug": "slab-spray",
-      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：S】カーボンス クレーパー サイズ：S ワックス / WAX / メンテナンス",
-      "priceJpy": 1980,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004123/ct357/page1/order/",
-      "updatedAt": "2026-07-12T19:01:37.852Z"
-    },
-    {
       "slug": "wax-maintenance-000000003219",
       "makeshopId": "000000003219",
       "brandSlug": "hestra",
@@ -116,15 +125,6 @@
       "priceJpy": 3300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003196/ct357/page1/order/",
       "updatedAt": "2026-11-15T22:27:44.216Z"
-    },
-    {
-      "slug": "wax-maintenance-000000003198",
-      "makeshopId": "000000003198",
-      "brandSlug": "coslabo-wax",
-      "name": "【COSLABO WAX】コスラボ ワックス 【POWER FIT CORK 2】パワー フィット コルク 2 / 液体 / 固形 / メンテナンス",
-      "priceJpy": 1100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003198/ct357/page1/order/",
-      "updatedAt": "2026-11-17T01:33:44.177Z"
     },
     {
       "slug": "wax-maintenance-000000003201",
@@ -401,5 +401,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-13T07:18:17.023Z"
+  "syncedAt": "2026-12-14T07:21:59.678Z"
 }
