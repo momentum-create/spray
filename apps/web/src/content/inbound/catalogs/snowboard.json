@@ -5,7 +5,7 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 163
+    "totalProducts": 162
   },
   "brands": [
     {
@@ -18,7 +18,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 32
+      "productCount": 31
     },
     {
       "slug": "tj-brand",
@@ -156,7 +156,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 32
+      "productCount": 31
     },
     {
       "slug": "tj-brand",
@@ -294,7 +294,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 32
+      "productCount": 31
     },
     {
       "slug": "tj-brand",
@@ -432,7 +432,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 32
+      "productCount": 31
     },
     {
       "slug": "tj-brand",
@@ -563,6 +563,15 @@
   ],
   "products": [
     {
+      "slug": "snowboard-000000003867",
+      "makeshopId": "000000003867",
+      "brandSlug": "field-earth",
+      "name": "【FIELD EARTH】フィールド アース 【G 153】2026-2027MODEL スノーボード バックカントリー カービング",
+      "priceJpy": 99000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003867/I61077/page1/order/",
+      "updatedAt": "2026-10-11T21:27:08.703Z"
+    },
+    {
       "slug": "snowboard-000000003860",
       "makeshopId": "000000003860",
       "brandSlug": "field-earth",
@@ -606,15 +615,6 @@
       "priceJpy": 160600,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003718/I61077/page1/order/",
       "updatedAt": "2026-09-19T20:00:54.969Z"
-    },
-    {
-      "slug": "snowboard-000000003876",
-      "makeshopId": "000000003876",
-      "brandSlug": "field-earth",
-      "name": "【FIELD EARTH】フィールド アース 【Q 144】2026-2027MODEL スノーボード バックカントリー カービング",
-      "priceJpy": 97900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003876/I61077/page1/order/",
-      "updatedAt": "2026-10-04T20:51:02.963Z"
     },
     {
       "slug": "snowboard-000000004786",
@@ -1109,15 +1109,6 @@
       "name": "【FIELD EARTH】フィールド アース 【G 147】2026-2027MODEL スノーボード バックカントリー カービング",
       "priceJpy": 99000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003866/I61077/page1/order/",
-      "updatedAt": "2026-10-11T21:27:08.703Z"
-    },
-    {
-      "slug": "snowboard-000000003867",
-      "makeshopId": "000000003867",
-      "brandSlug": "field-earth",
-      "name": "【FIELD EARTH】フィールド アース 【G 153】2026-2027MODEL スノーボード バックカントリー カービング",
-      "priceJpy": 99000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003867/I61077/page1/order/",
       "updatedAt": "2026-10-11T21:27:08.703Z"
     },
     {
@@ -3857,5 +3848,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-14T07:21:48.886Z"
+  "syncedAt": "2026-12-15T13:41:14.746Z"
 }

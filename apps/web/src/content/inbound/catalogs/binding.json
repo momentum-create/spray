@@ -5,7 +5,7 @@
     "title": "Bindings",
     "titleJa": "バインディング",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct296/",
-    "totalProducts": 116
+    "totalProducts": 117
   },
   "brands": [
     {
@@ -24,7 +24,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 23
+      "productCount": 24
     },
     {
       "slug": "flux",
@@ -66,7 +66,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 23
+      "productCount": 24
     },
     {
       "slug": "flux",
@@ -108,7 +108,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 23
+      "productCount": 24
     },
     {
       "slug": "flux",
@@ -144,6 +144,15 @@
       "priceJpy": 14850,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002823/ct296/page1/order/",
       "updatedAt": "2026-10-17T20:05:18.155Z"
+    },
+    {
+      "slug": "binding-000000004816",
+      "makeshopId": "000000004816",
+      "brandSlug": "burton",
+      "name": "【BURTON】 バートン 【Malavite】 マラビータ 2026-2027 MODEL メンズ 男性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
+      "priceJpy": 41800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004816/ct296/page1/order/",
+      "updatedAt": "2026-12-15T13:41:16.915Z"
     },
     {
       "slug": "binding-000000004800",
@@ -2479,5 +2488,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-14T07:21:51.057Z"
+  "syncedAt": "2026-12-15T13:41:16.915Z"
 }

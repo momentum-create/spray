@@ -5,10 +5,19 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 205
+    "totalProducts": 204
   },
   "brands": [],
   "products": [
+    {
+      "slug": "sale-000000004375",
+      "makeshopId": "000000004375",
+      "brandSlug": "tubbs",
+      "name": "【TUBBS】 タブス 【FLEX XTR 22】 バックカントリー スノーシュー",
+      "priceJpy": 29700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004375/I61093/page1/order/",
+      "updatedAt": "2026-09-22T20:53:05.127Z"
+    },
     {
       "slug": "sale-000000003490",
       "makeshopId": "000000003490",
@@ -377,15 +386,6 @@
       "priceJpy": 15015,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003550/I61093/page1/order/",
       "updatedAt": "2026-07-10T19:24:02.514Z"
-    },
-    {
-      "slug": "sale-000000004375",
-      "makeshopId": "000000004375",
-      "brandSlug": "tubbs",
-      "name": "【TUBBS】 タブス 【FLEX XTR 22】 バックカントリー スノーシュー",
-      "priceJpy": 29700,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004375/I61093/page1/order/",
-      "updatedAt": "2026-09-22T20:53:05.127Z"
     },
     {
       "slug": "sale-000000004374",
@@ -1024,15 +1024,6 @@
       "name": "【eb's】エビス 【OZZY MIT】オジーミット GLOVES グローブ 2025/2026 スノーボード",
       "priceJpy": 11440,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002892/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000002893",
-      "makeshopId": "000000002893",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【GAME CHANGER LEATHER】ゲームチェンジャー レザー GLOVES グローブ 2025/2026 スノーボード",
-      "priceJpy": 11170,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002893/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5786,5 +5777,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-14T07:22:16.811Z"
+  "syncedAt": "2026-12-15T13:41:41.515Z"
 }

@@ -5,7 +5,7 @@
     "title": "Pants",
     "titleJa": "パンツ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61132/",
-    "totalProducts": 21
+    "totalProducts": 20
   },
   "brands": [],
   "products": [
@@ -160,15 +160,6 @@
       "name": "ザ・ノース・フェイス【THE NORTH FACE】フィールドフリースパンツ【Field Fleece Pant】",
       "priceJpy": 16000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002820/I61132/page1/order/",
-      "updatedAt": "2026-05-29T06:08:27.093Z"
-    },
-    {
-      "slug": "pants-000000002944",
-      "makeshopId": "000000002944",
-      "brandSlug": "the-north-face",
-      "name": "【THE NORTH FACE】 ザ・ノース・フェイス 【Red Run Long Pants】 レッドランロングパンツ NY82578 / メンズ / 男性用 / ランニング / アウトドア / 登山",
-      "priceJpy": 23100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002944/I61132/page1/order/",
       "updatedAt": "2026-05-29T06:08:27.093Z"
     },
     {
@@ -448,5 +439,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-14T07:22:02.881Z"
+  "syncedAt": "2026-12-15T13:41:28.319Z"
 }

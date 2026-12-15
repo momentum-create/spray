@@ -5,7 +5,7 @@
     "title": "Gloves",
     "titleJa": "グローブ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct299/",
-    "totalProducts": 59
+    "totalProducts": 58
   },
   "brands": [
     {
@@ -30,7 +30,7 @@
       "slug": "eb-039-s",
       "name": "eb&#039;s",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct334/",
-      "productCount": 20
+      "productCount": 19
     },
     {
       "slug": "the-north-face",
@@ -72,7 +72,7 @@
       "slug": "eb-039-s",
       "name": "eb&#039;s",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct334/",
-      "productCount": 20
+      "productCount": 19
     },
     {
       "slug": "the-north-face",
@@ -416,15 +416,6 @@
       "name": "【eb's】エビス 【OZZY MIT】オジーミット GLOVES グローブ 2025/2026 スノーボード",
       "priceJpy": 11440,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002892/ct299/page1/order/",
-      "updatedAt": "2026-05-29T06:08:23.920Z"
-    },
-    {
-      "slug": "gloves-000000002893",
-      "makeshopId": "000000002893",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【GAME CHANGER LEATHER】ゲームチェンジャー レザー GLOVES グローブ 2025/2026 スノーボード",
-      "priceJpy": 11170,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002893/ct299/page1/order/",
       "updatedAt": "2026-05-29T06:08:23.920Z"
     },
     {
@@ -1305,5 +1296,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-14T07:21:57.137Z"
+  "syncedAt": "2026-12-15T13:41:22.422Z"
 }
