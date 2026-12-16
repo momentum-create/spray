@@ -686,15 +686,6 @@
       "updatedAt": "2026-09-03T20:28:38.234Z"
     },
     {
-      "slug": "binding-000000003409",
-      "makeshopId": "000000003409",
-      "brandSlug": "karakoram",
-      "name": "karakoram用 ビスセット",
-      "priceJpy": 2000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003409/ct296/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.487Z"
-    },
-    {
       "slug": "binding-000000002923",
       "makeshopId": "000000002923",
       "brandSlug": "spark-r-d",
@@ -1052,6 +1043,15 @@
       "name": "karakoram用 トゥーストラップ固定ビス",
       "priceJpy": 1320,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003679/ct296/page1/order/",
+      "updatedAt": "2026-05-29T06:08:22.487Z"
+    },
+    {
+      "slug": "binding-000000003409",
+      "makeshopId": "000000003409",
+      "brandSlug": "karakoram",
+      "name": "karakoram用 ビスセット",
+      "priceJpy": 2000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003409/ct296/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
@@ -2488,5 +2488,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-16T08:21:35.392Z"
+  "syncedAt": "2026-12-16T23:44:43.053Z"
 }

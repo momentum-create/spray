@@ -262,15 +262,6 @@
       "updatedAt": "2026-06-19T19:46:54.430Z"
     },
     {
-      "slug": "spray-original-000000003409",
-      "makeshopId": "000000003409",
-      "brandSlug": "other",
-      "name": "karakoram用 ビスセット",
-      "priceJpy": 2000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003409/ct271/page1/order/",
-      "updatedAt": "2026-06-19T19:46:54.430Z"
-    },
-    {
       "slug": "spray-original-000000001930",
       "makeshopId": "000000001930",
       "brandSlug": "other",
@@ -619,6 +610,15 @@
       "name": "karakoram用 トゥーストラップ固定ビス",
       "priceJpy": 1320,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003679/ct271/page1/order/",
+      "updatedAt": "2026-06-19T19:46:54.430Z"
+    },
+    {
+      "slug": "spray-original-000000003409",
+      "makeshopId": "000000003409",
+      "brandSlug": "other",
+      "name": "karakoram用 ビスセット",
+      "priceJpy": 2000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003409/ct271/page1/order/",
       "updatedAt": "2026-06-19T19:46:54.430Z"
     }
   ],
@@ -1329,5 +1329,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-16T08:21:28.492Z"
+  "syncedAt": "2026-12-16T23:44:36.391Z"
 }
