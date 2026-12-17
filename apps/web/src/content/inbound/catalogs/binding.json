@@ -137,6 +137,24 @@
   ],
   "products": [
     {
+      "slug": "binding-000000002933",
+      "makeshopId": "000000002933",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Spark Tip and Tail Clips 】 スパーク ティップ アンド テール クリップス 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 5500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002933/ct296/page1/order/",
+      "updatedAt": "2026-10-17T20:05:18.155Z"
+    },
+    {
+      "slug": "binding-000000002995",
+      "makeshopId": "000000002995",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Backcountry Kit】 バックカントリーキット 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 6600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002995/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
       "slug": "binding-000000002823",
       "makeshopId": "000000002823",
       "brandSlug": "spark-r-d",
@@ -245,15 +263,6 @@
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
-      "slug": "binding-000000002995",
-      "makeshopId": "000000002995",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Backcountry Kit】 バックカントリーキット 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 6600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002995/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
       "slug": "binding-000000002927",
       "makeshopId": "000000002927",
       "brandSlug": "spark-r-d",
@@ -306,15 +315,6 @@
       "priceJpy": 9900,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004569/ct296/page1/order/",
       "updatedAt": "2026-11-07T21:25:51.474Z"
-    },
-    {
-      "slug": "binding-000000002933",
-      "makeshopId": "000000002933",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Spark Tip and Tail Clips 】 スパーク ティップ アンド テール クリップス 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 5500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002933/ct296/page1/order/",
-      "updatedAt": "2026-10-17T20:05:18.155Z"
     },
     {
       "slug": "binding-000000004702",
@@ -2488,5 +2488,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-16T23:44:43.053Z"
+  "syncedAt": "2026-12-17T21:46:12.842Z"
 }

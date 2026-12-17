@@ -5,7 +5,7 @@
     "title": "Gloves",
     "titleJa": "グローブ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct299/",
-    "totalProducts": 58
+    "totalProducts": 57
   },
   "brands": [
     {
@@ -30,7 +30,7 @@
       "slug": "eb-039-s",
       "name": "eb&#039;s",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct334/",
-      "productCount": 19
+      "productCount": 18
     },
     {
       "slug": "the-north-face",
@@ -72,7 +72,7 @@
       "slug": "eb-039-s",
       "name": "eb&#039;s",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct334/",
-      "productCount": 19
+      "productCount": 18
     },
     {
       "slug": "the-north-face",
@@ -425,15 +425,6 @@
       "name": "【eb's】エビス 【GORE-TEX KEMONO CHAN】ゴアテックス ケモノチャン GLOVES グローブ 2025/2026 スノーボード",
       "priceJpy": 8800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002896/ct299/page1/order/",
-      "updatedAt": "2026-05-29T06:08:23.920Z"
-    },
-    {
-      "slug": "gloves-000000002895",
-      "makeshopId": "000000002895",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【KEMONO CHAN】ケモノチャン GLOVES グローブ 2025/2026 スノーボード",
-      "priceJpy": 6950,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002895/ct299/page1/order/",
       "updatedAt": "2026-05-29T06:08:23.920Z"
     },
     {
@@ -1296,5 +1287,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-16T23:44:49.318Z"
+  "syncedAt": "2026-12-17T21:46:18.211Z"
 }

@@ -59,15 +59,6 @@
   ],
   "products": [
     {
-      "slug": "hat-000000004331",
-      "makeshopId": "000000004331",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【POLARTEC GRID RANGER(HighWarm)】ポーラテック グリッド レンジャー(ハイウォーム) 2026/2027 スノーボード バラクラバ マスク",
-      "priceJpy": 5390,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004331/I61098/page1/order/",
-      "updatedAt": "2026-10-19T21:59:06.819Z"
-    },
-    {
       "slug": "hat-000000004481",
       "makeshopId": "000000004481",
       "brandSlug": "mont-bell",
@@ -84,6 +75,15 @@
       "priceJpy": 3080,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003490/I61098/page1/order/",
       "updatedAt": "2026-05-29T06:08:31.320Z"
+    },
+    {
+      "slug": "hat-000000004331",
+      "makeshopId": "000000004331",
+      "brandSlug": "ebs",
+      "name": "【eb's】エビス 【POLARTEC GRID RANGER(HighWarm)】ポーラテック グリッド レンジャー(ハイウォーム) 2026/2027 スノーボード バラクラバ マスク",
+      "priceJpy": 5390,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004331/I61098/page1/order/",
+      "updatedAt": "2026-10-19T21:59:06.819Z"
     },
     {
       "slug": "hat-000000004806",
@@ -1149,5 +1149,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-16T23:45:01.298Z"
+  "syncedAt": "2026-12-17T21:46:29.379Z"
 }
