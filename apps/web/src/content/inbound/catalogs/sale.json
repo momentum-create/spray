@@ -5,10 +5,19 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 201
+    "totalProducts": 199
   },
   "brands": [],
   "products": [
+    {
+      "slug": "sale-000000003678",
+      "makeshopId": "000000003678",
+      "brandSlug": "baby-g",
+      "name": "【BABY-G】 ベビーG BA-110-1AJF 【CASIO】 カシオ ベビージー レディース 腕時計 国内正規品",
+      "priceJpy": 11550,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003678/I61093/page1/order/",
+      "updatedAt": "2026-07-02T19:21:02.391Z"
+    },
     {
       "slug": "sale-000000003490",
       "makeshopId": "000000003490",
@@ -226,15 +235,6 @@
       "updatedAt": "2026-07-11T18:58:57.837Z"
     },
     {
-      "slug": "sale-000000004113",
-      "makeshopId": "000000004113",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMD-S5610IT-6JR 【CASIO】 カシオ ジーショック 腕時計 国内正規品 ITZY コラボ",
-      "priceJpy": 13090,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004113/I61093/page1/order/",
-      "updatedAt": "2026-07-11T18:58:57.837Z"
-    },
-    {
       "slug": "sale-000000004114",
       "makeshopId": "000000004114",
       "brandSlug": "g-shock",
@@ -305,15 +305,6 @@
       "priceJpy": 32120,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003564/I61093/page1/order/",
       "updatedAt": "2026-07-13T19:20:36.122Z"
-    },
-    {
-      "slug": "sale-000000003678",
-      "makeshopId": "000000003678",
-      "brandSlug": "baby-g",
-      "name": "【BABY-G】 ベビーG BA-110-1AJF 【CASIO】 カシオ ベビージー レディース 腕時計 国内正規品",
-      "priceJpy": 11550,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003678/I61093/page1/order/",
-      "updatedAt": "2026-07-02T19:21:02.391Z"
     },
     {
       "slug": "sale-000000003673",
@@ -970,15 +961,6 @@
       "name": "ユニオン 【UNION】アトラス Step On 【Atlas Step On】 25-26 MODEL / Orange ビンディング バインディング スノーボード",
       "priceJpy": 60940,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002850/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000002871",
-      "makeshopId": "000000002871",
-      "brandSlug": "deeluxe",
-      "name": "【DEELUXE】ディーラックス 【EMPIRE】エンパイア HotBlack ホットブラック CTF 2025-2026 バックカントリー スノーボード ブーツ",
-      "priceJpy": 54500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002871/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5750,5 +5732,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-17T21:46:37.158Z"
+  "syncedAt": "2026-12-18T21:34:55.765Z"
 }

@@ -5,7 +5,7 @@
     "title": "Boots",
     "titleJa": "ブーツ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct297/",
-    "totalProducts": 57
+    "totalProducts": 56
   },
   "brands": [
     {
@@ -30,7 +30,7 @@
       "slug": "deeluxe",
       "name": "DEELUXE",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct319/",
-      "productCount": 8
+      "productCount": 7
     },
     {
       "slug": "vans",
@@ -60,7 +60,7 @@
       "slug": "deeluxe",
       "name": "DEELUXE",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct319/",
-      "productCount": 8
+      "productCount": 7
     },
     {
       "slug": "vans",
@@ -374,15 +374,6 @@
       "name": "【K2】ケーツー 【TT TARO TAMAI SNOWSURFER】 DARK GREY 2025-2026 MODEL 男女兼用 / スノーボード ブーツ",
       "priceJpy": 79200,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002868/ct297/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.942Z"
-    },
-    {
-      "slug": "boots-000000002871",
-      "makeshopId": "000000002871",
-      "brandSlug": "deeluxe",
-      "name": "【DEELUXE】ディーラックス 【EMPIRE】エンパイア HotBlack ホットブラック CTF 2025-2026 バックカントリー スノーボード ブーツ",
-      "priceJpy": 54500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002871/ct297/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.942Z"
     },
     {
@@ -1227,5 +1218,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-17T21:46:14.137Z"
+  "syncedAt": "2026-12-18T21:34:34.723Z"
 }

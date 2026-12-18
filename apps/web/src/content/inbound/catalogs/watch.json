@@ -5,14 +5,14 @@
     "title": "Watches",
     "titleJa": "時計",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61066/",
-    "totalProducts": 134
+    "totalProducts": 133
   },
   "brands": [
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 102
+      "productCount": 101
     },
     {
       "slug": "baby-g",
@@ -42,7 +42,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 102
+      "productCount": 101
     },
     {
       "slug": "baby-g",
@@ -72,7 +72,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 102
+      "productCount": 101
     },
     {
       "slug": "baby-g",
@@ -100,6 +100,15 @@
     }
   ],
   "products": [
+    {
+      "slug": "watch-000000003678",
+      "makeshopId": "000000003678",
+      "brandSlug": "baby-g",
+      "name": "【BABY-G】 ベビーG BA-110-1AJF 【CASIO】 カシオ ベビージー レディース 腕時計 国内正規品",
+      "priceJpy": 11550,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003678/I61066/page1/order/",
+      "updatedAt": "2026-07-02T19:20:54.011Z"
+    },
     {
       "slug": "watch-000000003359",
       "makeshopId": "000000003359",
@@ -623,15 +632,6 @@
       "updatedAt": "2026-07-11T18:58:48.338Z"
     },
     {
-      "slug": "watch-000000004113",
-      "makeshopId": "000000004113",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMD-S5610IT-6JR 【CASIO】 カシオ ジーショック 腕時計 国内正規品 ITZY コラボ",
-      "priceJpy": 13090,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004113/I61066/page1/order/",
-      "updatedAt": "2026-07-11T18:58:48.338Z"
-    },
-    {
       "slug": "watch-000000004114",
       "makeshopId": "000000004114",
       "brandSlug": "g-shock",
@@ -747,15 +747,6 @@
       "priceJpy": 32120,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003564/I61066/page1/order/",
       "updatedAt": "2026-07-13T19:20:24.726Z"
-    },
-    {
-      "slug": "watch-000000003678",
-      "makeshopId": "000000003678",
-      "brandSlug": "baby-g",
-      "name": "【BABY-G】 ベビーG BA-110-1AJF 【CASIO】 カシオ ベビージー レディース 腕時計 国内正規品",
-      "priceJpy": 11550,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003678/I61066/page1/order/",
-      "updatedAt": "2026-07-02T19:20:54.011Z"
     },
     {
       "slug": "watch-000000003673",
@@ -4309,5 +4300,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-17T21:46:27.564Z"
+  "syncedAt": "2026-12-18T21:34:47.092Z"
 }

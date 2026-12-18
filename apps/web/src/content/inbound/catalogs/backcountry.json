@@ -5,7 +5,7 @@
     "title": "Backcountry",
     "titleJa": "バックカントリーアイテム",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct301/",
-    "totalProducts": 109
+    "totalProducts": 108
   },
   "brands": [],
   "products": [
@@ -16,6 +16,15 @@
       "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
       "priceJpy": 39000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/ct301/page1/order/",
+      "updatedAt": "2026-11-18T00:30:26.791Z"
+    },
+    {
+      "slug": "backcountry-000000004690",
+      "makeshopId": "000000004690",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【Skin wax】スキンワックス バックカントリー スプリットボードスキン",
+      "priceJpy": 1100,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004690/ct301/page1/order/",
       "updatedAt": "2026-11-18T00:30:26.791Z"
     },
     {
@@ -188,15 +197,6 @@
       "priceJpy": 13200,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002935/ct301/page1/order/",
       "updatedAt": "2026-10-18T20:04:35.791Z"
-    },
-    {
-      "slug": "backcountry-000000004690",
-      "makeshopId": "000000004690",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【Skin wax】スキンワックス バックカントリー スプリットボードスキン",
-      "priceJpy": 1100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004690/ct301/page1/order/",
-      "updatedAt": "2026-11-18T00:30:26.791Z"
     },
     {
       "slug": "backcountry-000000002822",
@@ -593,15 +593,6 @@
       "priceJpy": 33000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003180/ct301/page1/order/",
       "updatedAt": "2026-07-04T19:08:07.642Z"
-    },
-    {
-      "slug": "backcountry-000000002923",
-      "makeshopId": "000000002923",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Arc ST】 アーク ST 25-26 Splitboard Bindings バインディング スノーボード スプリットボード",
-      "priceJpy": 81400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002923/ct301/page1/order/",
-      "updatedAt": "2026-05-29T06:08:25.137Z"
     },
     {
       "slug": "backcountry-000000002990",
@@ -2024,5 +2015,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-17T21:46:20.620Z"
+  "syncedAt": "2026-12-18T21:34:41.174Z"
 }
