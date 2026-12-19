@@ -59,6 +59,33 @@
   ],
   "products": [
     {
+      "slug": "hat-000000003183",
+      "makeshopId": "000000003183",
+      "brandSlug": "un-it-edo",
+      "name": "【UN-IT-EDO】アン イット エド 【Stretch Fleece Balaclava】ストレッチ フリース バラクラバ / スノーボード / スキー / アウトドア / 登山",
+      "priceJpy": 4378,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003183/I61098/page1/order/",
+      "updatedAt": "2026-05-29T06:08:31.320Z"
+    },
+    {
+      "slug": "hat-000000004332",
+      "makeshopId": "000000004332",
+      "brandSlug": "ebs",
+      "name": "【eb's】エビス 【POLARTEC GRID RANGER(LightWarm)】ポーラテック グリッド レンジャー(ライトウォーム) 2026/2027 スノーボード バラクラバ マスク",
+      "priceJpy": 4620,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004332/I61098/page1/order/",
+      "updatedAt": "2026-09-13T20:18:46.071Z"
+    },
+    {
+      "slug": "hat-000000004333",
+      "makeshopId": "000000004333",
+      "brandSlug": "ebs",
+      "name": "【eb's】エビス 【POLARTEC DRY RANGER】ポーラテック ドライ レンジャー 2026/2027 スノーボード バラクラバ マスク",
+      "priceJpy": 4510,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004333/I61098/page1/order/",
+      "updatedAt": "2026-10-19T21:59:06.819Z"
+    },
+    {
       "slug": "hat-000000004481",
       "makeshopId": "000000004481",
       "brandSlug": "mont-bell",
@@ -102,15 +129,6 @@
       "priceJpy": 3080,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003494/I61098/page1/order/",
       "updatedAt": "2026-05-29T06:08:31.320Z"
-    },
-    {
-      "slug": "hat-000000004333",
-      "makeshopId": "000000004333",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【POLARTEC DRY RANGER】ポーラテック ドライ レンジャー 2026/2027 スノーボード バラクラバ マスク",
-      "priceJpy": 4510,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004333/I61098/page1/order/",
-      "updatedAt": "2026-10-19T21:59:06.819Z"
     },
     {
       "slug": "hat-000000003125",
@@ -255,15 +273,6 @@
       "priceJpy": 5940,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004380/I61098/page1/order/",
       "updatedAt": "2026-09-26T20:38:01.854Z"
-    },
-    {
-      "slug": "hat-000000004332",
-      "makeshopId": "000000004332",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【POLARTEC GRID RANGER(LightWarm)】ポーラテック グリッド レンジャー(ライトウォーム) 2026/2027 スノーボード バラクラバ マスク",
-      "priceJpy": 4620,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004332/I61098/page1/order/",
-      "updatedAt": "2026-09-13T20:18:46.071Z"
     },
     {
       "slug": "hat-000000004352",
@@ -425,15 +434,6 @@
       "name": "【patagonia】 パタゴニア 【P-6 Label Trad Cap】 P-6 ラベル・トラッド・キャップ 38296 帽子 キャップ",
       "priceJpy": 6050,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003514/I61098/page1/order/",
-      "updatedAt": "2026-05-29T06:08:31.320Z"
-    },
-    {
-      "slug": "hat-000000003183",
-      "makeshopId": "000000003183",
-      "brandSlug": "un-it-edo",
-      "name": "【UN-IT-EDO】アン イット エド 【Stretch Fleece Balaclava】ストレッチ フリース バラクラバ / スノーボード / スキー / アウトドア / 登山",
-      "priceJpy": 4378,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003183/I61098/page1/order/",
       "updatedAt": "2026-05-29T06:08:31.320Z"
     },
     {
@@ -1149,5 +1149,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:00:05.624Z"
+  "syncedAt": "2026-12-19T20:52:09.004Z"
 }

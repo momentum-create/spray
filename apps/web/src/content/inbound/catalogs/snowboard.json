@@ -5,7 +5,7 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 161
+    "totalProducts": 160
   },
   "brands": [
     {
@@ -18,7 +18,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 31
+      "productCount": 32
     },
     {
       "slug": "tj-brand",
@@ -42,7 +42,7 @@
       "slug": "moss-snowstick",
       "name": "MOSS SNOWSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct359/",
-      "productCount": 11
+      "productCount": 10
     },
     {
       "slug": "bc-stream",
@@ -66,7 +66,7 @@
       "slug": "november",
       "name": "NOVEMBER",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct331/",
-      "productCount": 2
+      "productCount": 1
     },
     {
       "slug": "k2",
@@ -156,7 +156,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 31
+      "productCount": 32
     },
     {
       "slug": "tj-brand",
@@ -180,7 +180,7 @@
       "slug": "moss-snowstick",
       "name": "MOSS SNOWSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct359/",
-      "productCount": 11
+      "productCount": 10
     },
     {
       "slug": "bc-stream",
@@ -204,7 +204,7 @@
       "slug": "november",
       "name": "NOVEMBER",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct331/",
-      "productCount": 2
+      "productCount": 1
     },
     {
       "slug": "k2",
@@ -294,7 +294,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 31
+      "productCount": 32
     },
     {
       "slug": "tj-brand",
@@ -318,7 +318,7 @@
       "slug": "moss-snowstick",
       "name": "MOSS SNOWSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct359/",
-      "productCount": 11
+      "productCount": 10
     },
     {
       "slug": "bc-stream",
@@ -342,7 +342,7 @@
       "slug": "november",
       "name": "NOVEMBER",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct331/",
-      "productCount": 2
+      "productCount": 1
     },
     {
       "slug": "k2",
@@ -432,7 +432,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 31
+      "productCount": 32
     },
     {
       "slug": "tj-brand",
@@ -456,7 +456,7 @@
       "slug": "moss-snowstick",
       "name": "MOSS SNOWSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct359/",
-      "productCount": 11
+      "productCount": 10
     },
     {
       "slug": "bc-stream",
@@ -480,7 +480,7 @@
       "slug": "november",
       "name": "NOVEMBER",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct331/",
-      "productCount": 2
+      "productCount": 1
     },
     {
       "slug": "k2",
@@ -562,6 +562,24 @@
     }
   ],
   "products": [
+    {
+      "slug": "snowboard-000000003773",
+      "makeshopId": "000000003773",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【BARRACUDA】バラクーダ 2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 150700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003773/I61077/page1/order/",
+      "updatedAt": "2026-09-12T20:10:08.168Z"
+    },
+    {
+      "slug": "snowboard-000000003876",
+      "makeshopId": "000000003876",
+      "brandSlug": "field-earth",
+      "name": "【FIELD EARTH】フィールド アース 【Q 144】2026-2027MODEL スノーボード バックカントリー カービング",
+      "priceJpy": 97900,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003876/I61077/page1/order/",
+      "updatedAt": "2026-12-19T20:51:48.774Z"
+    },
     {
       "slug": "snowboard-000000003772",
       "makeshopId": "000000003772",
@@ -851,15 +869,6 @@
       "updatedAt": "2026-09-19T20:00:54.969Z"
     },
     {
-      "slug": "snowboard-000000004624",
-      "makeshopId": "000000004624",
-      "brandSlug": "moss-snowstick",
-      "name": "【MOSS SNOWSTICK】 モス スノースティック 【PQ60 EX】 2026-2027 MODEL パウダーボード SNOWBOARD スノーボード",
-      "priceJpy": 168300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004624/I61077/page1/order/",
-      "updatedAt": "2026-11-13T23:13:24.662Z"
-    },
-    {
       "slug": "snowboard-000000004623",
       "makeshopId": "000000004623",
       "brandSlug": "moss-snowstick",
@@ -1047,15 +1056,6 @@
       "priceJpy": 168300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003873/I61077/page1/order/",
       "updatedAt": "2026-10-11T21:27:08.703Z"
-    },
-    {
-      "slug": "snowboard-000000003773",
-      "makeshopId": "000000003773",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【BARRACUDA】バラクーダ 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 150700,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003773/I61077/page1/order/",
-      "updatedAt": "2026-09-12T20:10:08.168Z"
     },
     {
       "slug": "snowboard-000000004435",
@@ -1640,15 +1640,6 @@
       "name": "【NOVEMBER】ノベンバー 【ARTISTE 148】アーティスト 148 2026-2027MODEL フリーライディング フリースタイル スノーボード パウダー レディース",
       "priceJpy": 109780,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004060/I61077/page1/order/",
-      "updatedAt": "2026-09-04T20:15:14.175Z"
-    },
-    {
-      "slug": "snowboard-000000004062",
-      "makeshopId": "000000004062",
-      "brandSlug": "november",
-      "name": "【NOVEMBER】ノベンバー 【ARTISTE 154 / 158】アーティスト 2026-2027MODEL フリーライディング フリースタイル スノーボード パウダー",
-      "priceJpy": 109780,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004062/I61077/page1/order/",
       "updatedAt": "2026-09-04T20:15:14.175Z"
     },
     {
@@ -3839,5 +3830,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T19:59:59.168Z"
+  "syncedAt": "2026-12-19T20:51:48.774Z"
 }

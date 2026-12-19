@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "layering-000000003183",
+      "makeshopId": "000000003183",
+      "brandSlug": "un-it-edo",
+      "name": "【UN-IT-EDO】アン イット エド 【Stretch Fleece Balaclava】ストレッチ フリース バラクラバ / スノーボード / スキー / アウトドア / 登山",
+      "priceJpy": 4378,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003183/ct302/page1/order/",
+      "updatedAt": "2026-05-29T06:08:25.771Z"
+    },
+    {
       "slug": "layering-000000004755",
       "makeshopId": "000000004755",
       "brandSlug": "volcom",
@@ -340,15 +349,6 @@
       "name": "【patagonia】パタゴニア 【Mens R1 Air FullZip Hoody】メンズ アールワン フルジップ フーディー 40256 ジャケット / パーカー / 登山 / バックカントリー / スキー / スノーボード",
       "priceJpy": 26400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003177/ct302/page1/order/",
-      "updatedAt": "2026-05-29T06:08:25.771Z"
-    },
-    {
-      "slug": "layering-000000003183",
-      "makeshopId": "000000003183",
-      "brandSlug": "un-it-edo",
-      "name": "【UN-IT-EDO】アン イット エド 【Stretch Fleece Balaclava】ストレッチ フリース バラクラバ / スノーボード / スキー / アウトドア / 登山",
-      "priceJpy": 4378,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003183/ct302/page1/order/",
       "updatedAt": "2026-05-29T06:08:25.771Z"
     },
     {
@@ -925,5 +925,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:00:05.219Z"
+  "syncedAt": "2026-12-19T20:52:00.982Z"
 }

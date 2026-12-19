@@ -5,14 +5,14 @@
     "title": "Goggles",
     "titleJa": "ゴーグル",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct327/",
-    "totalProducts": 91
+    "totalProducts": 89
   },
   "brands": [
     {
       "slug": "smith",
       "name": "SMITH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct338/",
-      "productCount": 12
+      "productCount": 11
     },
     {
       "slug": "dragon",
@@ -30,7 +30,7 @@
       "slug": "anon",
       "name": "anon",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct351/",
-      "productCount": 17
+      "productCount": 16
     },
     {
       "slug": "revolt",
@@ -60,7 +60,7 @@
       "slug": "smith",
       "name": "SMITH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct338/",
-      "productCount": 12
+      "productCount": 11
     },
     {
       "slug": "dragon",
@@ -78,7 +78,7 @@
       "slug": "anon",
       "name": "anon",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct351/",
-      "productCount": 17
+      "productCount": 16
     },
     {
       "slug": "revolt",
@@ -107,15 +107,6 @@
   ],
   "products": [
     {
-      "slug": "goggles-000000004618",
-      "makeshopId": "000000004618",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×Spray166③】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004618/ct327/page1/order/",
-      "updatedAt": "2026-11-13T23:13:30.851Z"
-    },
-    {
       "slug": "goggles-000000003060",
       "makeshopId": "000000003060",
       "brandSlug": "gogglesoc",
@@ -125,21 +116,30 @@
       "updatedAt": "2026-05-29T06:08:23.557Z"
     },
     {
-      "slug": "goggles-000000004619",
-      "makeshopId": "000000004619",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×Spray166③】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004619/ct327/page1/order/",
-      "updatedAt": "2026-11-13T23:13:30.851Z"
-    },
-    {
       "slug": "goggles-000000004615",
       "makeshopId": "000000004615",
       "brandSlug": "owl-spray",
       "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×アイヌロゴホワイト①】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
       "priceJpy": 27500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004615/ct327/page1/order/",
+      "updatedAt": "2026-11-13T23:13:30.851Z"
+    },
+    {
+      "slug": "goggles-000000004618",
+      "makeshopId": "000000004618",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×Spray166③】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004618/ct327/page1/order/",
+      "updatedAt": "2026-11-13T23:13:30.851Z"
+    },
+    {
+      "slug": "goggles-000000004619",
+      "makeshopId": "000000004619",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×Spray166③】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004619/ct327/page1/order/",
       "updatedAt": "2026-11-13T23:13:30.851Z"
     },
     {
@@ -350,15 +350,6 @@
       "updatedAt": "2026-11-10T22:49:24.147Z"
     },
     {
-      "slug": "goggles-000000004588",
-      "makeshopId": "000000004588",
-      "brandSlug": "anon",
-      "name": "【anon】アノン 【Tracker LowBridge】トラッカー ローブリッジフィット Frame：Black MFIフェイスマスク付属 2026-2027 / goggles / ゴーグル / スノーボード / ジュニア / キッズ",
-      "priceJpy": 12100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004588/ct327/page1/order/",
-      "updatedAt": "2026-11-10T22:49:24.147Z"
-    },
-    {
       "slug": "goggles-000000004589",
       "makeshopId": "000000004589",
       "brandSlug": "anon",
@@ -473,15 +464,6 @@
       "name": "【SMITH】スミス 【Daredevil】デアデビル Electric Lime Slime Green Sol-X Mirror 2026/2027MODEL goggles ゴーグル キッズ ジュニア 子供用",
       "priceJpy": 11550,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004015/ct327/page1/order/",
-      "updatedAt": "2026-11-07T21:25:55.055Z"
-    },
-    {
-      "slug": "goggles-000000004016",
-      "makeshopId": "000000004016",
-      "brandSlug": "smith",
-      "name": "【SMITH】スミス 【Daredevil】デアデビル Black Donuts Blue Sensor Mirror 2026/2027MODEL goggles ゴーグル キッズ ジュニア 子供用",
-      "priceJpy": 11550,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004016/ct327/page1/order/",
       "updatedAt": "2026-11-07T21:25:55.055Z"
     },
     {
@@ -1982,5 +1964,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:00:04.351Z"
+  "syncedAt": "2026-12-19T20:51:55.519Z"
 }

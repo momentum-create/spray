@@ -5,10 +5,46 @@
     "title": "Backcountry",
     "titleJa": "バックカントリーアイテム",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct301/",
-    "totalProducts": 108
+    "totalProducts": 107
   },
   "brands": [],
   "products": [
+    {
+      "slug": "backcountry-000000002877",
+      "makeshopId": "000000002877",
+      "brandSlug": "tubbs",
+      "name": "【TUBBS】 タブス 【FLEX RDG 24】 バックカントリー スノーシュー",
+      "priceJpy": 30800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002877/ct301/page1/order/",
+      "updatedAt": "2026-05-29T06:08:25.137Z"
+    },
+    {
+      "slug": "backcountry-000000004689",
+      "makeshopId": "000000004689",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【Cleaning spray】クリーニングスプレー バックカントリー スプリットボードスキン",
+      "priceJpy": 4840,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004689/ct301/page1/order/",
+      "updatedAt": "2026-11-18T00:30:26.791Z"
+    },
+    {
+      "slug": "backcountry-000000002243",
+      "makeshopId": "000000002243",
+      "brandSlug": "bca",
+      "name": "【 bca 】 ビーシーエー Dozer 1T-UL Shovel ショベル バックカントリー スキー スノーボード",
+      "priceJpy": 15400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002243/ct301/page1/order/",
+      "updatedAt": "2026-11-13T23:13:34.372Z"
+    },
+    {
+      "slug": "backcountry-000000002823",
+      "makeshopId": "000000002823",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Solid Board Pucks Canted】 ソリッドボードパックス カンテッド 26-27 バックカントリー スプリットボード",
+      "priceJpy": 14850,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002823/ct301/page1/order/",
+      "updatedAt": "2026-10-17T20:05:23.652Z"
+    },
     {
       "slug": "backcountry-000000004688",
       "makeshopId": "000000004688",
@@ -64,15 +100,6 @@
       "updatedAt": "2026-11-18T00:30:26.791Z"
     },
     {
-      "slug": "backcountry-000000003284",
-      "makeshopId": "000000003284",
-      "brandSlug": "pomoca",
-      "name": "【POMOCA】 ポモカ 【BACK FIX TAIL STRAP】 バックフィックス テールストラップ シール／スキン バックカントリー スノーボード",
-      "priceJpy": 5610,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003284/ct301/page1/order/",
-      "updatedAt": "2026-11-03T22:53:21.454Z"
-    },
-    {
       "slug": "backcountry-000000002878",
       "makeshopId": "000000002878",
       "brandSlug": "tubbs",
@@ -82,15 +109,6 @@
       "updatedAt": "2026-05-29T06:08:25.137Z"
     },
     {
-      "slug": "backcountry-000000002823",
-      "makeshopId": "000000002823",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Solid Board Pucks Canted】 ソリッドボードパックス カンテッド 26-27 バックカントリー スプリットボード",
-      "priceJpy": 14850,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002823/ct301/page1/order/",
-      "updatedAt": "2026-10-17T20:05:23.652Z"
-    },
-    {
       "slug": "backcountry-000000004375",
       "makeshopId": "000000004375",
       "brandSlug": "tubbs",
@@ -98,15 +116,6 @@
       "priceJpy": 29700,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004375/ct301/page1/order/",
       "updatedAt": "2026-09-22T20:52:47.631Z"
-    },
-    {
-      "slug": "backcountry-000000004689",
-      "makeshopId": "000000004689",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【Cleaning spray】クリーニングスプレー バックカントリー スプリットボードスキン",
-      "priceJpy": 4840,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004689/ct301/page1/order/",
-      "updatedAt": "2026-11-18T00:30:26.791Z"
     },
     {
       "slug": "backcountry-000000002876",
@@ -331,15 +340,6 @@
       "name": "【MAMMUT】 マムート 【Alugator Ride 3.0】 アルゲーター ライド 3.0 シャベル バックカントリー raw aluminum 2620-00070",
       "priceJpy": 12100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003049/ct301/page1/order/",
-      "updatedAt": "2026-11-13T23:13:34.372Z"
-    },
-    {
-      "slug": "backcountry-000000002243",
-      "makeshopId": "000000002243",
-      "brandSlug": "bca",
-      "name": "【 bca 】 ビーシーエー Dozer 1T-UL Shovel ショベル バックカントリー スキー スノーボード",
-      "priceJpy": 15400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002243/ct301/page1/order/",
       "updatedAt": "2026-11-13T23:13:34.372Z"
     },
     {
@@ -601,15 +601,6 @@
       "name": "【SPARK R&D】 スパーク 【ARC Pillow Line Ankle Straps】 アーク ピローライン アンクルストラップ バインディング スノーボード スプリットボード",
       "priceJpy": 11550,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002990/ct301/page1/order/",
-      "updatedAt": "2026-05-29T06:08:25.137Z"
-    },
-    {
-      "slug": "backcountry-000000002877",
-      "makeshopId": "000000002877",
-      "brandSlug": "tubbs",
-      "name": "【TUBBS】 タブス 【FLEX RDG 24】 バックカントリー スノーシュー",
-      "priceJpy": 30800,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002877/ct301/page1/order/",
       "updatedAt": "2026-05-29T06:08:25.137Z"
     },
     {
@@ -2015,5 +2006,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:00:05.217Z"
+  "syncedAt": "2026-12-19T20:51:59.927Z"
 }

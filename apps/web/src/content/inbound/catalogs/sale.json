@@ -5,7 +5,7 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 199
+    "totalProducts": 197
   },
   "brands": [],
   "products": [
@@ -772,15 +772,6 @@
       "name": "【MILLET】 ミレー 【THROUGH WARM HYBRID JKT】 スルー ウォーム ハイブリッド ジャケット MIV02124 BLACK - NOIR インナー",
       "priceJpy": 16940,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003898/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003484",
-      "makeshopId": "000000003484",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【MESH BOOTS BAG】 メッシュブーツバッグ / アウトドア / スキー / スノーボード / ブーツバッグ",
-      "priceJpy": 4576,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003484/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -1654,15 +1645,6 @@
       "name": "【BURTON】 バートン 【Genesis Re:Flex】 ジェネシス Re:Flex 25-26 Black メンズ 男性用 BINDING ビンディング SNOWBOARD スノーボード",
       "priceJpy": 52800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003015/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003247",
-      "makeshopId": "000000003247",
-      "brandSlug": "burton",
-      "name": "【BURTON】 バートン 【Kid's GORE-TEX Mitten】 キッズ GORE-TEX ミトン 25-26 Forest City Streets スノーボードグローブ 子供用",
-      "priceJpy": 7740,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003247/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5732,5 +5714,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:00:05.634Z"
+  "syncedAt": "2026-12-19T20:52:17.399Z"
 }

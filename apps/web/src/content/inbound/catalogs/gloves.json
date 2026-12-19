@@ -5,7 +5,7 @@
     "title": "Gloves",
     "titleJa": "グローブ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct299/",
-    "totalProducts": 57
+    "totalProducts": 56
   },
   "brands": [
     {
@@ -42,7 +42,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct358/",
-      "productCount": 7
+      "productCount": 6
     },
     {
       "slug": "green-clothing",
@@ -84,7 +84,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct358/",
-      "productCount": 7
+      "productCount": 6
     },
     {
       "slug": "green-clothing",
@@ -94,6 +94,15 @@
     }
   ],
   "products": [
+    {
+      "slug": "gloves-000000004446",
+      "makeshopId": "000000004446",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【Hand Cuff】ハンドカフ 91881 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 1870,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004446/ct299/page1/order/",
+      "updatedAt": "2026-10-08T22:51:58.544Z"
+    },
     {
       "slug": "gloves-000000004789",
       "makeshopId": "000000004789",
@@ -309,15 +318,6 @@
       "priceJpy": 18700,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004488/ct299/page1/order/",
       "updatedAt": "2026-10-16T20:29:06.155Z"
-    },
-    {
-      "slug": "gloves-000000004446",
-      "makeshopId": "000000004446",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【Hand Cuff】ハンドカフ 91881 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 1870,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004446/ct299/page1/order/",
-      "updatedAt": "2026-10-08T22:51:58.544Z"
     },
     {
       "slug": "gloves-000000004443",
@@ -560,15 +560,6 @@
       "name": "【UN-IT-EDO】アン イット エド 【2-Finger Out Inner Glove】ツーフィンガー アウト インナー グローブ / 手袋 / 登山 / バックカントリー / スキー / スノーボード",
       "priceJpy": 4378,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003184/ct299/page1/order/",
-      "updatedAt": "2026-05-29T06:08:23.920Z"
-    },
-    {
-      "slug": "gloves-000000003247",
-      "makeshopId": "000000003247",
-      "brandSlug": "burton",
-      "name": "【BURTON】 バートン 【Kid's GORE-TEX Mitten】 キッズ GORE-TEX ミトン 25-26 Forest City Streets スノーボードグローブ 子供用",
-      "priceJpy": 7740,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003247/ct299/page1/order/",
       "updatedAt": "2026-05-29T06:08:23.920Z"
     },
     {
@@ -1287,5 +1278,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:00:04.353Z"
+  "syncedAt": "2026-12-19T20:51:56.835Z"
 }
