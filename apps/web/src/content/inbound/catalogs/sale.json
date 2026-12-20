@@ -5,10 +5,28 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 197
+    "totalProducts": 194
   },
   "brands": [],
   "products": [
+    {
+      "slug": "sale-000000004100",
+      "makeshopId": "000000004100",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GMA-S2100NC-4A2JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
+      "priceJpy": 11165,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004100/I61093/page1/order/",
+      "updatedAt": "2026-10-23T20:58:21.381Z"
+    },
+    {
+      "slug": "sale-000000004107",
+      "makeshopId": "000000004107",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GMD-S5610IT-1JR 【CASIO】 カシオ ジーショック 腕時計 国内正規品 ITZY コラボ",
+      "priceJpy": 13090,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004107/I61093/page1/order/",
+      "updatedAt": "2026-07-11T18:58:57.837Z"
+    },
     {
       "slug": "sale-000000003678",
       "makeshopId": "000000003678",
@@ -208,24 +226,6 @@
       "updatedAt": "2026-07-06T19:52:52.507Z"
     },
     {
-      "slug": "sale-000000004100",
-      "makeshopId": "000000004100",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMA-S2100NC-4A2JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 11165,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004100/I61093/page1/order/",
-      "updatedAt": "2026-10-23T20:58:21.381Z"
-    },
-    {
-      "slug": "sale-000000004107",
-      "makeshopId": "000000004107",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMD-S5610IT-1JR 【CASIO】 カシオ ジーショック 腕時計 国内正規品 ITZY コラボ",
-      "priceJpy": 13090,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004107/I61093/page1/order/",
-      "updatedAt": "2026-07-11T18:58:57.837Z"
-    },
-    {
       "slug": "sale-000000004108",
       "makeshopId": "000000004108",
       "brandSlug": "g-shock",
@@ -251,24 +251,6 @@
       "priceJpy": 13090,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004115/I61093/page1/order/",
       "updatedAt": "2026-07-11T18:58:57.837Z"
-    },
-    {
-      "slug": "sale-000000004151",
-      "makeshopId": "000000004151",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GA-700BBR-1AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 14960,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004151/I61093/page1/order/",
-      "updatedAt": "2026-07-16T19:05:56.319Z"
-    },
-    {
-      "slug": "sale-000000004156",
-      "makeshopId": "000000004156",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMA-P2100PC-4AJF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 14960,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004156/I61093/page1/order/",
-      "updatedAt": "2026-07-17T19:03:36.152Z"
     },
     {
       "slug": "sale-000000003472",
@@ -952,15 +934,6 @@
       "name": "ユニオン 【UNION】アトラス Step On 【Atlas Step On】 25-26 MODEL / Orange ビンディング バインディング スノーボード",
       "priceJpy": 60940,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002850/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000002872",
-      "makeshopId": "000000002872",
-      "brandSlug": "deeluxe",
-      "name": "【DEELUXE】ディーラックス 【ID DualBOA S3】デュアルBOA S3 EssentialBlack エッセンシャルブラック 2025-2026 バックカントリー スノーボード ブーツ",
-      "priceJpy": 51000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002872/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5714,5 +5687,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:52:17.399Z"
+  "syncedAt": "2026-12-20T21:04:36.819Z"
 }

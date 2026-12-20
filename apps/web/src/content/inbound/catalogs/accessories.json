@@ -29,13 +29,31 @@
   ],
   "products": [
     {
-      "slug": "accessories-000000003401",
-      "makeshopId": "000000003401",
-      "brandSlug": "uchiko",
-      "name": "【uchiko】 ウチコ 【Hachisu】 蓮 超撥水剤 / 撥水スプレー / SPM-02-500",
-      "priceJpy": 4980,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003401/I61079/page1/order/",
+      "slug": "accessories-000000003539",
+      "makeshopId": "000000003539",
+      "brandSlug": "kossymix",
+      "name": "【kossymix】コシミックス 【N10 Lemongrass ポンプタイプ】 洗剤 ウェア クリーニング",
+      "priceJpy": 1980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003539/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
+    },
+    {
+      "slug": "accessories-000000004446",
+      "makeshopId": "000000004446",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【Hand Cuff】ハンドカフ 91881 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 1870,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004446/I61079/page1/order/",
+      "updatedAt": "2026-10-08T22:52:11.507Z"
+    },
+    {
+      "slug": "accessories-000000003300",
+      "makeshopId": "000000003300",
+      "brandSlug": "msr",
+      "name": "【MSR】 エム エス アール 【ウィンターバスケット ダイナロック用(2個セット)】 バックカントリーポール 登山",
+      "priceJpy": 1540,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003300/I61079/page1/order/",
+      "updatedAt": "2026-11-18T00:30:39.000Z"
     },
     {
       "slug": "accessories-000000003060",
@@ -44,6 +62,33 @@
       "name": "★送料無料★ ゴーグルソック 【gogglesoc】 SPRAY Original gogglesoc スキー スノーボード バックカントリー ゴーグル",
       "priceJpy": 3000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/I61079/page1/order/",
+      "updatedAt": "2026-05-29T06:08:33.633Z"
+    },
+    {
+      "slug": "accessories-000000004690",
+      "makeshopId": "000000004690",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【Skin wax】スキンワックス バックカントリー スプリットボードスキン",
+      "priceJpy": 1100,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004690/I61079/page1/order/",
+      "updatedAt": "2026-11-18T00:30:39.000Z"
+    },
+    {
+      "slug": "accessories-000000004254",
+      "makeshopId": "000000004254",
+      "brandSlug": "dumbo",
+      "name": "SPRAY Original BC Logo ワッペン（マジックテープタイプ）/ パッチ",
+      "priceJpy": 1100,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004254/I61079/page1/order/",
+      "updatedAt": "2026-12-01T08:19:03.277Z"
+    },
+    {
+      "slug": "accessories-000000003401",
+      "makeshopId": "000000003401",
+      "brandSlug": "uchiko",
+      "name": "【uchiko】 ウチコ 【Hachisu】 蓮 超撥水剤 / 撥水スプレー / SPM-02-500",
+      "priceJpy": 4980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003401/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
@@ -65,30 +110,12 @@
       "updatedAt": "2026-11-18T00:30:39.000Z"
     },
     {
-      "slug": "accessories-000000004446",
-      "makeshopId": "000000004446",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【Hand Cuff】ハンドカフ 91881 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 1870,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004446/I61079/page1/order/",
-      "updatedAt": "2026-10-08T22:52:11.507Z"
-    },
-    {
       "slug": "accessories-000000004688",
       "makeshopId": "000000004688",
       "brandSlug": "contour",
       "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
       "priceJpy": 39000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/I61079/page1/order/",
-      "updatedAt": "2026-11-18T00:30:39.000Z"
-    },
-    {
-      "slug": "accessories-000000004690",
-      "makeshopId": "000000004690",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【Skin wax】スキンワックス バックカントリー スプリットボードスキン",
-      "priceJpy": 1100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004690/I61079/page1/order/",
       "updatedAt": "2026-11-18T00:30:39.000Z"
     },
     {
@@ -191,15 +218,6 @@
       "updatedAt": "2026-12-01T08:19:03.277Z"
     },
     {
-      "slug": "accessories-000000004254",
-      "makeshopId": "000000004254",
-      "brandSlug": "dumbo",
-      "name": "SPRAY Original BC Logo ワッペン（マジックテープタイプ）/ パッチ",
-      "priceJpy": 1100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004254/I61079/page1/order/",
-      "updatedAt": "2026-12-01T08:19:03.277Z"
-    },
-    {
       "slug": "accessories-000000003375",
       "makeshopId": "000000003375",
       "brandSlug": "msr",
@@ -243,15 +261,6 @@
       "priceJpy": 1870,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004209/I61079/page1/order/",
       "updatedAt": "2026-07-24T19:21:12.504Z"
-    },
-    {
-      "slug": "accessories-000000003300",
-      "makeshopId": "000000003300",
-      "brandSlug": "msr",
-      "name": "【MSR】 エム エス アール 【ウィンターバスケット ダイナロック用(2個セット)】 バックカントリーポール 登山",
-      "priceJpy": 1540,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003300/I61079/page1/order/",
-      "updatedAt": "2026-11-18T00:30:39.000Z"
     },
     {
       "slug": "accessories-000000004637",
@@ -728,15 +737,6 @@
       "name": "CMF OUTDOOR GARMENT シーエムエフ アウトドア ガーメント 【CARABINER】 CMF2302-AC33 カラビナ アウトドア",
       "priceJpy": 1100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002298/I61079/page1/order/",
-      "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000003539",
-      "makeshopId": "000000003539",
-      "brandSlug": "kossymix",
-      "name": "【kossymix】コシミックス 【N10 Lemongrass ポンプタイプ】 洗剤 ウェア クリーニング",
-      "priceJpy": 1980,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003539/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
@@ -2617,5 +2617,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:52:13.472Z"
+  "syncedAt": "2026-12-20T21:04:33.180Z"
 }

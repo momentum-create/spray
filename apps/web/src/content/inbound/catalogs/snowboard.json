@@ -5,14 +5,14 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 160
+    "totalProducts": 159
   },
   "brands": [
     {
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 43
+      "productCount": 42
     },
     {
       "slug": "field-earth",
@@ -150,7 +150,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 43
+      "productCount": 42
     },
     {
       "slug": "field-earth",
@@ -288,7 +288,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 43
+      "productCount": 42
     },
     {
       "slug": "field-earth",
@@ -426,7 +426,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 43
+      "productCount": 42
     },
     {
       "slug": "field-earth",
@@ -563,15 +563,6 @@
   ],
   "products": [
     {
-      "slug": "snowboard-000000003773",
-      "makeshopId": "000000003773",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【BARRACUDA】バラクーダ 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 150700,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003773/I61077/page1/order/",
-      "updatedAt": "2026-09-12T20:10:08.168Z"
-    },
-    {
       "slug": "snowboard-000000003876",
       "makeshopId": "000000003876",
       "brandSlug": "field-earth",
@@ -579,6 +570,15 @@
       "priceJpy": 97900,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003876/I61077/page1/order/",
       "updatedAt": "2026-12-19T20:51:48.774Z"
+    },
+    {
+      "slug": "snowboard-000000003719",
+      "makeshopId": "000000003719",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【SPOON FISH 146 】スプーンフィッシュ 146cm 2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 136400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003719/I61077/page1/order/",
+      "updatedAt": "2026-09-19T20:00:54.969Z"
     },
     {
       "slug": "snowboard-000000003772",
@@ -678,15 +678,6 @@
       "priceJpy": 135300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004774/I61077/page1/order/",
       "updatedAt": "2026-12-08T05:57:43.834Z"
-    },
-    {
-      "slug": "snowboard-000000003719",
-      "makeshopId": "000000003719",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【SPOON FISH 146 】スプーンフィッシュ 146cm 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 136400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003719/I61077/page1/order/",
-      "updatedAt": "2026-09-19T20:00:54.969Z"
     },
     {
       "slug": "snowboard-000000003808",
@@ -3830,5 +3821,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:51:48.774Z"
+  "syncedAt": "2026-12-20T21:04:09.641Z"
 }

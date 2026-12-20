@@ -146,6 +146,24 @@
       "updatedAt": "2026-10-17T20:05:18.155Z"
     },
     {
+      "slug": "binding-000000002822",
+      "makeshopId": "000000002822",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Solid Board Pucks Flat】 ソリッドボードパックス フラット 26-27 バックバックカントリー スプリットボード",
+      "priceJpy": 14850,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002822/ct296/page1/order/",
+      "updatedAt": "2026-10-17T20:05:18.155Z"
+    },
+    {
+      "slug": "binding-000000004508",
+      "makeshopId": "000000004508",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Arc Asym Rip ‘N’ Flip Highbacks 】 アーク アシム ハイバック 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 12650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004508/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
       "slug": "binding-000000002933",
       "makeshopId": "000000002933",
       "brandSlug": "spark-r-d",
@@ -290,15 +308,6 @@
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
-      "slug": "binding-000000002822",
-      "makeshopId": "000000002822",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Solid Board Pucks Flat】 ソリッドボードパックス フラット 26-27 バックバックカントリー スプリットボード",
-      "priceJpy": 14850,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002822/ct296/page1/order/",
-      "updatedAt": "2026-10-17T20:05:18.155Z"
-    },
-    {
       "slug": "binding-000000004717",
       "makeshopId": "000000004717",
       "brandSlug": "flux",
@@ -324,15 +333,6 @@
       "priceJpy": 3960,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004702/ct296/page1/order/",
       "updatedAt": "2026-11-21T22:45:01.275Z"
-    },
-    {
-      "slug": "binding-000000003091",
-      "makeshopId": "000000003091",
-      "brandSlug": "karakoram",
-      "name": "【KARAKORAM】 カラコラム 【QUIVER-PROTECTORS】 クイーバー・プロテクター バックカントリー スノーボード ソリッドボード スプリットボード",
-      "priceJpy": 3300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003091/ct296/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
       "slug": "binding-000000004628",
@@ -377,15 +377,6 @@
       "name": "【SPARK R&D】 スパーク 【Surge Asym Rip ‘N’ Flip Highbacks 】 サージ アシム ハイバック 26-27 バインディング スノーボード スプリットボード",
       "priceJpy": 13750,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004509/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
-      "slug": "binding-000000004508",
-      "makeshopId": "000000004508",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Arc Asym Rip ‘N’ Flip Highbacks 】 アーク アシム ハイバック 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 12650,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004508/ct296/page1/order/",
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
@@ -989,6 +980,15 @@
       "name": "【KARAKORAM】 カラコラム 【Split30 Binding Hardware】 スプリット30 バインディングハードウェア バックカントリー スノーボード ソリッドボード スプリットボード",
       "priceJpy": 1980,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003086/ct296/page1/order/",
+      "updatedAt": "2026-05-29T06:08:22.487Z"
+    },
+    {
+      "slug": "binding-000000003091",
+      "makeshopId": "000000003091",
+      "brandSlug": "karakoram",
+      "name": "【KARAKORAM】 カラコラム 【QUIVER-PROTECTORS】 クイーバー・プロテクター バックカントリー スノーボード ソリッドボード スプリットボード",
+      "priceJpy": 3300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003091/ct296/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
@@ -2489,5 +2489,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:51:51.065Z"
+  "syncedAt": "2026-12-20T21:04:11.675Z"
 }

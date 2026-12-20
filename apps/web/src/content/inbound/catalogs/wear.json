@@ -95,6 +95,15 @@
   ],
   "products": [
     {
+      "slug": "wear-000000003539",
+      "makeshopId": "000000003539",
+      "brandSlug": "kossymix",
+      "name": "【kossymix】コシミックス 【N10 Lemongrass ポンプタイプ】 洗剤 ウェア クリーニング",
+      "priceJpy": 1980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003539/ct298/page1/order/",
+      "updatedAt": "2026-05-29T06:08:23.356Z"
+    },
+    {
       "slug": "wear-000000004809",
       "makeshopId": "000000004809",
       "brandSlug": "afdicegear-poler",
@@ -318,15 +327,6 @@
       "priceJpy": 74800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004350/ct298/page1/order/",
       "updatedAt": "2026-10-02T21:48:21.248Z"
-    },
-    {
-      "slug": "wear-000000003539",
-      "makeshopId": "000000003539",
-      "brandSlug": "kossymix",
-      "name": "【kossymix】コシミックス 【N10 Lemongrass ポンプタイプ】 洗剤 ウェア クリーニング",
-      "priceJpy": 1980,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003539/ct298/page1/order/",
-      "updatedAt": "2026-05-29T06:08:23.356Z"
     },
     {
       "slug": "wear-000000003135",
@@ -1266,5 +1266,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-19T20:51:53.774Z"
+  "syncedAt": "2026-12-20T21:04:14.522Z"
 }
