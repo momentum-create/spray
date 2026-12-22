@@ -5,14 +5,14 @@
     "title": "Watches",
     "titleJa": "時計",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61066/",
-    "totalProducts": 133
+    "totalProducts": 132
   },
   "brands": [
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 98
+      "productCount": 97
     },
     {
       "slug": "baby-g",
@@ -42,7 +42,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 98
+      "productCount": 97
     },
     {
       "slug": "baby-g",
@@ -72,7 +72,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 98
+      "productCount": 97
     },
     {
       "slug": "baby-g",
@@ -1287,15 +1287,6 @@
       "priceJpy": 36135,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003351/I61066/page1/order/",
       "updatedAt": "2026-05-29T06:08:30.635Z"
-    },
-    {
-      "slug": "watch-000000003640",
-      "makeshopId": "000000003640",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック DWE-5600PR-2JR 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 16170,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003640/I61066/page1/order/",
-      "updatedAt": "2026-07-02T19:20:54.011Z"
     }
   ],
   "images": {
@@ -4300,5 +4291,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-22T00:02:01.206Z"
+  "syncedAt": "2026-12-22T22:43:47.651Z"
 }

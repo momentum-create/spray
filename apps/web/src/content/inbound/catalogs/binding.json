@@ -137,6 +137,15 @@
   ],
   "products": [
     {
+      "slug": "binding-000000002927",
+      "makeshopId": "000000002927",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【SPARK POCKET TOOL】 スパークポケットツール バインディング スノーボード スプリットボード",
+      "priceJpy": 3300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002927/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
       "slug": "binding-000000004827",
       "makeshopId": "000000004827",
       "brandSlug": "karakoram-spray",
@@ -287,15 +296,6 @@
       "name": "【SPARK R&D】 スパーク 【PRO Backcountry Kit】 プロ バックカントリーキット 26-27 バインディング スノーボード スプリットボード",
       "priceJpy": 11000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004511/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
-      "slug": "binding-000000002927",
-      "makeshopId": "000000002927",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【SPARK POCKET TOOL】 スパークポケットツール バインディング スノーボード スプリットボード",
-      "priceJpy": 3300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002927/ct296/page1/order/",
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
@@ -2498,5 +2498,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-22T00:01:43.212Z"
+  "syncedAt": "2026-12-22T22:43:31.818Z"
 }

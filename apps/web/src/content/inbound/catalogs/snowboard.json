@@ -5,7 +5,7 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 159
+    "totalProducts": 156
   },
   "brands": [
     {
@@ -18,7 +18,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 32
+      "productCount": 29
     },
     {
       "slug": "tj-brand",
@@ -156,7 +156,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 32
+      "productCount": 29
     },
     {
       "slug": "tj-brand",
@@ -294,7 +294,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 32
+      "productCount": 29
     },
     {
       "slug": "tj-brand",
@@ -432,7 +432,7 @@
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 32
+      "productCount": 29
     },
     {
       "slug": "tj-brand",
@@ -563,6 +563,15 @@
   ],
   "products": [
     {
+      "slug": "snowboard-000000003821",
+      "makeshopId": "000000003821",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【XY 157】2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 146300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003821/I61077/page1/order/",
+      "updatedAt": "2026-08-21T18:32:14.832Z"
+    },
+    {
       "slug": "snowboard-000000003876",
       "makeshopId": "000000003876",
       "brandSlug": "field-earth",
@@ -597,15 +606,6 @@
       "priceJpy": 144100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003809/I61077/page1/order/",
       "updatedAt": "2026-08-21T18:32:14.832Z"
-    },
-    {
-      "slug": "snowboard-000000003867",
-      "makeshopId": "000000003867",
-      "brandSlug": "field-earth",
-      "name": "【FIELD EARTH】フィールド アース 【G 153】2026-2027MODEL スノーボード バックカントリー カービング",
-      "priceJpy": 99000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003867/I61077/page1/order/",
-      "updatedAt": "2026-10-11T21:27:08.703Z"
     },
     {
       "slug": "snowboard-000000003860",
@@ -1598,15 +1598,6 @@
       "updatedAt": "2026-08-21T18:32:14.832Z"
     },
     {
-      "slug": "snowboard-000000003821",
-      "makeshopId": "000000003821",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【XY 157】2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 146300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003821/I61077/page1/order/",
-      "updatedAt": "2026-08-21T18:32:14.832Z"
-    },
-    {
       "slug": "snowboard-000000003815",
       "makeshopId": "000000003815",
       "brandSlug": "gentemstick",
@@ -1965,24 +1956,6 @@
       "priceJpy": 94050,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002689/I61077/page1/order/",
       "updatedAt": "2026-05-29T06:08:21.317Z"
-    },
-    {
-      "slug": "snowboard-000000004421",
-      "makeshopId": "000000004421",
-      "brandSlug": "spray",
-      "name": "【SPRAY別注】FIELDEARTH Q148 SPRAY 30TH ANNIVERSARY MODEL 2026-2027 【30周年記念モデル】フィールドアース / バックカントリー / スノーボード",
-      "priceJpy": 108900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004421/I61077/page1/order/",
-      "updatedAt": "2026-10-04T20:51:02.963Z"
-    },
-    {
-      "slug": "snowboard-000000004422",
-      "makeshopId": "000000004422",
-      "brandSlug": "spray",
-      "name": "【SPRAY別注】FIELDEARTH Q158 SPRAY 30TH ANNIVERSARY MODEL 2026-2027 【30周年記念モデル】フィールドアース / バックカントリー / スノーボード",
-      "priceJpy": 108900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004422/I61077/page1/order/",
-      "updatedAt": "2026-10-04T20:51:02.963Z"
     },
     {
       "slug": "snowboard-000000004719",
@@ -3821,5 +3794,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-22T00:01:40.195Z"
+  "syncedAt": "2026-12-22T22:43:29.780Z"
 }
