@@ -5,14 +5,14 @@
     "title": "Watches",
     "titleJa": "時計",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61066/",
-    "totalProducts": 131
+    "totalProducts": 133
   },
   "brands": [
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 99
+      "productCount": 98
     },
     {
       "slug": "baby-g",
@@ -36,13 +36,13 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 24
+      "productCount": 27
     },
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 99
+      "productCount": 98
     },
     {
       "slug": "baby-g",
@@ -66,13 +66,13 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 24
+      "productCount": 27
     },
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 99
+      "productCount": 98
     },
     {
       "slug": "baby-g",
@@ -96,10 +96,37 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 24
+      "productCount": 27
     }
   ],
   "products": [
+    {
+      "slug": "watch-000000004833",
+      "makeshopId": "000000004833",
+      "brandSlug": "casio",
+      "name": "【CASIO】 カシオ CASIO RING WATCH CRW-001-1JR 腕時計 指輪 国内正規品",
+      "priceJpy": 19800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004833/I61066/page1/order/",
+      "updatedAt": "2026-12-22T00:02:01.206Z"
+    },
+    {
+      "slug": "watch-000000004832",
+      "makeshopId": "000000004832",
+      "brandSlug": "casio",
+      "name": "【CASIO】 カシオ CASIO RING WATCH CRW-001G-9JR 腕時計 指輪 国内正規品",
+      "priceJpy": 22000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004832/I61066/page1/order/",
+      "updatedAt": "2026-12-22T00:02:01.206Z"
+    },
+    {
+      "slug": "watch-000000004829",
+      "makeshopId": "000000004829",
+      "brandSlug": "casio",
+      "name": "【CASIO】 カシオ CASIO RING WATCH CRW-002D-1AJR 腕時計 指輪 国内正規品",
+      "priceJpy": 19800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004829/I61066/page1/order/",
+      "updatedAt": "2026-12-22T00:02:01.206Z"
+    },
     {
       "slug": "watch-000000004100",
       "makeshopId": "000000004100",
@@ -836,15 +863,6 @@
       "name": "【G-SHOCK】 Gショック GD-B500S-8JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
       "priceJpy": 16720,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002532/I61066/page1/order/",
-      "updatedAt": "2026-07-17T19:03:24.533Z"
-    },
-    {
-      "slug": "watch-000000002534",
-      "makeshopId": "000000002534",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GMA-S120SA-7A1JF 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
-      "priceJpy": 14960,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002534/I61066/page1/order/",
       "updatedAt": "2026-07-17T19:03:24.533Z"
     },
     {
@@ -4282,5 +4300,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-20T21:04:26.535Z"
+  "syncedAt": "2026-12-22T00:02:01.206Z"
 }

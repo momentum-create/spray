@@ -5,10 +5,64 @@
     "title": "SPRAY Original",
     "titleJa": "SPRAYオリジナル",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct271/",
-    "totalProducts": 68
+    "totalProducts": 72
   },
   "brands": [],
   "products": [
+    {
+      "slug": "spray-original-000000004826",
+      "makeshopId": "000000004826",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×アイヌロゴホワイト①】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 30000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004826/ct271/page1/order/",
+      "updatedAt": "2026-12-22T00:01:35.234Z"
+    },
+    {
+      "slug": "spray-original-000000004730",
+      "makeshopId": "000000004730",
+      "brandSlug": "spray",
+      "name": "【SPRAY別注】RAIN OR SHINE ”SPRAY 30TH ANNIVERSARY MODEL” SC PACK 13L【30周年記念モデル】バックパック / バックカントリー",
+      "priceJpy": 28600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004730/ct271/page1/order/",
+      "updatedAt": "2026-12-01T08:18:30.877Z"
+    },
+    {
+      "slug": "spray-original-000000004828",
+      "makeshopId": "000000004828",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×等高線ロゴ②】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 30000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004828/ct271/page1/order/",
+      "updatedAt": "2026-12-22T00:01:35.234Z"
+    },
+    {
+      "slug": "spray-original-000000004823",
+      "makeshopId": "000000004823",
+      "brandSlug": "other",
+      "name": "SPRAY Original Knit Case AINU",
+      "priceJpy": 9350,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004823/ct271/page1/order/",
+      "updatedAt": "2026-12-22T00:01:35.234Z"
+    },
+    {
+      "slug": "spray-original-000000004827",
+      "makeshopId": "000000004827",
+      "brandSlug": "karakoram-spray",
+      "name": "【karakoram × SPRAY別注】 カラコラム×スプレイ別注 【CONTINUUM 2.0】 コンティニュアム2.0 スノーボード バインディング ビンディング",
+      "priceJpy": 66000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004827/ct271/page1/order/",
+      "updatedAt": "2026-12-22T00:01:35.234Z"
+    },
+    {
+      "slug": "spray-original-000000002016",
+      "makeshopId": "000000002016",
+      "brandSlug": "other",
+      "name": "SPRAY Original MIZU V7 Bottle Assort Logo",
+      "priceJpy": 5500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002016/ct271/page1/order/",
+      "updatedAt": "2026-05-29T06:08:20.775Z"
+    },
     {
       "slug": "spray-original-000000004123",
       "makeshopId": "000000004123",
@@ -17,15 +71,6 @@
       "priceJpy": 1980,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004123/ct271/page1/order/",
       "updatedAt": "2026-07-12T19:01:30.037Z"
-    },
-    {
-      "slug": "spray-original-000000004620",
-      "makeshopId": "000000004620",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×等高線ロゴ④】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004620/ct271/page1/order/",
-      "updatedAt": "2026-11-13T23:13:21.076Z"
     },
     {
       "slug": "spray-original-000000003060",
@@ -61,15 +106,6 @@
       "name": "SPRAY Original BC Logo ワッペン（マジックテープタイプ）/ パッチ",
       "priceJpy": 1100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004254/ct271/page1/order/",
-      "updatedAt": "2026-12-01T08:18:30.877Z"
-    },
-    {
-      "slug": "spray-original-000000004730",
-      "makeshopId": "000000004730",
-      "brandSlug": "spray",
-      "name": "【SPRAY別注】RAIN OR SHINE ”SPRAY 30TH ANNIVERSARY MODEL” SC PACK 13L【30周年記念モデル】バックパック / バックカントリー",
-      "priceJpy": 28600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004730/ct271/page1/order/",
       "updatedAt": "2026-12-01T08:18:30.877Z"
     },
     {
@@ -487,15 +523,6 @@
       "updatedAt": "2026-05-29T06:08:20.775Z"
     },
     {
-      "slug": "spray-original-000000002016",
-      "makeshopId": "000000002016",
-      "brandSlug": "other",
-      "name": "SPRAY Original MIZU V7 Bottle Assort Logo",
-      "priceJpy": 5500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002016/ct271/page1/order/",
-      "updatedAt": "2026-05-29T06:08:20.775Z"
-    },
-    {
       "slug": "spray-original-000000002017",
       "makeshopId": "000000002017",
       "brandSlug": "other",
@@ -566,6 +593,15 @@
       "priceJpy": 880,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002090/ct271/page1/order/",
       "updatedAt": "2026-05-29T06:08:20.775Z"
+    },
+    {
+      "slug": "spray-original-000000004620",
+      "makeshopId": "000000004620",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×等高線ロゴ④】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004620/ct271/page1/order/",
+      "updatedAt": "2026-11-13T23:13:21.076Z"
     },
     {
       "slug": "spray-original-000000004421",
@@ -1329,5 +1365,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-20T21:04:05.786Z"
+  "syncedAt": "2026-12-22T00:01:35.234Z"
 }

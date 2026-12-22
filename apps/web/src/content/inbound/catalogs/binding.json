@@ -5,14 +5,14 @@
     "title": "Bindings",
     "titleJa": "バインディング",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct296/",
-    "totalProducts": 116
+    "totalProducts": 117
   },
   "brands": [
     {
       "slug": "karakoram",
       "name": "KARAKORAM",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct325/",
-      "productCount": 23
+      "productCount": 24
     },
     {
       "slug": "spark-r-amp-d",
@@ -54,7 +54,7 @@
       "slug": "karakoram",
       "name": "KARAKORAM",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct325/",
-      "productCount": 23
+      "productCount": 24
     },
     {
       "slug": "spark-r-amp-d",
@@ -96,7 +96,7 @@
       "slug": "karakoram",
       "name": "KARAKORAM",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct325/",
-      "productCount": 23
+      "productCount": 24
     },
     {
       "slug": "spark-r-amp-d",
@@ -136,6 +136,15 @@
     }
   ],
   "products": [
+    {
+      "slug": "binding-000000004827",
+      "makeshopId": "000000004827",
+      "brandSlug": "karakoram-spray",
+      "name": "【karakoram × SPRAY別注】 カラコラム×スプレイ別注 【CONTINUUM 2.0】 コンティニュアム2.0 スノーボード バインディング ビンディング",
+      "priceJpy": 66000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004827/ct296/page1/order/",
+      "updatedAt": "2026-12-22T00:01:43.212Z"
+    },
     {
       "slug": "binding-000000002823",
       "makeshopId": "000000002823",
@@ -2489,5 +2498,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-20T21:04:11.675Z"
+  "syncedAt": "2026-12-22T00:01:43.212Z"
 }

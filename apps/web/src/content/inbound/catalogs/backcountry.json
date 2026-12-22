@@ -5,10 +5,46 @@
     "title": "Backcountry",
     "titleJa": "バックカントリーアイテム",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct301/",
-    "totalProducts": 107
+    "totalProducts": 105
   },
   "brands": [],
   "products": [
+    {
+      "slug": "backcountry-000000004627",
+      "makeshopId": "000000004627",
+      "brandSlug": "mammut",
+      "name": "【MAMMUT】 マムート 【Aenergy Escape Poles】 エナジー エスケープ ポール トレッキングポール バックカントリー 2810-01470",
+      "priceJpy": 19800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004627/ct301/page1/order/",
+      "updatedAt": "2026-11-14T21:57:30.603Z"
+    },
+    {
+      "slug": "backcountry-000000003048",
+      "makeshopId": "000000003048",
+      "brandSlug": "mammut",
+      "name": "【MAMMUT】 マムート 【Alugator Light】 アルゲーター ライト シャベル バックカントリー neon orange 2620-00231",
+      "priceJpy": 13200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003048/ct301/page1/order/",
+      "updatedAt": "2026-05-29T06:08:25.137Z"
+    },
+    {
+      "slug": "backcountry-000000002243",
+      "makeshopId": "000000002243",
+      "brandSlug": "bca",
+      "name": "【 bca 】 ビーシーエー Dozer 1T-UL Shovel ショベル バックカントリー スキー スノーボード",
+      "priceJpy": 15400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002243/ct301/page1/order/",
+      "updatedAt": "2026-11-13T23:13:34.372Z"
+    },
+    {
+      "slug": "backcountry-000000002247",
+      "makeshopId": "000000002247",
+      "brandSlug": "",
+      "name": "bca【ビーシーエー 】 Scepter 3S Pole ポール バックカントリー スキー スノーボード",
+      "priceJpy": 16500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002247/ct301/page1/order/",
+      "updatedAt": "2026-05-29T06:08:25.137Z"
+    },
     {
       "slug": "backcountry-000000002823",
       "makeshopId": "000000002823",
@@ -19,13 +55,31 @@
       "updatedAt": "2026-10-17T20:05:23.652Z"
     },
     {
-      "slug": "backcountry-000000002247",
-      "makeshopId": "000000002247",
-      "brandSlug": "",
-      "name": "bca【ビーシーエー 】 Scepter 3S Pole ポール バックカントリー スキー スノーボード",
+      "slug": "backcountry-000000002240",
+      "makeshopId": "000000002240",
+      "brandSlug": "bca",
+      "name": "【 bca 】 ビーシーエー DOZER 2H SHOVEL ショベル バックカントリー スキー スノーボード",
       "priceJpy": 16500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002247/ct301/page1/order/",
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002240/ct301/page1/order/",
       "updatedAt": "2026-05-29T06:08:25.137Z"
+    },
+    {
+      "slug": "backcountry-000000002863",
+      "makeshopId": "000000002863",
+      "brandSlug": "",
+      "name": "bca【ビーシーエー 】 Scepter 4S Pole ポール バックカントリー スキー スノーボード",
+      "priceJpy": 22000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002863/ct301/page1/order/",
+      "updatedAt": "2026-05-29T06:08:25.137Z"
+    },
+    {
+      "slug": "backcountry-000000004621",
+      "makeshopId": "000000004621",
+      "brandSlug": "bca",
+      "name": "【bca】 ビーシーエー 【Stealth 300 Avalanche Probe】 ステルス 300 アバランチ プローブ バックカントリー スキー スノーボード",
+      "priceJpy": 13200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004621/ct301/page1/order/",
+      "updatedAt": "2026-11-13T23:13:34.372Z"
     },
     {
       "slug": "backcountry-000000002822",
@@ -80,15 +134,6 @@
       "priceJpy": 4840,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004689/ct301/page1/order/",
       "updatedAt": "2026-11-18T00:30:26.791Z"
-    },
-    {
-      "slug": "backcountry-000000002243",
-      "makeshopId": "000000002243",
-      "brandSlug": "bca",
-      "name": "【 bca 】 ビーシーエー Dozer 1T-UL Shovel ショベル バックカントリー スキー スノーボード",
-      "priceJpy": 15400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002243/ct301/page1/order/",
-      "updatedAt": "2026-11-13T23:13:34.372Z"
     },
     {
       "slug": "backcountry-000000004688",
@@ -190,15 +235,6 @@
       "updatedAt": "2026-10-18T20:04:35.791Z"
     },
     {
-      "slug": "backcountry-000000002240",
-      "makeshopId": "000000002240",
-      "brandSlug": "bca",
-      "name": "【 bca 】 ビーシーエー DOZER 2H SHOVEL ショベル バックカントリー スキー スノーボード",
-      "priceJpy": 16500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002240/ct301/page1/order/",
-      "updatedAt": "2026-05-29T06:08:25.137Z"
-    },
-    {
       "slug": "backcountry-000000002998",
       "makeshopId": "000000002998",
       "brandSlug": "msr",
@@ -215,15 +251,6 @@
       "priceJpy": 12100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003402/ct301/page1/order/",
       "updatedAt": "2026-05-29T06:08:25.137Z"
-    },
-    {
-      "slug": "backcountry-000000004621",
-      "makeshopId": "000000004621",
-      "brandSlug": "bca",
-      "name": "【bca】 ビーシーエー 【Stealth 300 Avalanche Probe】 ステルス 300 アバランチ プローブ バックカントリー スキー スノーボード",
-      "priceJpy": 13200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004621/ct301/page1/order/",
-      "updatedAt": "2026-11-13T23:13:34.372Z"
     },
     {
       "slug": "backcountry-000000002994",
@@ -280,42 +307,6 @@
       "updatedAt": "2026-11-17T01:33:43.781Z"
     },
     {
-      "slug": "backcountry-000000004655",
-      "makeshopId": "000000004655",
-      "brandSlug": "msr",
-      "name": "【MSR】エム エス アール 【Lightning Explor】ライトニングエクスプローラー 25インチ 男性用 スノーシュー バックカントリー 登山 スノーボード スキー",
-      "priceJpy": 60500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004655/ct301/page1/order/",
-      "updatedAt": "2026-11-17T01:33:43.781Z"
-    },
-    {
-      "slug": "backcountry-000000003052",
-      "makeshopId": "000000003052",
-      "brandSlug": "mammut",
-      "name": "【MAMMUT】 マムート 【Carbon Probe 280 speed lock】 カーボン プローブ 280 スピード ロック ゾンデ バックカントリー 2620-00102",
-      "priceJpy": 19800,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003052/ct301/page1/order/",
-      "updatedAt": "2026-05-29T06:08:25.137Z"
-    },
-    {
-      "slug": "backcountry-000000004627",
-      "makeshopId": "000000004627",
-      "brandSlug": "mammut",
-      "name": "【MAMMUT】 マムート 【Aenergy Escape Poles】 エナジー エスケープ ポール トレッキングポール バックカントリー 2810-01470",
-      "priceJpy": 19800,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004627/ct301/page1/order/",
-      "updatedAt": "2026-11-14T21:57:30.603Z"
-    },
-    {
-      "slug": "backcountry-000000003048",
-      "makeshopId": "000000003048",
-      "brandSlug": "mammut",
-      "name": "【MAMMUT】 マムート 【Alugator Light】 アルゲーター ライト シャベル バックカントリー neon orange 2620-00231",
-      "priceJpy": 13200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003048/ct301/page1/order/",
-      "updatedAt": "2026-05-29T06:08:25.137Z"
-    },
-    {
       "slug": "backcountry-000000003054",
       "makeshopId": "000000003054",
       "brandSlug": "mammut",
@@ -341,15 +332,6 @@
       "priceJpy": 12100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003049/ct301/page1/order/",
       "updatedAt": "2026-11-13T23:13:34.372Z"
-    },
-    {
-      "slug": "backcountry-000000002863",
-      "makeshopId": "000000002863",
-      "brandSlug": "",
-      "name": "bca【ビーシーエー 】 Scepter 4S Pole ポール バックカントリー スキー スノーボード",
-      "priceJpy": 22000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002863/ct301/page1/order/",
-      "updatedAt": "2026-05-29T06:08:25.137Z"
     },
     {
       "slug": "backcountry-000000002241",
@@ -2006,5 +1988,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-20T21:04:19.613Z"
+  "syncedAt": "2026-12-22T00:01:52.515Z"
 }
