@@ -5,7 +5,7 @@
     "title": "Jackets & Outerwear",
     "titleJa": "ジャケット・アウター",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct308/",
-    "totalProducts": 38
+    "totalProducts": 37
   },
   "brands": [],
   "products": [
@@ -277,15 +277,6 @@
       "name": "【CHUMS】 チャムス 【守矢努 Chambray L/S Shirt】 守矢努シャンブレーロングスリーブシャツ シャツ トップス CH02-1276",
       "priceJpy": 15180,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003345/ct308/page1/order/",
-      "updatedAt": "2026-05-29T06:08:26.893Z"
-    },
-    {
-      "slug": "jacket-000000001788",
-      "makeshopId": "000000001788",
-      "brandSlug": "patagonia",
-      "name": "パタゴニア 【patagonia】 メンズ・トレントシェル 3L・ジャケット 【Men's Torrentshell 3L Jacket】 85240 ジャケット アウトドア 男性用",
-      "priceJpy": 22000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001788/ct308/page1/order/",
       "updatedAt": "2026-05-29T06:08:26.893Z"
     },
     {
@@ -826,5 +817,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-23T22:33:28.654Z"
+  "syncedAt": "2026-12-24T22:28:38.358Z"
 }

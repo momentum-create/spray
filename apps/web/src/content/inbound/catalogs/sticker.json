@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "sticker-000000004140",
+      "makeshopId": "000000004140",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【RED BALL DIE CUT STICKER MEDIUM】 ダイカット ステッカー",
+      "priceJpy": 495,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004140/ct306/page1/order/",
+      "updatedAt": "2026-07-16T19:05:49.805Z"
+    },
+    {
       "slug": "sticker-000000004128",
       "makeshopId": "000000004128",
       "brandSlug": "nut-butter",
@@ -35,15 +44,6 @@
       "priceJpy": 1650,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004127/ct306/page1/order/",
       "updatedAt": "2026-07-12T19:01:50.616Z"
-    },
-    {
-      "slug": "sticker-000000004140",
-      "makeshopId": "000000004140",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【RED BALL DIE CUT STICKER MEDIUM】 ダイカット ステッカー",
-      "priceJpy": 495,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004140/ct306/page1/order/",
-      "updatedAt": "2026-07-16T19:05:49.805Z"
     },
     {
       "slug": "sticker-000000004150",
@@ -670,5 +670,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-23T22:33:38.679Z"
+  "syncedAt": "2026-12-24T22:28:49.598Z"
 }

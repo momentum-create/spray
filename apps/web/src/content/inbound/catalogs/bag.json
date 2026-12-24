@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "bag-000000002996",
+      "makeshopId": "000000002996",
+      "brandSlug": "the-north-face",
+      "name": "【THE NORTH FACE】 ザ・ノース・フェイス 【Base Camp Boot Pack】 ベースキャンプブーツパック スキー / スノーボード / ブーツパック NM82520",
+      "priceJpy": 29700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002996/I61075/page1/order/",
+      "updatedAt": "2026-10-04T20:51:15.673Z"
+    },
+    {
       "slug": "bag-000000003588",
       "makeshopId": "000000003588",
       "brandSlug": "the-north-face",
@@ -62,15 +71,6 @@
       "priceJpy": 4400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004634/I61075/page1/order/",
       "updatedAt": "2026-11-15T22:27:47.824Z"
-    },
-    {
-      "slug": "bag-000000002996",
-      "makeshopId": "000000002996",
-      "brandSlug": "the-north-face",
-      "name": "【THE NORTH FACE】 ザ・ノース・フェイス 【Base Camp Boot Pack】 ベースキャンプブーツパック スキー / スノーボード / ブーツパック NM82520",
-      "priceJpy": 29700,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002996/I61075/page1/order/",
-      "updatedAt": "2026-10-04T20:51:15.673Z"
     },
     {
       "slug": "bag-000000004327",
@@ -760,5 +760,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-23T22:33:30.198Z"
+  "syncedAt": "2026-12-24T22:28:40.300Z"
 }

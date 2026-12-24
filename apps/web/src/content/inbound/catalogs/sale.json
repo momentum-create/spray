@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "sale-000000003370",
+      "makeshopId": "000000003370",
+      "brandSlug": "karakoram",
+      "name": "【KARAKORAM】 カラコラム 【CONNECT SPLIT CONVERSION KIT 2.0】 バックカントリー ソリッドボード スプリットボード スノーボード",
+      "priceJpy": 28600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003370/I61093/page1/order/",
+      "updatedAt": "2026-09-03T20:29:01.208Z"
+    },
+    {
       "slug": "sale-000000004100",
       "makeshopId": "000000004100",
       "brandSlug": "g-shock",
@@ -350,15 +359,6 @@
       "priceJpy": 15400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003590/I61093/page1/order/",
       "updatedAt": "2026-07-03T19:17:50.648Z"
-    },
-    {
-      "slug": "sale-000000003370",
-      "makeshopId": "000000003370",
-      "brandSlug": "karakoram",
-      "name": "【KARAKORAM】 カラコラム 【CONNECT SPLIT CONVERSION KIT 2.0】 バックカントリー ソリッドボード スプリットボード スノーボード",
-      "priceJpy": 28600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003370/I61093/page1/order/",
-      "updatedAt": "2026-09-03T20:29:01.208Z"
     },
     {
       "slug": "sale-000000003438",
@@ -5669,5 +5669,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-23T22:33:45.132Z"
+  "syncedAt": "2026-12-24T22:28:57.106Z"
 }

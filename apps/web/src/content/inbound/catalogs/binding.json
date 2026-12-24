@@ -146,6 +146,24 @@
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
+      "slug": "binding-000000002935",
+      "makeshopId": "000000002935",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【ST 2nd Board Kit 】 セカンドボードキット 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 13200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002935/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
+      "slug": "binding-000000003370",
+      "makeshopId": "000000003370",
+      "brandSlug": "karakoram",
+      "name": "【KARAKORAM】 カラコラム 【CONNECT SPLIT CONVERSION KIT 2.0】 バックカントリー ソリッドボード スプリットボード スノーボード",
+      "priceJpy": 28600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003370/ct296/page1/order/",
+      "updatedAt": "2026-09-03T20:28:38.234Z"
+    },
+    {
       "slug": "binding-000000004827",
       "makeshopId": "000000004827",
       "brandSlug": "karakoram-spray",
@@ -305,15 +323,6 @@
       "name": "【SPARK R&D】 スパーク 【ST Bracket Kit】 ST ブラケット キット バインディング 26-27 スノーボード スプリットボード",
       "priceJpy": 9350,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002994/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
-      "slug": "binding-000000002935",
-      "makeshopId": "000000002935",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【ST 2nd Board Kit 】 セカンドボードキット 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 13200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002935/ct296/page1/order/",
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
@@ -675,15 +684,6 @@
       "priceJpy": 59400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003908/ct296/page1/order/",
       "updatedAt": "2026-09-07T21:05:34.137Z"
-    },
-    {
-      "slug": "binding-000000003370",
-      "makeshopId": "000000003370",
-      "brandSlug": "karakoram",
-      "name": "【KARAKORAM】 カラコラム 【CONNECT SPLIT CONVERSION KIT 2.0】 バックカントリー ソリッドボード スプリットボード スノーボード",
-      "priceJpy": 28600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003370/ct296/page1/order/",
-      "updatedAt": "2026-09-03T20:28:38.234Z"
     },
     {
       "slug": "binding-000000002050",
@@ -2498,5 +2498,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-23T22:33:15.390Z"
+  "syncedAt": "2026-12-24T22:28:22.581Z"
 }

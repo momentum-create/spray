@@ -5,14 +5,14 @@
     "title": "Watches",
     "titleJa": "時計",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61066/",
-    "totalProducts": 132
+    "totalProducts": 135
   },
   "brands": [
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 97
+      "productCount": 100
     },
     {
       "slug": "baby-g",
@@ -42,7 +42,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 97
+      "productCount": 100
     },
     {
       "slug": "baby-g",
@@ -72,7 +72,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 97
+      "productCount": 100
     },
     {
       "slug": "baby-g",
@@ -100,6 +100,42 @@
     }
   ],
   "products": [
+    {
+      "slug": "watch-000000004843",
+      "makeshopId": "000000004843",
+      "brandSlug": "g-shock-nano",
+      "name": "【G-SHOCK nano】 Gショック ナノ DWN-5600-4JR 【CASIO】 ジーショック ナノ 腕時計 指輪 小型",
+      "priceJpy": 14300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004843/I61066/page1/order/",
+      "updatedAt": "2026-12-24T22:28:43.543Z"
+    },
+    {
+      "slug": "watch-000000004842",
+      "makeshopId": "000000004842",
+      "brandSlug": "g-shock-nano",
+      "name": "【G-SHOCK nano】 Gショック ナノ DWN-5600-1JR 【CASIO】 ジーショック ナノ 腕時計 指輪 小型",
+      "priceJpy": 14300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004842/I61066/page1/order/",
+      "updatedAt": "2026-12-24T22:28:43.543Z"
+    },
+    {
+      "slug": "watch-000000004841",
+      "makeshopId": "000000004841",
+      "brandSlug": "g-shock-nano",
+      "name": "【G-SHOCK nano】 Gショック ナノ DWN-5600-9JR 【CASIO】 ジーショック ナノ 腕時計 指輪 小型",
+      "priceJpy": 14300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004841/I61066/page1/order/",
+      "updatedAt": "2026-12-24T22:28:43.543Z"
+    },
+    {
+      "slug": "watch-000000004733",
+      "makeshopId": "000000004733",
+      "brandSlug": "casio",
+      "name": "【CASIO】 カシオ CASIO CLASSIC AQ-230EMG-9AJF 腕時計 国内正規品",
+      "priceJpy": 14300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004733/I61066/page1/order/",
+      "updatedAt": "2026-12-01T08:18:55.294Z"
+    },
     {
       "slug": "watch-000000004833",
       "makeshopId": "000000004833",
@@ -314,15 +350,6 @@
       "name": "【CASIO】 カシオ CASIO CLASSIC LF-40W-2AJF 腕時計 国内正規品",
       "priceJpy": 4400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004734/I61066/page1/order/",
-      "updatedAt": "2026-12-01T08:18:55.294Z"
-    },
-    {
-      "slug": "watch-000000004733",
-      "makeshopId": "000000004733",
-      "brandSlug": "casio",
-      "name": "【CASIO】 カシオ CASIO CLASSIC AQ-230EMG-9AJF 腕時計 国内正規品",
-      "priceJpy": 14300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004733/I61066/page1/order/",
       "updatedAt": "2026-12-01T08:18:55.294Z"
     },
     {
@@ -4291,5 +4318,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-23T22:33:33.499Z"
+  "syncedAt": "2026-12-24T22:28:43.543Z"
 }

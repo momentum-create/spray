@@ -5,14 +5,14 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 156
+    "totalProducts": 155
   },
   "brands": [
     {
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 42
+      "productCount": 41
     },
     {
       "slug": "field-earth",
@@ -150,7 +150,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 42
+      "productCount": 41
     },
     {
       "slug": "field-earth",
@@ -288,7 +288,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 42
+      "productCount": 41
     },
     {
       "slug": "field-earth",
@@ -426,7 +426,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 42
+      "productCount": 41
     },
     {
       "slug": "field-earth",
@@ -563,6 +563,24 @@
   ],
   "products": [
     {
+      "slug": "snowboard-000000003851",
+      "makeshopId": "000000003851",
+      "brandSlug": "field-earth",
+      "name": "【FIELD EARTH】フィールド アース 【ARTRIDE 3D】2026-2027MODEL スノーボード バックカントリー カービング",
+      "priceJpy": 150700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003851/I61077/page1/order/",
+      "updatedAt": "2026-10-04T20:51:02.963Z"
+    },
+    {
+      "slug": "snowboard-000000003875",
+      "makeshopId": "000000003875",
+      "brandSlug": "field-earth",
+      "name": "【FIELD EARTH】フィールド アース 【PED 161】2026-2027MODEL スノーボード バックカントリー スプリット SPLIT",
+      "priceJpy": 184800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003875/I61077/page1/order/",
+      "updatedAt": "2026-11-07T21:25:49.099Z"
+    },
+    {
       "slug": "snowboard-000000003821",
       "makeshopId": "000000003821",
       "brandSlug": "gentemstick",
@@ -668,15 +686,6 @@
       "name": "【BURTON】 バートン 【Smalls Brown / Blue】 スモールズ ブラウン/ブルー 2026-2027 MODEL キッズ 子供用 SNOWBOARD スノーボード",
       "priceJpy": 48400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002729/I61077/page1/order/",
-      "updatedAt": "2026-12-08T05:57:43.834Z"
-    },
-    {
-      "slug": "snowboard-000000004774",
-      "makeshopId": "000000004774",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【SPOON FISH 141 】スプーンフィッシュ 141cm 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 135300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004774/I61077/page1/order/",
       "updatedAt": "2026-12-08T05:57:43.834Z"
     },
     {
@@ -1031,15 +1040,6 @@
       "updatedAt": "2026-11-07T21:25:49.099Z"
     },
     {
-      "slug": "snowboard-000000003875",
-      "makeshopId": "000000003875",
-      "brandSlug": "field-earth",
-      "name": "【FIELD EARTH】フィールド アース 【PED 161】2026-2027MODEL スノーボード バックカントリー スプリット SPLIT",
-      "priceJpy": 184800,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003875/I61077/page1/order/",
-      "updatedAt": "2026-11-07T21:25:49.099Z"
-    },
-    {
       "slug": "snowboard-000000003873",
       "makeshopId": "000000003873",
       "brandSlug": "field-earth",
@@ -1307,15 +1307,6 @@
       "name": "【FIELD EARTH】フィールド アース 【C 159】2026-2027MODEL スノーボード バックカントリー カービング",
       "priceJpy": 96800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003856/I61077/page1/order/",
-      "updatedAt": "2026-10-04T20:51:02.963Z"
-    },
-    {
-      "slug": "snowboard-000000003851",
-      "makeshopId": "000000003851",
-      "brandSlug": "field-earth",
-      "name": "【FIELD EARTH】フィールド アース 【ARTRIDE 3D】2026-2027MODEL スノーボード バックカントリー カービング",
-      "priceJpy": 150700,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003851/I61077/page1/order/",
       "updatedAt": "2026-10-04T20:51:02.963Z"
     },
     {
@@ -3794,5 +3785,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-23T22:33:12.394Z"
+  "syncedAt": "2026-12-24T22:28:20.554Z"
 }

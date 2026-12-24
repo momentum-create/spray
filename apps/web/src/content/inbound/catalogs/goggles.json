@@ -107,6 +107,24 @@
   ],
   "products": [
     {
+      "slug": "goggles-000000004618",
+      "makeshopId": "000000004618",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×Spray166③】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004618/ct327/page1/order/",
+      "updatedAt": "2026-11-13T23:13:30.851Z"
+    },
+    {
+      "slug": "goggles-000000004828",
+      "makeshopId": "000000004828",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×等高線ロゴ②】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 30000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004828/ct327/page1/order/",
+      "updatedAt": "2026-12-22T00:01:48.049Z"
+    },
+    {
       "slug": "goggles-000000003060",
       "makeshopId": "000000003060",
       "brandSlug": "gogglesoc",
@@ -131,24 +149,6 @@
       "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×アイヌロゴネイビー②】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
       "priceJpy": 27500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004617/ct327/page1/order/",
-      "updatedAt": "2026-11-13T23:13:30.851Z"
-    },
-    {
-      "slug": "goggles-000000004828",
-      "makeshopId": "000000004828",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×等高線ロゴ②】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 30000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004828/ct327/page1/order/",
-      "updatedAt": "2026-12-22T00:01:48.049Z"
-    },
-    {
-      "slug": "goggles-000000004618",
-      "makeshopId": "000000004618",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×Spray166③】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004618/ct327/page1/order/",
       "updatedAt": "2026-11-13T23:13:30.851Z"
     },
     {
@@ -1937,5 +1937,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-23T22:33:19.938Z"
+  "syncedAt": "2026-12-24T22:28:28.507Z"
 }
