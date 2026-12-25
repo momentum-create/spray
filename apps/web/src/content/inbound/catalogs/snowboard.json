@@ -5,14 +5,14 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 155
+    "totalProducts": 152
   },
   "brands": [
     {
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 41
+      "productCount": 38
     },
     {
       "slug": "field-earth",
@@ -150,7 +150,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 41
+      "productCount": 38
     },
     {
       "slug": "field-earth",
@@ -288,7 +288,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 41
+      "productCount": 38
     },
     {
       "slug": "field-earth",
@@ -426,7 +426,7 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 41
+      "productCount": 38
     },
     {
       "slug": "field-earth",
@@ -563,6 +563,15 @@
   ],
   "products": [
     {
+      "slug": "snowboard-000000003807",
+      "makeshopId": "000000003807",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【MANTARAY 145】マンタレイ 145cm 2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 134200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003807/I61077/page1/order/",
+      "updatedAt": "2026-08-21T18:32:14.832Z"
+    },
+    {
       "slug": "snowboard-000000003851",
       "makeshopId": "000000003851",
       "brandSlug": "field-earth",
@@ -687,15 +696,6 @@
       "priceJpy": 48400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002729/I61077/page1/order/",
       "updatedAt": "2026-12-08T05:57:43.834Z"
-    },
-    {
-      "slug": "snowboard-000000003808",
-      "makeshopId": "000000003808",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【BABY MANTARAY 148】ベビーマンタレイ 148cm 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 158400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003808/I61077/page1/order/",
-      "updatedAt": "2026-08-03T19:26:37.868Z"
     },
     {
       "slug": "snowboard-000000004726",
@@ -1346,15 +1346,6 @@
       "updatedAt": "2026-09-27T20:52:04.783Z"
     },
     {
-      "slug": "snowboard-000000004395",
-      "makeshopId": "000000004395",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【MERMAID KNIT CASE】マーメイド ニットケース スノーボード カバー",
-      "priceJpy": 11550,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004395/I61077/page1/order/",
-      "updatedAt": "2026-09-27T20:52:04.783Z"
-    },
-    {
       "slug": "snowboard-000000004394",
       "makeshopId": "000000004394",
       "brandSlug": "gentemstick",
@@ -1454,15 +1445,6 @@
       "updatedAt": "2026-09-25T21:04:41.501Z"
     },
     {
-      "slug": "snowboard-000000003807",
-      "makeshopId": "000000003807",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【MANTARAY 145】マンタレイ 145cm 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 134200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003807/I61077/page1/order/",
-      "updatedAt": "2026-08-21T18:32:14.832Z"
-    },
-    {
       "slug": "snowboard-000000003774",
       "makeshopId": "000000003774",
       "brandSlug": "gentemstick",
@@ -1487,15 +1469,6 @@
       "name": "【GENTEMSTICK】ゲンテンスティック 【THE CHASER HIGHPERFORMANCE CHOPSTICKS】チェイサー ハイパフォーマンス チョップスティック 2026-2027MODEL バックカントリー スノーボード パウダー SPLIT スプリット",
       "priceJpy": 190300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003825/I61077/page1/order/",
-      "updatedAt": "2026-09-19T20:00:54.969Z"
-    },
-    {
-      "slug": "snowboard-000000003721",
-      "makeshopId": "000000003721",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【MERMAID 】マーメイド 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 137500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003721/I61077/page1/order/",
       "updatedAt": "2026-09-19T20:00:54.969Z"
     },
     {
@@ -1686,15 +1659,6 @@
       "priceJpy": 148500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003763/I61077/page1/order/",
       "updatedAt": "2026-08-22T18:25:15.254Z"
-    },
-    {
-      "slug": "snowboard-000000003817",
-      "makeshopId": "000000003817",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【STINGRAY 155】スティングレイ 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 161700,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003817/I61077/page1/order/",
-      "updatedAt": "2026-07-16T19:05:34.493Z"
     },
     {
       "slug": "snowboard-000000002748",
@@ -1947,6 +1911,15 @@
       "priceJpy": 94050,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002689/I61077/page1/order/",
       "updatedAt": "2026-05-29T06:08:21.317Z"
+    },
+    {
+      "slug": "snowboard-000000003817",
+      "makeshopId": "000000003817",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【STINGRAY 155】スティングレイ 2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 161700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003817/I61077/page1/order/",
+      "updatedAt": "2026-07-16T19:05:34.493Z"
     },
     {
       "slug": "snowboard-000000004719",
@@ -3785,5 +3758,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-24T22:28:20.554Z"
+  "syncedAt": "2026-12-25T22:28:01.905Z"
 }

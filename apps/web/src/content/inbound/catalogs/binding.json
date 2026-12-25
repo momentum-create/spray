@@ -146,6 +146,15 @@
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
+      "slug": "binding-000000002994",
+      "makeshopId": "000000002994",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【ST Bracket Kit】 ST ブラケット キット バインディング 26-27 スノーボード スプリットボード",
+      "priceJpy": 9350,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002994/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
       "slug": "binding-000000002935",
       "makeshopId": "000000002935",
       "brandSlug": "spark-r-d",
@@ -155,22 +164,13 @@
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
-      "slug": "binding-000000003370",
-      "makeshopId": "000000003370",
-      "brandSlug": "karakoram",
-      "name": "【KARAKORAM】 カラコラム 【CONNECT SPLIT CONVERSION KIT 2.0】 バックカントリー ソリッドボード スプリットボード スノーボード",
-      "priceJpy": 28600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003370/ct296/page1/order/",
-      "updatedAt": "2026-09-03T20:28:38.234Z"
-    },
-    {
-      "slug": "binding-000000004827",
-      "makeshopId": "000000004827",
-      "brandSlug": "karakoram-spray",
-      "name": "【karakoram × SPRAY別注】 カラコラム×スプレイ別注 【CONTINUUM 2.0】 コンティニュアム2.0 スノーボード バインディング ビンディング",
-      "priceJpy": 66000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004827/ct296/page1/order/",
-      "updatedAt": "2026-12-22T00:01:43.212Z"
+      "slug": "binding-000000002933",
+      "makeshopId": "000000002933",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Spark Tip and Tail Clips 】 スパーク ティップ アンド テール クリップス 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 5500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002933/ct296/page1/order/",
+      "updatedAt": "2026-10-17T20:05:18.155Z"
     },
     {
       "slug": "binding-000000002823",
@@ -191,6 +191,33 @@
       "updatedAt": "2026-10-17T20:05:18.155Z"
     },
     {
+      "slug": "binding-000000004499",
+      "makeshopId": "000000004499",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Arc ST】 アーク ST 26-27 Splitboard Bindings バインディング スノーボード スプリットボード",
+      "priceJpy": 93500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004499/ct296/page1/order/",
+      "updatedAt": "2026-10-17T20:05:18.155Z"
+    },
+    {
+      "slug": "binding-000000003370",
+      "makeshopId": "000000003370",
+      "brandSlug": "karakoram",
+      "name": "【KARAKORAM】 カラコラム 【CONNECT SPLIT CONVERSION KIT 2.0】 バックカントリー ソリッドボード スプリットボード スノーボード",
+      "priceJpy": 28600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003370/ct296/page1/order/",
+      "updatedAt": "2026-09-03T20:28:38.234Z"
+    },
+    {
+      "slug": "binding-000000004827",
+      "makeshopId": "000000004827",
+      "brandSlug": "karakoram-spray",
+      "name": "【karakoram × SPRAY別注】 カラコラム×スプレイ別注 【CONTINUUM 2.0】 コンティニュアム2.0 スノーボード バインディング ビンディング",
+      "priceJpy": 66000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004827/ct296/page1/order/",
+      "updatedAt": "2026-12-22T00:01:43.212Z"
+    },
+    {
       "slug": "binding-000000004508",
       "makeshopId": "000000004508",
       "brandSlug": "spark-r-d",
@@ -198,15 +225,6 @@
       "priceJpy": 12650,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004508/ct296/page1/order/",
       "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
-      "slug": "binding-000000002933",
-      "makeshopId": "000000002933",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Spark Tip and Tail Clips 】 スパーク ティップ アンド テール クリップス 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 5500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002933/ct296/page1/order/",
-      "updatedAt": "2026-10-17T20:05:18.155Z"
     },
     {
       "slug": "binding-000000002995",
@@ -314,15 +332,6 @@
       "name": "【SPARK R&D】 スパーク 【PRO Backcountry Kit】 プロ バックカントリーキット 26-27 バインディング スノーボード スプリットボード",
       "priceJpy": 11000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004511/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
-      "slug": "binding-000000002994",
-      "makeshopId": "000000002994",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【ST Bracket Kit】 ST ブラケット キット バインディング 26-27 スノーボード スプリットボード",
-      "priceJpy": 9350,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002994/ct296/page1/order/",
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
@@ -476,15 +485,6 @@
       "name": "【SPARK R&D】スパーク 【Spark Flat Pucks】 スパーク フラット パックス 26-27 バックカントリー スプリットボード",
       "priceJpy": 15950,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004500/ct296/page1/order/",
-      "updatedAt": "2026-10-17T20:05:18.155Z"
-    },
-    {
-      "slug": "binding-000000004499",
-      "makeshopId": "000000004499",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Arc ST】 アーク ST 26-27 Splitboard Bindings バインディング スノーボード スプリットボード",
-      "priceJpy": 93500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004499/ct296/page1/order/",
       "updatedAt": "2026-10-17T20:05:18.155Z"
     },
     {
@@ -2498,5 +2498,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-24T22:28:22.581Z"
+  "syncedAt": "2026-12-25T22:28:04.973Z"
 }

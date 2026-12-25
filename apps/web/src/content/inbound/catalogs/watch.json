@@ -5,14 +5,14 @@
     "title": "Watches",
     "titleJa": "時計",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61066/",
-    "totalProducts": 135
+    "totalProducts": 134
   },
   "brands": [
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 100
+      "productCount": 99
     },
     {
       "slug": "baby-g",
@@ -42,7 +42,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 100
+      "productCount": 99
     },
     {
       "slug": "baby-g",
@@ -72,7 +72,7 @@
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 100
+      "productCount": 99
     },
     {
       "slug": "baby-g",
@@ -1232,15 +1232,6 @@
       "name": "【G-SHOCK】 Gショック DW-6900AKA-4JR 【CASIO】 カシオ ジーショック 腕時計 国内正規品",
       "priceJpy": 19800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003706/I61066/page1/order/",
-      "updatedAt": "2026-05-29T06:08:30.635Z"
-    },
-    {
-      "slug": "watch-000000003707",
-      "makeshopId": "000000003707",
-      "brandSlug": "g-shock",
-      "name": "【G-SHOCK】 Gショック GW-BX5600CBG-2JR 【CASIO】 カシオ ジーショック 腕時計 国内正規品 ソーラー 電波時計",
-      "priceJpy": 31680,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003707/I61066/page1/order/",
       "updatedAt": "2026-05-29T06:08:30.635Z"
     },
     {
@@ -4318,5 +4309,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-24T22:28:43.543Z"
+  "syncedAt": "2026-12-25T22:28:22.032Z"
 }
