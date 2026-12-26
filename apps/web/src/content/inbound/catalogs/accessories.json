@@ -2615,7 +2615,17 @@
         "https://makeshop-multi-images.akamaized.net/spray166/shopimages/52/47/3_000000004752.jpg?1796288908",
         "https://makeshop-multi-images.akamaized.net/spray166/shopimages/52/47/s1_000000004752.jpg?1796288908"
       ]
+    },
+    "000000004823": {
+      "primary": "https://makeshop-multi-images.akamaized.net/spray166/itemimages/000000004823_nU5Mo60.jpg",
+      "gallery": [
+        "https://makeshop-multi-images.akamaized.net/spray166/itemimages/000000004823_nU5Mo60.jpg",
+        "https://makeshop-multi-images.akamaized.net/spray166/shopimages/23/48/1_000000004823.jpg?1797839645",
+        "https://makeshop-multi-images.akamaized.net/spray166/shopimages/23/48/2_000000004823.jpg?1797839645",
+        "https://makeshop-multi-images.akamaized.net/spray166/shopimages/23/48/3_000000004823.jpg?1797839645",
+        "https://makeshop-multi-images.akamaized.net/spray166/shopimages/23/48/4_000000004823.jpg?1797839645"
+      ]
     }
   },
-  "syncedAt": "2026-12-25T22:28:27.904Z"
+  "syncedAt": "2026-12-26T20:36:31.487Z"
 }
