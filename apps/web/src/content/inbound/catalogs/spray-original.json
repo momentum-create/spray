@@ -19,13 +19,13 @@
       "updatedAt": "2026-12-22T00:01:35.234Z"
     },
     {
-      "slug": "spray-original-000000004124",
-      "makeshopId": "000000004124",
-      "brandSlug": "slab-spray",
-      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：M】カーボンス クレーパー サイズ：M ワックス / WAX / メンテナンス",
-      "priceJpy": 1980,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004124/ct271/page1/order/",
-      "updatedAt": "2026-07-12T19:01:30.037Z"
+      "slug": "spray-original-000000004828",
+      "makeshopId": "000000004828",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×等高線ロゴ②】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 30000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004828/ct271/page1/order/",
+      "updatedAt": "2026-12-22T00:01:35.234Z"
     },
     {
       "slug": "spray-original-000000004123",
@@ -46,6 +46,24 @@
       "updatedAt": "2026-12-01T08:18:30.877Z"
     },
     {
+      "slug": "spray-original-000000004124",
+      "makeshopId": "000000004124",
+      "brandSlug": "slab-spray",
+      "name": "【SLAB × SPRAY別注】エスラボ スプレイ別注 【CARBON SCRAPER Size：M】カーボンス クレーパー サイズ：M ワックス / WAX / メンテナンス",
+      "priceJpy": 1980,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004124/ct271/page1/order/",
+      "updatedAt": "2026-07-12T19:01:30.037Z"
+    },
+    {
+      "slug": "spray-original-000000001881",
+      "makeshopId": "000000001881",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【Protection Sheet 2】 プロテクションシート2 スノーボード デッキ保護シール トップシート保護シール",
+      "priceJpy": 1650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/ct271/page1/order/",
+      "updatedAt": "2026-09-12T20:10:06.495Z"
+    },
+    {
       "slug": "spray-original-000000004618",
       "makeshopId": "000000004618",
       "brandSlug": "owl-spray",
@@ -55,15 +73,6 @@
       "updatedAt": "2026-11-13T23:13:21.076Z"
     },
     {
-      "slug": "spray-original-000000004828",
-      "makeshopId": "000000004828",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×等高線ロゴ②】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 30000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004828/ct271/page1/order/",
-      "updatedAt": "2026-12-22T00:01:35.234Z"
-    },
-    {
       "slug": "spray-original-000000003060",
       "makeshopId": "000000003060",
       "brandSlug": "gogglesoc",
@@ -71,15 +80,6 @@
       "priceJpy": 3000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/ct271/page1/order/",
       "updatedAt": "2026-05-29T06:08:20.775Z"
-    },
-    {
-      "slug": "spray-original-000000004617",
-      "makeshopId": "000000004617",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×アイヌロゴネイビー②】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004617/ct271/page1/order/",
-      "updatedAt": "2026-11-13T23:13:21.076Z"
     },
     {
       "slug": "spray-original-000000004823",
@@ -118,15 +118,6 @@
       "updatedAt": "2026-12-01T08:18:30.877Z"
     },
     {
-      "slug": "spray-original-000000004615",
-      "makeshopId": "000000004615",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×アイヌロゴホワイト①】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004615/ct271/page1/order/",
-      "updatedAt": "2026-11-13T23:13:21.076Z"
-    },
-    {
       "slug": "spray-original-000000004619",
       "makeshopId": "000000004619",
       "brandSlug": "owl-spray",
@@ -152,15 +143,6 @@
       "priceJpy": 1320,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000001926/ct271/page1/order/",
       "updatedAt": "2026-12-06T23:54:02.240Z"
-    },
-    {
-      "slug": "spray-original-000000001881",
-      "makeshopId": "000000001881",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【Protection Sheet 2】 プロテクションシート2 スノーボード デッキ保護シール トップシート保護シール",
-      "priceJpy": 1650,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/ct271/page1/order/",
-      "updatedAt": "2026-09-12T20:10:06.495Z"
     },
     {
       "slug": "spray-original-000000001900",
@@ -593,6 +575,24 @@
       "priceJpy": 880,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002090/ct271/page1/order/",
       "updatedAt": "2026-05-29T06:08:20.775Z"
+    },
+    {
+      "slug": "spray-original-000000004615",
+      "makeshopId": "000000004615",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×アイヌロゴホワイト①】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004615/ct271/page1/order/",
+      "updatedAt": "2026-11-13T23:13:21.076Z"
+    },
+    {
+      "slug": "spray-original-000000004617",
+      "makeshopId": "000000004617",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×アイヌロゴネイビー②】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004617/ct271/page1/order/",
+      "updatedAt": "2026-11-13T23:13:21.076Z"
     },
     {
       "slug": "spray-original-000000004719",
@@ -1369,5 +1369,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T20:36:24.667Z"
+  "syncedAt": "2026-12-26T21:22:15.371Z"
 }

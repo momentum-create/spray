@@ -563,6 +563,24 @@
   ],
   "products": [
     {
+      "slug": "snowboard-000000003815",
+      "makeshopId": "000000003815",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【GIANT MANTARAY】ジャイアントマンタレイ 2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 146300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003815/I61077/page1/order/",
+      "updatedAt": "2026-09-07T21:05:32.476Z"
+    },
+    {
+      "slug": "snowboard-000000003806",
+      "makeshopId": "000000003806",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【MANTARAY 142】マンタレイ 142cm 2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 123200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003806/I61077/page1/order/",
+      "updatedAt": "2026-08-21T18:32:14.832Z"
+    },
+    {
       "slug": "snowboard-000000003807",
       "makeshopId": "000000003807",
       "brandSlug": "gentemstick",
@@ -822,15 +840,6 @@
       "priceJpy": 132000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004718/I61077/page1/order/",
       "updatedAt": "2026-11-25T01:53:45.035Z"
-    },
-    {
-      "slug": "snowboard-000000003806",
-      "makeshopId": "000000003806",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【MANTARAY 142】マンタレイ 142cm 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 123200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003806/I61077/page1/order/",
-      "updatedAt": "2026-08-21T18:32:14.832Z"
     },
     {
       "slug": "snowboard-000000004711",
@@ -1560,15 +1569,6 @@
       "priceJpy": 146300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003820/I61077/page1/order/",
       "updatedAt": "2026-08-21T18:32:14.832Z"
-    },
-    {
-      "slug": "snowboard-000000003815",
-      "makeshopId": "000000003815",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【GIANT MANTARAY】ジャイアントマンタレイ 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 146300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003815/I61077/page1/order/",
-      "updatedAt": "2026-09-07T21:05:32.476Z"
     },
     {
       "slug": "snowboard-000000003816",
@@ -3758,5 +3758,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T20:36:24.670Z"
+  "syncedAt": "2026-12-26T21:22:18.284Z"
 }

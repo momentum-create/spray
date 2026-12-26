@@ -5,7 +5,7 @@
     "title": "Accessories",
     "titleJa": "小物・アクセサリー他",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61079/",
-    "totalProducts": 135
+    "totalProducts": 136
   },
   "brands": [
     {
@@ -28,6 +28,42 @@
     }
   ],
   "products": [
+    {
+      "slug": "accessories-000000002495",
+      "makeshopId": "000000002495",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】 ゲンテン スティック 【nalgene bottle 1L】 ナルゲンボトル1リットル",
+      "priceJpy": 4620,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002495/I61079/page1/order/",
+      "updatedAt": "2026-08-28T02:01:47.459Z"
+    },
+    {
+      "slug": "accessories-000000004688",
+      "makeshopId": "000000004688",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
+      "priceJpy": 39000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/I61079/page1/order/",
+      "updatedAt": "2026-11-18T00:30:39.000Z"
+    },
+    {
+      "slug": "accessories-000000004850",
+      "makeshopId": "000000004850",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【Touch Point Dry Wool】タッチポイント ドライ ウール 2026-2027MODEL 3005130 グローブ 手袋 インナー 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 4950,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004850/I61079/page1/order/",
+      "updatedAt": "2026-12-26T21:22:39.751Z"
+    },
+    {
+      "slug": "accessories-000000001881",
+      "makeshopId": "000000001881",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【Protection Sheet 2】 プロテクションシート2 スノーボード デッキ保護シール トップシート保護シール",
+      "priceJpy": 1650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/I61079/page1/order/",
+      "updatedAt": "2026-09-12T20:10:25.914Z"
+    },
     {
       "slug": "accessories-000000003401",
       "makeshopId": "000000003401",
@@ -90,15 +126,6 @@
       "priceJpy": 3000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000004688",
-      "makeshopId": "000000004688",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
-      "priceJpy": 39000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/I61079/page1/order/",
-      "updatedAt": "2026-11-18T00:30:39.000Z"
     },
     {
       "slug": "accessories-000000004445",
@@ -207,15 +234,6 @@
       "priceJpy": 8800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002999/I61079/page1/order/",
       "updatedAt": "2026-11-17T01:33:59.120Z"
-    },
-    {
-      "slug": "accessories-000000001881",
-      "makeshopId": "000000001881",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【Protection Sheet 2】 プロテクションシート2 スノーボード デッキ保護シール トップシート保護シール",
-      "priceJpy": 1650,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/I61079/page1/order/",
-      "updatedAt": "2026-09-12T20:10:25.914Z"
     },
     {
       "slug": "accessories-000000003588",
@@ -621,15 +639,6 @@
       "priceJpy": 880,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004319/I61079/page1/order/",
       "updatedAt": "2026-08-31T22:25:41.093Z"
-    },
-    {
-      "slug": "accessories-000000002495",
-      "makeshopId": "000000002495",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】 ゲンテン スティック 【nalgene bottle 1L】 ナルゲンボトル1リットル",
-      "priceJpy": 4620,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002495/I61079/page1/order/",
-      "updatedAt": "2026-08-28T02:01:47.459Z"
     },
     {
       "slug": "accessories-000000002555",
@@ -2627,5 +2636,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T20:36:31.487Z"
+  "syncedAt": "2026-12-26T21:22:39.751Z"
 }

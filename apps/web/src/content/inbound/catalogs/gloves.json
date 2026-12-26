@@ -5,14 +5,14 @@
     "title": "Gloves",
     "titleJa": "グローブ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct299/",
-    "totalProducts": 56
+    "totalProducts": 58
   },
   "brands": [
     {
       "slug": "hestra",
       "name": "HESTRA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct336/",
-      "productCount": 17
+      "productCount": 18
     },
     {
       "slug": "deathgrip",
@@ -48,13 +48,13 @@
       "slug": "green-clothing",
       "name": "green clothing",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct361/",
-      "productCount": 3
+      "productCount": 4
     },
     {
       "slug": "hestra",
       "name": "HESTRA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct336/",
-      "productCount": 17
+      "productCount": 18
     },
     {
       "slug": "deathgrip",
@@ -90,10 +90,28 @@
       "slug": "green-clothing",
       "name": "green clothing",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct361/",
-      "productCount": 3
+      "productCount": 4
     }
   ],
   "products": [
+    {
+      "slug": "gloves-000000004851",
+      "makeshopId": "000000004851",
+      "brandSlug": "green-clothing",
+      "name": "【green clothing】グリーン クロージング 【Boaver Mitt】ボアバーミット 2026-2027 / グローブ / ミトン / スノーボード",
+      "priceJpy": 16940,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004851/ct299/page1/order/",
+      "updatedAt": "2026-12-26T21:22:25.551Z"
+    },
+    {
+      "slug": "gloves-000000004850",
+      "makeshopId": "000000004850",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【Touch Point Dry Wool】タッチポイント ドライ ウール 2026-2027MODEL 3005130 グローブ 手袋 インナー 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 4950,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004850/ct299/page1/order/",
+      "updatedAt": "2026-12-26T21:22:25.551Z"
+    },
     {
       "slug": "gloves-000000004446",
       "makeshopId": "000000004446",
@@ -1278,5 +1296,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T20:36:26.640Z"
+  "syncedAt": "2026-12-26T21:22:25.551Z"
 }

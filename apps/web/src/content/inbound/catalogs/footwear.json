@@ -5,20 +5,20 @@
     "title": "Footwear",
     "titleJa": "フットウェア",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61086/",
-    "totalProducts": 19
+    "totalProducts": 22
   },
   "brands": [
     {
       "slug": "I61087",
       "name": "メンズ スニーカー",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61087/",
-      "productCount": 9
+      "productCount": 11
     },
     {
       "slug": "I61156",
       "name": "ブーツ",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61156/",
-      "productCount": 3
+      "productCount": 4
     },
     {
       "slug": "I61338",
@@ -28,6 +28,33 @@
     }
   ],
   "products": [
+    {
+      "slug": "footwear-000000004848",
+      "makeshopId": "000000004848",
+      "brandSlug": "vans",
+      "name": "【VANS】ヴァンズ 【Crosspath XC GORE-TEX】クロスパス XC ゴアテックス BLACKOUT ブラックアウト バンズ",
+      "priceJpy": 23650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004848/I61086/page1/order/",
+      "updatedAt": "2026-12-26T21:22:31.413Z"
+    },
+    {
+      "slug": "footwear-000000004847",
+      "makeshopId": "000000004847",
+      "brandSlug": "vans",
+      "name": "【VANS】ヴァンズ 【Mid-Slip Puff】ミッドスリップ パフ BLACK/BLACK ブラック バンズ",
+      "priceJpy": 12100,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004847/I61086/page1/order/",
+      "updatedAt": "2026-12-26T21:22:31.413Z"
+    },
+    {
+      "slug": "footwear-000000004846",
+      "makeshopId": "000000004846",
+      "brandSlug": "vans",
+      "name": "【VANS】ヴァンズ 【Snow-Kicker GORE-TEX MTE】スノーキッカー ゴアテックス BLACKOUT ブラックアウト バンズ",
+      "priceJpy": 40700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004846/I61086/page1/order/",
+      "updatedAt": "2026-12-26T21:22:31.413Z"
+    },
     {
       "slug": "footwear-000000003217",
       "makeshopId": "000000003217",
@@ -592,5 +619,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T20:36:26.651Z"
+  "syncedAt": "2026-12-26T21:22:31.413Z"
 }
