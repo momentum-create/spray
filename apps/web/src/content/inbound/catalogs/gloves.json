@@ -95,6 +95,33 @@
   ],
   "products": [
     {
+      "slug": "gloves-000000004442",
+      "makeshopId": "000000004442",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【Topo 3-Finger】トポ 3フィンガー 2026-2027MODEL 33872 グローブ 手袋 革 皮 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 22000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004442/ct299/page1/order/",
+      "updatedAt": "2026-12-27T21:52:37.521Z"
+    },
+    {
+      "slug": "gloves-000000004445",
+      "makeshopId": "000000004445",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【Hand Cuff Wide】ハンドカフ ワイド 91871 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 1870,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004445/ct299/page1/order/",
+      "updatedAt": "2026-10-08T22:51:58.544Z"
+    },
+    {
+      "slug": "gloves-000000004223",
+      "makeshopId": "000000004223",
+      "brandSlug": "ebs",
+      "name": "【eb's】エビス 【GLOVE BAND FAT】グローブバンドファット GLOVES グローブ 紛失防止 2026/2027 スノーボード",
+      "priceJpy": 1430,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004223/ct299/page1/order/",
+      "updatedAt": "2026-09-13T20:18:34.385Z"
+    },
+    {
       "slug": "gloves-000000004851",
       "makeshopId": "000000004851",
       "brandSlug": "green-clothing",
@@ -128,15 +155,6 @@
       "name": "【HESTRA】へストラ 【LEATHER BALM】レザー バーム 91700 WAX ワックス グローブ 手袋 ブーツ / 皮 / 革 / 登山 / バックカントリー / スキー / スノーボード",
       "priceJpy": 2200,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003219/ct299/page1/order/",
-      "updatedAt": "2026-10-08T22:51:58.544Z"
-    },
-    {
-      "slug": "gloves-000000004445",
-      "makeshopId": "000000004445",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【Hand Cuff Wide】ハンドカフ ワイド 91871 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 1870,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004445/ct299/page1/order/",
       "updatedAt": "2026-10-08T22:51:58.544Z"
     },
     {
@@ -347,15 +365,6 @@
       "updatedAt": "2026-10-08T22:51:58.544Z"
     },
     {
-      "slug": "gloves-000000004442",
-      "makeshopId": "000000004442",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【Topo 3-Finger】トポ 3フィンガー 2026-2027MODEL 30872 グローブ 手袋 革 皮 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 22000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004442/ct299/page1/order/",
-      "updatedAt": "2026-10-08T22:51:58.544Z"
-    },
-    {
       "slug": "gloves-000000004441",
       "makeshopId": "000000004441",
       "brandSlug": "hestra",
@@ -371,15 +380,6 @@
       "name": "【eb's】エビス 【USU USU INNER】ウスウス インナー GLOVES グローブ 2026/2027 スノーボード",
       "priceJpy": 2970,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004312/ct299/page1/order/",
-      "updatedAt": "2026-09-13T20:18:34.385Z"
-    },
-    {
-      "slug": "gloves-000000004223",
-      "makeshopId": "000000004223",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【GLOVE BAND FAT】グローブバンドファット GLOVES グローブ 紛失防止 2026/2027 スノーボード",
-      "priceJpy": 1430,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004223/ct299/page1/order/",
       "updatedAt": "2026-09-13T20:18:34.385Z"
     },
     {
@@ -1296,5 +1296,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T21:22:25.551Z"
+  "syncedAt": "2026-12-27T21:52:37.521Z"
 }

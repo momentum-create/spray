@@ -5,7 +5,7 @@
     "title": "T-Shirts",
     "titleJa": "Tシャツ",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61116/",
-    "totalProducts": 38
+    "totalProducts": 37
   },
   "brands": [],
   "products": [
@@ -178,15 +178,6 @@
       "name": "【POLER】 ポーラー 【OUTSIDE POCKET SUMMIT TEE】 メンズ 半袖Tシャツ 261MCV0044",
       "priceJpy": 8800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003931/I61116/page1/order/",
-      "updatedAt": "2026-05-29T06:08:26.207Z"
-    },
-    {
-      "slug": "tshirt-000000003529",
-      "makeshopId": "000000003529",
-      "brandSlug": "patagonia",
-      "name": "【patagonia】 パタゴニア 【M's P-6 Logo Responsibili-Tee 】 メンズ・P-6ロゴ・レスポンシビリティー 38504 Tシャツ 半袖",
-      "priceJpy": 6930,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003529/I61116/page1/order/",
       "updatedAt": "2026-05-29T06:08:26.207Z"
     },
     {
@@ -803,5 +794,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T21:22:29.261Z"
+  "syncedAt": "2026-12-27T21:52:41.243Z"
 }

@@ -5,20 +5,20 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 152
+    "totalProducts": 149
   },
   "brands": [
     {
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 38
+      "productCount": 37
     },
     {
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 29
+      "productCount": 28
     },
     {
       "slug": "tj-brand",
@@ -84,7 +84,7 @@
       "slug": "atirom-avs",
       "name": "atirom-avs",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct337/",
-      "productCount": 7
+      "productCount": 6
     },
     {
       "slug": "ogasaka",
@@ -150,13 +150,13 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 38
+      "productCount": 37
     },
     {
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 29
+      "productCount": 28
     },
     {
       "slug": "tj-brand",
@@ -222,7 +222,7 @@
       "slug": "atirom-avs",
       "name": "atirom-avs",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct337/",
-      "productCount": 7
+      "productCount": 6
     },
     {
       "slug": "ogasaka",
@@ -288,13 +288,13 @@
       "slug": "gentemstick",
       "name": "GENTEMSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 38
+      "productCount": 37
     },
     {
       "slug": "field-earth",
       "name": "FIELD EARTH",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 29
+      "productCount": 28
     },
     {
       "slug": "tj-brand",
@@ -360,145 +360,7 @@
       "slug": "atirom-avs",
       "name": "atirom-avs",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct337/",
-      "productCount": 7
-    },
-    {
-      "slug": "ogasaka",
-      "name": "OGASAKA",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct332/",
-      "productCount": 4
-    },
-    {
-      "slug": "capita",
-      "name": "CAPITA",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct403/",
-      "productCount": 1
-    },
-    {
-      "slug": "fntc",
-      "name": "FNTC",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct349/",
-      "productCount": 3
-    },
-    {
-      "slug": "flux",
-      "name": "FLUX",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct268/",
-      "productCount": 2
-    },
-    {
-      "slug": "secca",
-      "name": "SECCA",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct309/",
-      "productCount": 2
-    },
-    {
-      "slug": "salomon",
-      "name": "SALOMON",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct284/",
       "productCount": 6
-    },
-    {
-      "slug": "arbor",
-      "name": "ARBOR",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct362/",
-      "productCount": 4
-    },
-    {
-      "slug": "ct348",
-      "name": "スプリットボード",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct348/",
-      "productCount": 2
-    },
-    {
-      "slug": "ct310",
-      "name": "スノースケート",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct310/",
-      "productCount": 0
-    },
-    {
-      "slug": "ct311",
-      "name": "キッズ・ジュニア",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 10
-    },
-    {
-      "slug": "gentemstick",
-      "name": "GENTEMSTICK",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61078/",
-      "productCount": 38
-    },
-    {
-      "slug": "field-earth",
-      "name": "FIELD EARTH",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61203/",
-      "productCount": 29
-    },
-    {
-      "slug": "tj-brand",
-      "name": "TJ BRAND",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61135/",
-      "productCount": 5
-    },
-    {
-      "slug": "koruashapes",
-      "name": "KORUASHAPES",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/I136161/",
-      "productCount": 11
-    },
-    {
-      "slug": "burton",
-      "name": "BURTON",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 15
-    },
-    {
-      "slug": "moss-snowstick",
-      "name": "MOSS SNOWSTICK",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct359/",
-      "productCount": 10
-    },
-    {
-      "slug": "bc-stream",
-      "name": "BC Stream",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct340/",
-      "productCount": 3
-    },
-    {
-      "slug": "wrx",
-      "name": "WRX",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct326/",
-      "productCount": 4
-    },
-    {
-      "slug": "rice28",
-      "name": "RICE28",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct396/",
-      "productCount": 4
-    },
-    {
-      "slug": "november",
-      "name": "NOVEMBER",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct331/",
-      "productCount": 1
-    },
-    {
-      "slug": "k2",
-      "name": "K2",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct363/",
-      "productCount": 2
-    },
-    {
-      "slug": "gray",
-      "name": "GRAY",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct356/",
-      "productCount": 0
-    },
-    {
-      "slug": "atirom-avs",
-      "name": "atirom-avs",
-      "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct337/",
-      "productCount": 7
     },
     {
       "slug": "ogasaka",
@@ -642,15 +504,6 @@
       "priceJpy": 188100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003772/I61077/page1/order/",
       "updatedAt": "2026-09-19T20:00:54.969Z"
-    },
-    {
-      "slug": "snowboard-000000003809",
-      "makeshopId": "000000003809",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【MANTARAY 149】マンタレイ 149cm 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 144100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003809/I61077/page1/order/",
-      "updatedAt": "2026-08-21T18:32:14.832Z"
     },
     {
       "slug": "snowboard-000000003860",
@@ -1100,15 +953,6 @@
       "name": "【FIELD EARTH】フィールド アース 【G 143】2026-2027MODEL スノーボード バックカントリー カービング",
       "priceJpy": 99000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003865/I61077/page1/order/",
-      "updatedAt": "2026-10-11T21:27:08.703Z"
-    },
-    {
-      "slug": "snowboard-000000003866",
-      "makeshopId": "000000003866",
-      "brandSlug": "field-earth",
-      "name": "【FIELD EARTH】フィールド アース 【G 147】2026-2027MODEL スノーボード バックカントリー カービング",
-      "priceJpy": 99000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003866/I61077/page1/order/",
       "updatedAt": "2026-10-11T21:27:08.703Z"
     },
     {
@@ -1712,15 +1556,6 @@
       "name": "サロモン 【SALOMON】 パルス【PULSE】 25-26 メンズ 男性用 SNOWBOARD スノーボード",
       "priceJpy": 48400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002830/I61077/page1/order/",
-      "updatedAt": "2026-05-29T06:08:21.317Z"
-    },
-    {
-      "slug": "snowboard-000000002913",
-      "makeshopId": "000000002913",
-      "brandSlug": "atirom-avs",
-      "name": "【atirom-avs】アチロム 【GROUNDER】グラウンダー スノーボード バックカントリー カービング",
-      "priceJpy": 86944,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002913/I61077/page1/order/",
       "updatedAt": "2026-05-29T06:08:21.317Z"
     },
     {
@@ -3758,5 +3593,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T21:22:18.284Z"
+  "syncedAt": "2026-12-27T21:52:30.198Z"
 }

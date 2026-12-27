@@ -5,7 +5,7 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 192
+    "totalProducts": 191
   },
   "brands": [],
   "products": [
@@ -1015,15 +1015,6 @@
       "name": "【BURTON】 バートン 【Women’ｓ ak Upshift GORE-TEX 2L Jacket】 ウィメンズ AK アップシフト ゴアテックス 2L ジャケット 25-26 スノーボード ウェア 女性用",
       "priceJpy": 51900,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003212/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003240",
-      "makeshopId": "000000003240",
-      "brandSlug": "volcom",
-      "name": "【VOLCOM】ボルコム 【Womens Bolt Insulated Jacket】ウィメンズ ボルト インサレーテッド ジャケット COLOR：NIRVANA ヴォルコム / レディース / スノーボード / ウェア",
-      "priceJpy": 22440,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003240/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5669,5 +5660,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T21:22:42.728Z"
+  "syncedAt": "2026-12-27T21:52:53.913Z"
 }

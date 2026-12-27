@@ -5,7 +5,7 @@
     "title": "Backpacks",
     "titleJa": "バックパック",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct300/",
-    "totalProducts": 19
+    "totalProducts": 24
   },
   "brands": [],
   "products": [
@@ -17,6 +17,51 @@
       "priceJpy": 28600,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004730/ct300/page1/order/",
       "updatedAt": "2026-12-01T08:18:44.352Z"
+    },
+    {
+      "slug": "backpack-000000004862",
+      "makeshopId": "000000004862",
+      "brandSlug": "rain-or-shine",
+      "name": "【RAIN OR SHINE】レイン オア シャイン 【BC PACK 26L BLACK】BC パック 26L ブラック アウトドア / スキー / スノーボード / バックカントリー / バックパック",
+      "priceJpy": 41800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004862/ct300/page1/order/",
+      "updatedAt": "2026-12-27T21:52:38.141Z"
+    },
+    {
+      "slug": "backpack-000000004861",
+      "makeshopId": "000000004861",
+      "brandSlug": "rain-or-shine",
+      "name": "【RAIN OR SHINE】レイン オア シャイン 【BC PACK 20L BLACK】BC パック 20L ブラック アウトドア / スキー / スノーボード / バックカントリー / バックパック",
+      "priceJpy": 37400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004861/ct300/page1/order/",
+      "updatedAt": "2026-12-27T21:52:38.141Z"
+    },
+    {
+      "slug": "backpack-000000004860",
+      "makeshopId": "000000004860",
+      "brandSlug": "rain-or-shine",
+      "name": "【RAIN OR SHINE】レイン オア シャイン 【SC PACK 14L】SC パック 14L アウトドア / スキー / スノーボード / バックカントリー / バックパック",
+      "priceJpy": 29700,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004860/ct300/page1/order/",
+      "updatedAt": "2026-12-27T21:52:38.141Z"
+    },
+    {
+      "slug": "backpack-000000004858",
+      "makeshopId": "000000004858",
+      "brandSlug": "rain-or-shine",
+      "name": "【RAIN OR SHINE】レイン オア シャイン 【CRUISE PACK 11L】クルーズパック アウトドア / スキー / スノーボード / バックカントリー / バックパック",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004858/ct300/page1/order/",
+      "updatedAt": "2026-12-27T21:52:38.141Z"
+    },
+    {
+      "slug": "backpack-000000004857",
+      "makeshopId": "000000004857",
+      "brandSlug": "rain-or-shine",
+      "name": "【RAIN OR SHINE】レイン オア シャイン 【BC VEST】ビーシーベスト バックカントリーベスト アウトドア / スキー / スノーボード / バックカントリー / バックパック",
+      "priceJpy": 44000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004857/ct300/page1/order/",
+      "updatedAt": "2026-12-27T21:52:38.141Z"
     },
     {
       "slug": "backpack-000000004807",
@@ -410,5 +455,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T21:22:25.932Z"
+  "syncedAt": "2026-12-27T21:52:38.141Z"
 }

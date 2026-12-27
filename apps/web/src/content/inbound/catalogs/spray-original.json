@@ -10,24 +10,6 @@
   "brands": [],
   "products": [
     {
-      "slug": "spray-original-000000004826",
-      "makeshopId": "000000004826",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×アイヌロゴホワイト①】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 30000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004826/ct271/page1/order/",
-      "updatedAt": "2026-12-22T00:01:35.234Z"
-    },
-    {
-      "slug": "spray-original-000000004828",
-      "makeshopId": "000000004828",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×等高線ロゴ②】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 30000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004828/ct271/page1/order/",
-      "updatedAt": "2026-12-22T00:01:35.234Z"
-    },
-    {
       "slug": "spray-original-000000004123",
       "makeshopId": "000000004123",
       "brandSlug": "slab-spray",
@@ -55,6 +37,42 @@
       "updatedAt": "2026-07-12T19:01:30.037Z"
     },
     {
+      "slug": "spray-original-000000003060",
+      "makeshopId": "000000003060",
+      "brandSlug": "gogglesoc",
+      "name": "★送料無料★ ゴーグルソック 【gogglesoc】 SPRAY Original gogglesoc スキー スノーボード バックカントリー ゴーグル",
+      "priceJpy": 3000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/ct271/page1/order/",
+      "updatedAt": "2026-05-29T06:08:20.775Z"
+    },
+    {
+      "slug": "spray-original-000000003409",
+      "makeshopId": "000000003409",
+      "brandSlug": "other",
+      "name": "karakoram用 ビスセット",
+      "priceJpy": 2000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003409/ct271/page1/order/",
+      "updatedAt": "2026-06-19T19:46:54.430Z"
+    },
+    {
+      "slug": "spray-original-000000004826",
+      "makeshopId": "000000004826",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×アイヌロゴホワイト①】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 30000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004826/ct271/page1/order/",
+      "updatedAt": "2026-12-22T00:01:35.234Z"
+    },
+    {
+      "slug": "spray-original-000000004828",
+      "makeshopId": "000000004828",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×等高線ロゴ②】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 30000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004828/ct271/page1/order/",
+      "updatedAt": "2026-12-22T00:01:35.234Z"
+    },
+    {
       "slug": "spray-original-000000001881",
       "makeshopId": "000000001881",
       "brandSlug": "orange",
@@ -71,15 +89,6 @@
       "priceJpy": 27500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004618/ct271/page1/order/",
       "updatedAt": "2026-11-13T23:13:21.076Z"
-    },
-    {
-      "slug": "spray-original-000000003060",
-      "makeshopId": "000000003060",
-      "brandSlug": "gogglesoc",
-      "name": "★送料無料★ ゴーグルソック 【gogglesoc】 SPRAY Original gogglesoc スキー スノーボード バックカントリー ゴーグル",
-      "priceJpy": 3000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003060/ct271/page1/order/",
-      "updatedAt": "2026-05-29T06:08:20.775Z"
     },
     {
       "slug": "spray-original-000000004823",
@@ -610,15 +619,6 @@
       "name": "karakoram用 トゥーストラップ固定ビス",
       "priceJpy": 1320,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003679/ct271/page1/order/",
-      "updatedAt": "2026-06-19T19:46:54.430Z"
-    },
-    {
-      "slug": "spray-original-000000003409",
-      "makeshopId": "000000003409",
-      "brandSlug": "other",
-      "name": "karakoram用 ビスセット",
-      "priceJpy": 2000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003409/ct271/page1/order/",
       "updatedAt": "2026-06-19T19:46:54.430Z"
     }
   ],
@@ -1369,5 +1369,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-26T21:22:15.371Z"
+  "syncedAt": "2026-12-27T21:52:27.457Z"
 }
