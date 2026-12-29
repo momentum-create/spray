@@ -95,15 +95,6 @@
   ],
   "products": [
     {
-      "slug": "gloves-000000004442",
-      "makeshopId": "000000004442",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【Topo 3-Finger】トポ 3フィンガー 2026-2027MODEL 33872 グローブ 手袋 革 皮 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 22000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004442/ct299/page1/order/",
-      "updatedAt": "2026-12-27T21:52:37.521Z"
-    },
-    {
       "slug": "gloves-000000004445",
       "makeshopId": "000000004445",
       "brandSlug": "hestra",
@@ -111,6 +102,24 @@
       "priceJpy": 1870,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004445/ct299/page1/order/",
       "updatedAt": "2026-10-08T22:51:58.544Z"
+    },
+    {
+      "slug": "gloves-000000003219",
+      "makeshopId": "000000003219",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【LEATHER BALM】レザー バーム 91700 WAX ワックス グローブ 手袋 ブーツ / 皮 / 革 / 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 2200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003219/ct299/page1/order/",
+      "updatedAt": "2026-10-08T22:51:58.544Z"
+    },
+    {
+      "slug": "gloves-000000004442",
+      "makeshopId": "000000004442",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【Topo 3-Finger】トポ 3フィンガー 2026-2027MODEL 33872 グローブ 手袋 革 皮 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 22000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004442/ct299/page1/order/",
+      "updatedAt": "2026-12-27T21:52:37.521Z"
     },
     {
       "slug": "gloves-000000004223",
@@ -146,15 +155,6 @@
       "name": "【HESTRA】へストラ 【Hand Cuff】ハンドカフ 91881 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
       "priceJpy": 1870,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004446/ct299/page1/order/",
-      "updatedAt": "2026-10-08T22:51:58.544Z"
-    },
-    {
-      "slug": "gloves-000000003219",
-      "makeshopId": "000000003219",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【LEATHER BALM】レザー バーム 91700 WAX ワックス グローブ 手袋 ブーツ / 皮 / 革 / 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 2200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003219/ct299/page1/order/",
       "updatedAt": "2026-10-08T22:51:58.544Z"
     },
     {
@@ -1296,5 +1296,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-27T21:52:37.521Z"
+  "syncedAt": "2026-12-29T01:28:31.645Z"
 }

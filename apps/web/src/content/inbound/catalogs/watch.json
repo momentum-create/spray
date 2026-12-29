@@ -5,14 +5,14 @@
     "title": "Watches",
     "titleJa": "時計",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61066/",
-    "totalProducts": 134
+    "totalProducts": 137
   },
   "brands": [
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 99
+      "productCount": 100
     },
     {
       "slug": "baby-g",
@@ -36,13 +36,13 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 27
+      "productCount": 29
     },
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 99
+      "productCount": 100
     },
     {
       "slug": "baby-g",
@@ -66,13 +66,13 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 27
+      "productCount": 29
     },
     {
       "slug": "g-shock",
       "name": "G-SHOCK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61067/",
-      "productCount": 99
+      "productCount": 100
     },
     {
       "slug": "baby-g",
@@ -96,10 +96,37 @@
       "slug": "casio",
       "name": "CASIO",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct322/",
-      "productCount": 27
+      "productCount": 29
     }
   ],
   "products": [
+    {
+      "slug": "watch-000000004867",
+      "makeshopId": "000000004867",
+      "brandSlug": "casio",
+      "name": "【CASIO】カシオ サ時計 サウナ 時計 腕時計 12分計 SAN-100H-7BJR メンズ レディース",
+      "priceJpy": 16500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004867/I61066/page1/order/",
+      "updatedAt": "2026-12-29T01:28:45.733Z"
+    },
+    {
+      "slug": "watch-000000004869",
+      "makeshopId": "000000004869",
+      "brandSlug": "g-shock",
+      "name": "【G-SHOCK】 Gショック GW-B5600CDF-4JR Charles Darwin Foundationコラボレーションモデル 【CASIO】 カシオ ジーショック 腕時計 国内正規品 タフソーラー 電波時計",
+      "priceJpy": 30800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004869/I61066/page1/order/",
+      "updatedAt": "2026-12-29T01:28:45.733Z"
+    },
+    {
+      "slug": "watch-000000004868",
+      "makeshopId": "000000004868",
+      "brandSlug": "casio",
+      "name": "【CASIO】カシオ サ時計 サウナ 時計 腕時計 12分計 SAN-100H-1BJR メンズ レディース",
+      "priceJpy": 16500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004868/I61066/page1/order/",
+      "updatedAt": "2026-12-29T01:28:45.733Z"
+    },
     {
       "slug": "watch-000000004843",
       "makeshopId": "000000004843",
@@ -4369,5 +4396,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-27T21:52:45.781Z"
+  "syncedAt": "2026-12-29T01:28:45.733Z"
 }

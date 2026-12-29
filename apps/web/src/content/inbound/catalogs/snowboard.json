@@ -5,7 +5,7 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 149
+    "totalProducts": 148
   },
   "brands": [
     {
@@ -36,7 +36,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 15
+      "productCount": 14
     },
     {
       "slug": "moss-snowstick",
@@ -144,7 +144,7 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 10
+      "productCount": 9
     },
     {
       "slug": "gentemstick",
@@ -174,7 +174,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 15
+      "productCount": 14
     },
     {
       "slug": "moss-snowstick",
@@ -282,7 +282,7 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 10
+      "productCount": 9
     },
     {
       "slug": "gentemstick",
@@ -312,7 +312,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/I61197/",
-      "productCount": 15
+      "productCount": 14
     },
     {
       "slug": "moss-snowstick",
@@ -420,7 +420,7 @@
       "slug": "ct311",
       "name": "キッズ・ジュニア",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct311/",
-      "productCount": 10
+      "productCount": 9
     }
   ],
   "products": [
@@ -1673,15 +1673,6 @@
       "name": "【OGASAKA】 オガサカ 【FACET】 ファセット 2025-2026 スプリットボード バックカントリー スノーボード",
       "priceJpy": 162800,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003207/I61077/page1/order/",
-      "updatedAt": "2026-05-29T06:08:21.317Z"
-    },
-    {
-      "slug": "snowboard-000000002726",
-      "makeshopId": "000000002726",
-      "brandSlug": "burton",
-      "name": "【BURTON】 バートン 【Grom Camber】 グロム キャンバー 24-25 キッズ 子供用 SNOWBOARD スノーボード",
-      "priceJpy": 30800,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002726/I61077/page1/order/",
       "updatedAt": "2026-05-29T06:08:21.317Z"
     },
     {
@@ -3593,5 +3584,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-27T21:52:30.198Z"
+  "syncedAt": "2026-12-29T01:28:20.542Z"
 }

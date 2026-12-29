@@ -5,10 +5,55 @@
     "title": "Backcountry",
     "titleJa": "バックカントリーアイテム",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct301/",
-    "totalProducts": 109
+    "totalProducts": 112
   },
   "brands": [],
   "products": [
+    {
+      "slug": "backcountry-000000004688",
+      "makeshopId": "000000004688",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
+      "priceJpy": 39000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/ct301/page1/order/",
+      "updatedAt": "2026-11-18T00:30:26.791Z"
+    },
+    {
+      "slug": "backcountry-000000004866",
+      "makeshopId": "000000004866",
+      "brandSlug": "g3",
+      "name": "【G3】ジースリー 【Skin Wax Kit】スキンワックス キット バックカントリー スノーボード スプリットボード",
+      "priceJpy": 3190,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004866/ct301/page1/order/",
+      "updatedAt": "2026-12-29T01:28:35.546Z"
+    },
+    {
+      "slug": "backcountry-000000004865",
+      "makeshopId": "000000004865",
+      "brandSlug": "g3",
+      "name": "【G3】ジースリー 【Twin Tip Connector Kit】ツインチップ コネクター キット バインディング スノーボード スプリットボード",
+      "priceJpy": 3520,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004865/ct301/page1/order/",
+      "updatedAt": "2026-12-29T01:28:35.546Z"
+    },
+    {
+      "slug": "backcountry-000000004864",
+      "makeshopId": "000000004864",
+      "brandSlug": "g3",
+      "name": "【G3】ジースリー 【C Buckle Tension Strap 300mm】Cバックル テンションストラップ 300mm バックカントリー スノーボード スプリットボード",
+      "priceJpy": 1430,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004864/ct301/page1/order/",
+      "updatedAt": "2026-12-29T01:28:35.546Z"
+    },
+    {
+      "slug": "backcountry-000000002823",
+      "makeshopId": "000000002823",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Solid Board Pucks Canted】 ソリッドボードパックス カンテッド 26-27 バックカントリー スプリットボード",
+      "priceJpy": 14850,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002823/ct301/page1/order/",
+      "updatedAt": "2026-10-17T20:05:23.652Z"
+    },
     {
       "slug": "backcountry-000000004689",
       "makeshopId": "000000004689",
@@ -73,15 +118,6 @@
       "updatedAt": "2026-12-27T21:52:39.910Z"
     },
     {
-      "slug": "backcountry-000000004688",
-      "makeshopId": "000000004688",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
-      "priceJpy": 39000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/ct301/page1/order/",
-      "updatedAt": "2026-11-18T00:30:26.791Z"
-    },
-    {
       "slug": "backcountry-000000002241",
       "makeshopId": "000000002241",
       "brandSlug": "bca",
@@ -133,15 +169,6 @@
       "name": "【SPARK R&D】 スパーク 【Spark Tip and Tail Clips 】 スパーク ティップ アンド テール クリップス 26-27 バインディング スノーボード スプリットボード",
       "priceJpy": 5500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002933/ct301/page1/order/",
-      "updatedAt": "2026-10-17T20:05:23.652Z"
-    },
-    {
-      "slug": "backcountry-000000002823",
-      "makeshopId": "000000002823",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Solid Board Pucks Canted】 ソリッドボードパックス カンテッド 26-27 バックカントリー スプリットボード",
-      "priceJpy": 14850,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002823/ct301/page1/order/",
       "updatedAt": "2026-10-17T20:05:23.652Z"
     },
     {
@@ -2024,5 +2051,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-27T21:52:39.910Z"
+  "syncedAt": "2026-12-29T01:28:35.546Z"
 }

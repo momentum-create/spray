@@ -5,7 +5,7 @@
     "title": "Goggles",
     "titleJa": "ゴーグル",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct327/",
-    "totalProducts": 87
+    "totalProducts": 86
   },
   "brands": [
     {
@@ -30,7 +30,7 @@
       "slug": "anon",
       "name": "anon",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct351/",
-      "productCount": 13
+      "productCount": 12
     },
     {
       "slug": "revolt",
@@ -78,7 +78,7 @@
       "slug": "anon",
       "name": "anon",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct351/",
-      "productCount": 13
+      "productCount": 12
     },
     {
       "slug": "revolt",
@@ -106,6 +106,15 @@
     }
   ],
   "products": [
+    {
+      "slug": "goggles-000000004826",
+      "makeshopId": "000000004826",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×アイヌロゴホワイト①】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 30000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004826/ct327/page1/order/",
+      "updatedAt": "2026-12-22T00:01:48.049Z"
+    },
     {
       "slug": "goggles-000000003060",
       "makeshopId": "000000003060",
@@ -141,15 +150,6 @@
       "priceJpy": 31900,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004362/ct327/page1/order/",
       "updatedAt": "2026-12-27T21:52:36.067Z"
-    },
-    {
-      "slug": "goggles-000000004826",
-      "makeshopId": "000000004826",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×アイヌロゴホワイト①】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 30000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004826/ct327/page1/order/",
-      "updatedAt": "2026-12-22T00:01:48.049Z"
     },
     {
       "slug": "goggles-000000004828",
@@ -374,15 +374,6 @@
       "name": "【anon】アノン 【M6 LowBridge】ローブリッジフィット Frame：Smoke ボーナスレンズ+MFIフェイスマスク付属 2026-2027 / goggles / ゴーグル / スノーボード",
       "priceJpy": 42900,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004593/ct327/page1/order/",
-      "updatedAt": "2026-11-10T22:49:24.147Z"
-    },
-    {
-      "slug": "goggles-000000004591",
-      "makeshopId": "000000004591",
-      "brandSlug": "anon",
-      "name": "【anon】アノン 【SYNC LowBridge】シンク ローブリッジフィット Frame：Black ボーナスレンズ+MFIフェイスマスク付属 2026-2027 / goggles / ゴーグル / スノーボード",
-      "priceJpy": 29700,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004591/ct327/page1/order/",
       "updatedAt": "2026-11-10T22:49:24.147Z"
     },
     {
@@ -1966,5 +1957,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-27T21:52:36.067Z"
+  "syncedAt": "2026-12-29T01:28:29.368Z"
 }

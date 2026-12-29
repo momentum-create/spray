@@ -5,7 +5,7 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 191
+    "totalProducts": 190
   },
   "brands": [],
   "products": [
@@ -1672,15 +1672,6 @@
       "name": "【BURTON】 バートン 【Men’ｓ Reserve GORE-TEX 2L Bib】 メンズ リザーブ ゴアテックス 2L ビブパンツ 25-26 スノーボード ウェア 男性用",
       "priceJpy": 44000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003222/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003229",
-      "makeshopId": "000000003229",
-      "brandSlug": "burton",
-      "name": "【BURTON】 バートン 【Men’ｓ Reserve 2L Jacket】 メンズ リザーブ 2L ジャケット 25-26 Sunrise Coral スノーボード ウェア 男性用",
-      "priceJpy": 29000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003229/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5660,5 +5651,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-27T21:52:53.913Z"
+  "syncedAt": "2026-12-29T01:28:57.569Z"
 }

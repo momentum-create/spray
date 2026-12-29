@@ -5,7 +5,7 @@
     "title": "Accessories",
     "titleJa": "小物・アクセサリー他",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61079/",
-    "totalProducts": 137
+    "totalProducts": 140
   },
   "brands": [
     {
@@ -28,6 +28,69 @@
     }
   ],
   "products": [
+    {
+      "slug": "accessories-000000002298",
+      "makeshopId": "000000002298",
+      "brandSlug": "carabiner",
+      "name": "CMF OUTDOOR GARMENT シーエムエフ アウトドア ガーメント 【CARABINER】 CMF2302-AC33 カラビナ アウトドア",
+      "priceJpy": 1100,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002298/I61079/page1/order/",
+      "updatedAt": "2026-05-29T06:08:33.633Z"
+    },
+    {
+      "slug": "accessories-000000004688",
+      "makeshopId": "000000004688",
+      "brandSlug": "contour",
+      "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
+      "priceJpy": 39000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/I61079/page1/order/",
+      "updatedAt": "2026-11-18T00:30:39.000Z"
+    },
+    {
+      "slug": "accessories-000000004445",
+      "makeshopId": "000000004445",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【Hand Cuff Wide】ハンドカフ ワイド 91871 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 1870,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004445/I61079/page1/order/",
+      "updatedAt": "2026-10-08T22:52:11.507Z"
+    },
+    {
+      "slug": "accessories-000000003219",
+      "makeshopId": "000000003219",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【LEATHER BALM】レザー バーム 91700 WAX ワックス グローブ 手袋 ブーツ / 皮 / 革 / 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 2200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003219/I61079/page1/order/",
+      "updatedAt": "2026-10-08T22:52:11.507Z"
+    },
+    {
+      "slug": "accessories-000000004866",
+      "makeshopId": "000000004866",
+      "brandSlug": "g3",
+      "name": "【G3】ジースリー 【Skin Wax Kit】スキンワックス キット バックカントリー スノーボード スプリットボード",
+      "priceJpy": 3190,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004866/I61079/page1/order/",
+      "updatedAt": "2026-12-29T01:28:53.364Z"
+    },
+    {
+      "slug": "accessories-000000004865",
+      "makeshopId": "000000004865",
+      "brandSlug": "g3",
+      "name": "【G3】ジースリー 【Twin Tip Connector Kit】ツインチップ コネクター キット バインディング スノーボード スプリットボード",
+      "priceJpy": 3520,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004865/I61079/page1/order/",
+      "updatedAt": "2026-12-29T01:28:53.364Z"
+    },
+    {
+      "slug": "accessories-000000004864",
+      "makeshopId": "000000004864",
+      "brandSlug": "g3",
+      "name": "【G3】ジースリー 【C Buckle Tension Strap 300mm】Cバックル テンションストラップ 300mm バックカントリー スノーボード スプリットボード",
+      "priceJpy": 1430,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004864/I61079/page1/order/",
+      "updatedAt": "2026-12-29T01:28:53.364Z"
+    },
     {
       "slug": "accessories-000000004863",
       "makeshopId": "000000004863",
@@ -65,15 +128,6 @@
       "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
-      "slug": "accessories-000000004445",
-      "makeshopId": "000000004445",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【Hand Cuff Wide】ハンドカフ ワイド 91871 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 1870,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004445/I61079/page1/order/",
-      "updatedAt": "2026-10-08T22:52:11.507Z"
-    },
-    {
       "slug": "accessories-000000004223",
       "makeshopId": "000000004223",
       "brandSlug": "ebs",
@@ -99,15 +153,6 @@
       "priceJpy": 2000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003409/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000004688",
-      "makeshopId": "000000004688",
-      "brandSlug": "contour",
-      "name": "【contour】コンツァー 【hybrid splitboard mix】ハイブリッド スプリットボード バックカントリー スプリットボードスキン",
-      "priceJpy": 39000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004688/I61079/page1/order/",
-      "updatedAt": "2026-11-18T00:30:39.000Z"
     },
     {
       "slug": "accessories-000000002495",
@@ -171,15 +216,6 @@
       "priceJpy": 1980,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003539/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000003219",
-      "makeshopId": "000000003219",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【LEATHER BALM】レザー バーム 91700 WAX ワックス グローブ 手袋 ブーツ / 皮 / 革 / 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 2200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003219/I61079/page1/order/",
-      "updatedAt": "2026-10-08T22:52:11.507Z"
     },
     {
       "slug": "accessories-000000004823",
@@ -765,15 +801,6 @@
       "priceJpy": 1936,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004201/I61079/page1/order/",
       "updatedAt": "2026-07-24T19:21:12.504Z"
-    },
-    {
-      "slug": "accessories-000000002298",
-      "makeshopId": "000000002298",
-      "brandSlug": "carabiner",
-      "name": "CMF OUTDOOR GARMENT シーエムエフ アウトドア ガーメント 【CARABINER】 CMF2302-AC33 カラビナ アウトドア",
-      "priceJpy": 1100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002298/I61079/page1/order/",
-      "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
       "slug": "accessories-000000002480",
@@ -2645,5 +2672,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-27T21:52:51.289Z"
+  "syncedAt": "2026-12-29T01:28:53.364Z"
 }
