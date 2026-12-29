@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "sunglasses-000000004130",
+      "makeshopId": "000000004130",
+      "brandSlug": "dang-shades",
+      "name": "【DANG SHADES】ダン シェイディーズ 【LOCO】ロコ ブラック x ライトアンバー 防曇偏光 vidg00430-lbr サングラス スキー スノーボード アウトドア",
+      "priceJpy": 5940,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004130/I61109/page1/order/",
+      "updatedAt": "2026-07-13T19:20:25.536Z"
+    },
+    {
       "slug": "sunglasses-000000003971",
       "makeshopId": "000000003971",
       "brandSlug": "fullon",
@@ -26,15 +35,6 @@
       "priceJpy": 6930,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004000/I61109/page1/order/",
       "updatedAt": "2026-07-22T19:13:03.658Z"
-    },
-    {
-      "slug": "sunglasses-000000004130",
-      "makeshopId": "000000004130",
-      "brandSlug": "dang-shades",
-      "name": "【DANG SHADES】ダン シェイディーズ 【LOCO】ロコ ブラック x ライトアンバー 防曇偏光 vidg00430-lbr サングラス スキー スノーボード アウトドア",
-      "priceJpy": 5940,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004130/I61109/page1/order/",
-      "updatedAt": "2026-07-13T19:20:25.536Z"
     },
     {
       "slug": "sunglasses-000000004007",
@@ -692,5 +692,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T01:28:46.210Z"
+  "syncedAt": "2026-12-29T23:04:38.438Z"
 }

@@ -19,21 +19,21 @@
       "updatedAt": "2026-12-01T08:18:44.352Z"
     },
     {
-      "slug": "backpack-000000004862",
-      "makeshopId": "000000004862",
-      "brandSlug": "rain-or-shine",
-      "name": "【RAIN OR SHINE】レイン オア シャイン 【BC PACK 26L BLACK】BC パック 26L ブラック アウトドア / スキー / スノーボード / バックカントリー / バックパック",
-      "priceJpy": 41800,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004862/ct300/page1/order/",
-      "updatedAt": "2026-12-27T21:52:38.141Z"
-    },
-    {
       "slug": "backpack-000000004861",
       "makeshopId": "000000004861",
       "brandSlug": "rain-or-shine",
       "name": "【RAIN OR SHINE】レイン オア シャイン 【BC PACK 20L BLACK】BC パック 20L ブラック アウトドア / スキー / スノーボード / バックカントリー / バックパック",
       "priceJpy": 37400,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004861/ct300/page1/order/",
+      "updatedAt": "2026-12-27T21:52:38.141Z"
+    },
+    {
+      "slug": "backpack-000000004862",
+      "makeshopId": "000000004862",
+      "brandSlug": "rain-or-shine",
+      "name": "【RAIN OR SHINE】レイン オア シャイン 【BC PACK 26L BLACK】BC パック 26L ブラック アウトドア / スキー / スノーボード / バックカントリー / バックパック",
+      "priceJpy": 41800,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004862/ct300/page1/order/",
       "updatedAt": "2026-12-27T21:52:38.141Z"
     },
     {
@@ -455,5 +455,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T01:28:32.641Z"
+  "syncedAt": "2026-12-29T23:04:29.022Z"
 }

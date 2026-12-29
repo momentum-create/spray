@@ -10,6 +10,24 @@
   "brands": [],
   "products": [
     {
+      "slug": "wax-maintenance-000000003196",
+      "makeshopId": "000000003196",
+      "brandSlug": "coslabo-wax",
+      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE BASE 100ml】リキッド ザ ベース / 液体 / メンテナンス",
+      "priceJpy": 3300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003196/ct357/page1/order/",
+      "updatedAt": "2026-11-15T22:27:44.216Z"
+    },
+    {
+      "slug": "wax-maintenance-000000003199",
+      "makeshopId": "000000003199",
+      "brandSlug": "coslabo-wax",
+      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE TOP HF 100ml】リキッド ザ トップ / 液体 / メンテナンス",
+      "priceJpy": 6820,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003199/ct357/page1/order/",
+      "updatedAt": "2026-11-15T22:27:44.216Z"
+    },
+    {
       "slug": "wax-maintenance-000000004771",
       "makeshopId": "000000004771",
       "brandSlug": "topcoat",
@@ -91,15 +109,6 @@
       "updatedAt": "2026-05-29T06:08:25.388Z"
     },
     {
-      "slug": "wax-maintenance-000000003196",
-      "makeshopId": "000000003196",
-      "brandSlug": "coslabo-wax",
-      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE BASE 100ml】リキッド ザ ベース / 液体 / メンテナンス",
-      "priceJpy": 3300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003196/ct357/page1/order/",
-      "updatedAt": "2026-11-15T22:27:44.216Z"
-    },
-    {
       "slug": "wax-maintenance-000000003202",
       "makeshopId": "000000003202",
       "brandSlug": "coslabo-wax",
@@ -125,15 +134,6 @@
       "priceJpy": 3850,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004526/ct357/page1/order/",
       "updatedAt": "2026-10-23T20:58:05.660Z"
-    },
-    {
-      "slug": "wax-maintenance-000000003199",
-      "makeshopId": "000000003199",
-      "brandSlug": "coslabo-wax",
-      "name": "【COSLABO WAX】コスラボ ワックス 【LIQUID THE TOP HF 100ml】リキッド ザ トップ / 液体 / メンテナンス",
-      "priceJpy": 6820,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003199/ct357/page1/order/",
-      "updatedAt": "2026-11-15T22:27:44.216Z"
     },
     {
       "slug": "wax-maintenance-000000003201",
@@ -383,5 +383,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T01:28:36.468Z"
+  "syncedAt": "2026-12-29T23:04:31.430Z"
 }

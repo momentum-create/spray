@@ -5,7 +5,7 @@
     "title": "Bindings",
     "titleJa": "バインディング",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct296/",
-    "totalProducts": 117
+    "totalProducts": 116
   },
   "brands": [
     {
@@ -24,7 +24,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 24
+      "productCount": 23
     },
     {
       "slug": "flux",
@@ -66,7 +66,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 24
+      "productCount": 23
     },
     {
       "slug": "flux",
@@ -108,7 +108,7 @@
       "slug": "burton",
       "name": "BURTON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct312/",
-      "productCount": 24
+      "productCount": 23
     },
     {
       "slug": "flux",
@@ -137,6 +137,24 @@
   ],
   "products": [
     {
+      "slug": "binding-000000002927",
+      "makeshopId": "000000002927",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【SPARK POCKET TOOL】 スパークポケットツール バインディング スノーボード スプリットボード",
+      "priceJpy": 3300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002927/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
+      "slug": "binding-000000002933",
+      "makeshopId": "000000002933",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Spark Tip and Tail Clips 】 スパーク ティップ アンド テール クリップス 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 5500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002933/ct296/page1/order/",
+      "updatedAt": "2026-10-17T20:05:18.155Z"
+    },
+    {
       "slug": "binding-000000002823",
       "makeshopId": "000000002823",
       "brandSlug": "spark-r-d",
@@ -155,15 +173,6 @@
       "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
-      "slug": "binding-000000002927",
-      "makeshopId": "000000002927",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【SPARK POCKET TOOL】 スパークポケットツール バインディング スノーボード スプリットボード",
-      "priceJpy": 3300,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002927/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
       "slug": "binding-000000002935",
       "makeshopId": "000000002935",
       "brandSlug": "spark-r-d",
@@ -180,15 +189,6 @@
       "priceJpy": 9350,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002994/ct296/page1/order/",
       "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
-      "slug": "binding-000000002933",
-      "makeshopId": "000000002933",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Spark Tip and Tail Clips 】 スパーク ティップ アンド テール クリップス 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 5500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002933/ct296/page1/order/",
-      "updatedAt": "2026-10-17T20:05:18.155Z"
     },
     {
       "slug": "binding-000000002822",
@@ -926,15 +926,6 @@
       "name": "【SPARK R&D】 スパーク 【Fixie Clips Top Mount】 フィクシークリップ トップマウント バインディング スノーボード スプリットボード",
       "priceJpy": 10450,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002924/ct296/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.487Z"
-    },
-    {
-      "slug": "binding-000000003020",
-      "makeshopId": "000000003020",
-      "brandSlug": "burton",
-      "name": "【BURTON】 バートン 【Women's Lexa Re:Flex】 ウィメンズ レク 25-26 ウィメンズ 女性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
-      "priceJpy": 36900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003020/ct296/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
@@ -2508,5 +2499,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T01:28:23.541Z"
+  "syncedAt": "2026-12-29T23:04:23.746Z"
 }

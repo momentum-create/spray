@@ -5,7 +5,7 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 190
+    "totalProducts": 189
   },
   "brands": [],
   "products": [
@@ -1546,15 +1546,6 @@
       "name": "【LAKAI】 ラカイ 【CAMBRIDGE KIDS BLACK/WHITE SUEDE】 キッズ / 子供用 スニーカー スケートボード SK8 ジュニア スケート",
       "priceJpy": 7315,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003424/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003020",
-      "makeshopId": "000000003020",
-      "brandSlug": "burton",
-      "name": "【BURTON】 バートン 【Women's Lexa Re:Flex】 ウィメンズ レク 25-26 ウィメンズ 女性用 BINDING ビンディング バインディング SNOWBOARD スノーボード",
-      "priceJpy": 36900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003020/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5651,5 +5642,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T01:28:57.569Z"
+  "syncedAt": "2026-12-29T23:04:47.569Z"
 }

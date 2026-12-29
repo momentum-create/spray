@@ -5,7 +5,7 @@
     "title": "Snowboards",
     "titleJa": "スノーボード",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61077/",
-    "totalProducts": 148
+    "totalProducts": 146
   },
   "brands": [
     {
@@ -42,7 +42,7 @@
       "slug": "moss-snowstick",
       "name": "MOSS SNOWSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct359/",
-      "productCount": 10
+      "productCount": 9
     },
     {
       "slug": "bc-stream",
@@ -120,7 +120,7 @@
       "slug": "salomon",
       "name": "SALOMON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct284/",
-      "productCount": 6
+      "productCount": 5
     },
     {
       "slug": "arbor",
@@ -180,7 +180,7 @@
       "slug": "moss-snowstick",
       "name": "MOSS SNOWSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct359/",
-      "productCount": 10
+      "productCount": 9
     },
     {
       "slug": "bc-stream",
@@ -258,7 +258,7 @@
       "slug": "salomon",
       "name": "SALOMON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct284/",
-      "productCount": 6
+      "productCount": 5
     },
     {
       "slug": "arbor",
@@ -318,7 +318,7 @@
       "slug": "moss-snowstick",
       "name": "MOSS SNOWSTICK",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct359/",
-      "productCount": 10
+      "productCount": 9
     },
     {
       "slug": "bc-stream",
@@ -396,7 +396,7 @@
       "slug": "salomon",
       "name": "SALOMON",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct284/",
-      "productCount": 6
+      "productCount": 5
     },
     {
       "slug": "arbor",
@@ -424,6 +424,24 @@
     }
   ],
   "products": [
+    {
+      "slug": "snowboard-000000003718",
+      "makeshopId": "000000003718",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック 【ALOHA NOKAOI 】アロハ ノカオイ 157cm 2026-2027MODEL バックカントリー スノーボード パウダー",
+      "priceJpy": 160600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003718/I61077/page1/order/",
+      "updatedAt": "2026-09-19T20:00:54.969Z"
+    },
+    {
+      "slug": "snowboard-000000003877",
+      "makeshopId": "000000003877",
+      "brandSlug": "field-earth",
+      "name": "【FIELD EARTH】フィールド アース 【Q 148】2026-2027MODEL スノーボード バックカントリー カービング",
+      "priceJpy": 97900,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003877/I61077/page1/order/",
+      "updatedAt": "2026-11-27T01:28:26.726Z"
+    },
     {
       "slug": "snowboard-000000003815",
       "makeshopId": "000000003815",
@@ -533,15 +551,6 @@
       "updatedAt": "2026-10-04T20:51:02.963Z"
     },
     {
-      "slug": "snowboard-000000003718",
-      "makeshopId": "000000003718",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック 【ALOHA NOKAOI 】アロハ ノカオイ 157cm 2026-2027MODEL バックカントリー スノーボード パウダー",
-      "priceJpy": 160600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003718/I61077/page1/order/",
-      "updatedAt": "2026-09-19T20:00:54.969Z"
-    },
-    {
       "slug": "snowboard-000000004786",
       "makeshopId": "000000004786",
       "brandSlug": "burton",
@@ -611,15 +620,6 @@
       "name": "【BURTON】 バートン 【Grom Ketchup / Mustard】 グロム ケチャップ / マスタード 2026-2027 MODEL キッズ 子供用 SNOWBOARD スノーボード",
       "priceJpy": 34100,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004723/I61077/page1/order/",
-      "updatedAt": "2026-11-27T01:28:26.726Z"
-    },
-    {
-      "slug": "snowboard-000000003877",
-      "makeshopId": "000000003877",
-      "brandSlug": "field-earth",
-      "name": "【FIELD EARTH】フィールド アース 【Q 148】2026-2027MODEL スノーボード バックカントリー カービング",
-      "priceJpy": 97900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003877/I61077/page1/order/",
       "updatedAt": "2026-11-27T01:28:26.726Z"
     },
     {
@@ -1034,15 +1034,6 @@
       "name": "【SALOMON】 サロモン 【REFLECT W】 レフレクト 2026-2027 ウィメンズ 女性用 SNOWBOARD スノーボード",
       "priceJpy": 60500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004448/I61077/page1/order/",
-      "updatedAt": "2026-10-08T22:51:54.141Z"
-    },
-    {
-      "slug": "snowboard-000000004439",
-      "makeshopId": "000000004439",
-      "brandSlug": "salomon",
-      "name": "【SALOMON】 サロモン 【SIGHT】 サイト 2026-2027 メンズ 男性用 SNOWBOARD スノーボード",
-      "priceJpy": 64900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004439/I61077/page1/order/",
       "updatedAt": "2026-10-08T22:51:54.141Z"
     },
     {
@@ -1709,15 +1700,6 @@
       "name": "【MOSS SNOWSTICK】 モス スノースティック 【WING PIN 75 FISHBONE】 パウダーボード SNOWBOARD スノーボード",
       "priceJpy": 178200,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003310/I61077/page1/order/",
-      "updatedAt": "2026-05-29T06:08:21.317Z"
-    },
-    {
-      "slug": "snowboard-000000003276",
-      "makeshopId": "000000003276",
-      "brandSlug": "moss-snowstick",
-      "name": "【MOSS SNOWSTICK】 モス スノースティック 【U5 EX】 25-26 パウダーボード SNOWBOARD スノーボード",
-      "priceJpy": 137500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003276/I61077/page1/order/",
       "updatedAt": "2026-05-29T06:08:21.317Z"
     },
     {
@@ -3584,5 +3566,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T01:28:20.542Z"
+  "syncedAt": "2026-12-29T23:04:21.637Z"
 }

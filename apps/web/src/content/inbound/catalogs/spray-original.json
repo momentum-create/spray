@@ -19,6 +19,42 @@
       "updatedAt": "2026-12-01T08:18:30.877Z"
     },
     {
+      "slug": "spray-original-000000004318",
+      "makeshopId": "000000004318",
+      "brandSlug": "other",
+      "name": "SPRAY Original BCロゴ Key Holder キーホルダー",
+      "priceJpy": 550,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004318/ct271/page1/order/",
+      "updatedAt": "2026-09-11T20:25:01.801Z"
+    },
+    {
+      "slug": "spray-original-000000004618",
+      "makeshopId": "000000004618",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×Spray166③】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004618/ct271/page1/order/",
+      "updatedAt": "2026-11-13T23:13:21.076Z"
+    },
+    {
+      "slug": "spray-original-000000004619",
+      "makeshopId": "000000004619",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×Spray166③】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 27500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004619/ct271/page1/order/",
+      "updatedAt": "2026-11-13T23:13:21.076Z"
+    },
+    {
+      "slug": "spray-original-000000001881",
+      "makeshopId": "000000001881",
+      "brandSlug": "orange",
+      "name": "【oran'ge】 オレンジ 【Protection Sheet 2】 プロテクションシート2 スノーボード デッキ保護シール トップシート保護シール",
+      "priceJpy": 1650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/ct271/page1/order/",
+      "updatedAt": "2026-09-12T20:10:06.495Z"
+    },
+    {
       "slug": "spray-original-000000004826",
       "makeshopId": "000000004826",
       "brandSlug": "owl-spray",
@@ -73,24 +109,6 @@
       "updatedAt": "2026-12-22T00:01:35.234Z"
     },
     {
-      "slug": "spray-original-000000001881",
-      "makeshopId": "000000001881",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【Protection Sheet 2】 プロテクションシート2 スノーボード デッキ保護シール トップシート保護シール",
-      "priceJpy": 1650,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001881/ct271/page1/order/",
-      "updatedAt": "2026-09-12T20:10:06.495Z"
-    },
-    {
-      "slug": "spray-original-000000004618",
-      "makeshopId": "000000004618",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW×Spray166③】フロー / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004618/ct271/page1/order/",
-      "updatedAt": "2026-11-13T23:13:21.076Z"
-    },
-    {
       "slug": "spray-original-000000004823",
       "makeshopId": "000000004823",
       "brandSlug": "other",
@@ -127,15 +145,6 @@
       "updatedAt": "2026-12-01T08:18:30.877Z"
     },
     {
-      "slug": "spray-original-000000004619",
-      "makeshopId": "000000004619",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【VENT×Spray166③】ベント / 限定 / 球面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 27500,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004619/ct271/page1/order/",
-      "updatedAt": "2026-11-13T23:13:21.076Z"
-    },
-    {
       "slug": "spray-original-000000001925",
       "makeshopId": "000000001925",
       "brandSlug": "other",
@@ -161,15 +170,6 @@
       "priceJpy": 770,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000001900/ct271/page1/order/",
       "updatedAt": "2026-12-01T08:18:30.877Z"
-    },
-    {
-      "slug": "spray-original-000000004318",
-      "makeshopId": "000000004318",
-      "brandSlug": "other",
-      "name": "SPRAY Original BCロゴ Key Holder キーホルダー",
-      "priceJpy": 550,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004318/ct271/page1/order/",
-      "updatedAt": "2026-09-11T20:25:01.801Z"
     },
     {
       "slug": "spray-original-000000004570",
@@ -1369,5 +1369,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T01:28:17.287Z"
+  "syncedAt": "2026-12-29T23:04:18.998Z"
 }
