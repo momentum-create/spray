@@ -5,7 +5,7 @@
     "title": "Hats",
     "titleJa": "帽子",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61098/",
-    "totalProducts": 53
+    "totalProducts": 52
   },
   "brands": [
     {
@@ -18,7 +18,7 @@
       "slug": "ct345",
       "name": "バラクラバ",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct345/",
-      "productCount": 13
+      "productCount": 12
     },
     {
       "slug": "ct347",
@@ -42,7 +42,7 @@
       "slug": "ct345",
       "name": "バラクラバ",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct345/",
-      "productCount": 13
+      "productCount": 12
     },
     {
       "slug": "ct347",
@@ -59,6 +59,15 @@
   ],
   "products": [
     {
+      "slug": "hat-000000003183",
+      "makeshopId": "000000003183",
+      "brandSlug": "un-it-edo",
+      "name": "【UN-IT-EDO】アン イット エド 【Stretch Fleece Balaclava】ストレッチ フリース バラクラバ / スノーボード / スキー / アウトドア / 登山",
+      "priceJpy": 4378,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003183/I61098/page1/order/",
+      "updatedAt": "2026-05-29T06:08:31.320Z"
+    },
+    {
       "slug": "hat-000000004512",
       "makeshopId": "000000004512",
       "brandSlug": "halo-commodity",
@@ -66,15 +75,6 @@
       "priceJpy": 6600,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004512/I61098/page1/order/",
       "updatedAt": "2026-10-18T20:04:43.379Z"
-    },
-    {
-      "slug": "hat-000000004331",
-      "makeshopId": "000000004331",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【POLARTEC GRID RANGER(HighWarm)】ポーラテック グリッド レンジャー(ハイウォーム) 2026/2027 スノーボード バラクラバ マスク",
-      "priceJpy": 5390,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004331/I61098/page1/order/",
-      "updatedAt": "2026-10-19T21:59:06.819Z"
     },
     {
       "slug": "hat-000000004481",
@@ -93,15 +93,6 @@
       "priceJpy": 4510,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004333/I61098/page1/order/",
       "updatedAt": "2026-10-19T21:59:06.819Z"
-    },
-    {
-      "slug": "hat-000000003183",
-      "makeshopId": "000000003183",
-      "brandSlug": "un-it-edo",
-      "name": "【UN-IT-EDO】アン イット エド 【Stretch Fleece Balaclava】ストレッチ フリース バラクラバ / スノーボード / スキー / アウトドア / 登山",
-      "priceJpy": 4378,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003183/I61098/page1/order/",
-      "updatedAt": "2026-05-29T06:08:31.320Z"
     },
     {
       "slug": "hat-000000004332",
@@ -1140,5 +1131,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T23:04:39.361Z"
+  "syncedAt": "2026-12-30T23:15:35.693Z"
 }

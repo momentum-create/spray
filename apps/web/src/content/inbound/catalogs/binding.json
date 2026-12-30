@@ -137,6 +137,24 @@
   ],
   "products": [
     {
+      "slug": "binding-000000002995",
+      "makeshopId": "000000002995",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Backcountry Kit】 バックカントリーキット 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 6600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002995/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
+      "slug": "binding-000000002935",
+      "makeshopId": "000000002935",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【ST 2nd Board Kit 】 セカンドボードキット 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 13200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002935/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
       "slug": "binding-000000002927",
       "makeshopId": "000000002927",
       "brandSlug": "spark-r-d",
@@ -144,6 +162,15 @@
       "priceJpy": 3300,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002927/ct296/page1/order/",
       "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
+      "slug": "binding-000000003079",
+      "makeshopId": "000000003079",
+      "brandSlug": "karakoram",
+      "name": "【KARAKORAM】 カラコラム 【AIRPOD SURF ANKLE STRAP】 エアポッド・サーフ・アンクルストラップ バックカントリー スノーボード ソリッドボード スプリットボード",
+      "priceJpy": 19250,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003079/ct296/page1/order/",
+      "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
       "slug": "binding-000000002933",
@@ -171,15 +198,6 @@
       "priceJpy": 2000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003409/ct296/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.487Z"
-    },
-    {
-      "slug": "binding-000000002935",
-      "makeshopId": "000000002935",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【ST 2nd Board Kit 】 セカンドボードキット 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 13200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002935/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
       "slug": "binding-000000002994",
@@ -233,15 +251,6 @@
       "name": "【SPARK R&D】 スパーク 【Arc Asym Rip ‘N’ Flip Highbacks 】 アーク アシム ハイバック 26-27 バインディング スノーボード スプリットボード",
       "priceJpy": 12650,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004508/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
-    },
-    {
-      "slug": "binding-000000002995",
-      "makeshopId": "000000002995",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Backcountry Kit】 バックカントリーキット 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 6600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002995/ct296/page1/order/",
       "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
@@ -890,15 +899,6 @@
       "name": "【SPARK R&D】スパーク 【PRO Hardware Kit】プロ ハードウエアキット Color：RED バインディング スノーボード スプリットボード",
       "priceJpy": 7975,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003716/ct296/page1/order/",
-      "updatedAt": "2026-05-29T06:08:22.487Z"
-    },
-    {
-      "slug": "binding-000000003079",
-      "makeshopId": "000000003079",
-      "brandSlug": "karakoram",
-      "name": "【KARAKORAM】 カラコラム 【AIRPOD SURF ANKLE STRAP】 エアポッド・サーフ・アンクルストラップ バックカントリー スノーボード ソリッドボード スプリットボード",
-      "priceJpy": 19250,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003079/ct296/page1/order/",
       "updatedAt": "2026-05-29T06:08:22.487Z"
     },
     {
@@ -2499,5 +2499,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T23:04:23.746Z"
+  "syncedAt": "2026-12-30T23:15:18.852Z"
 }

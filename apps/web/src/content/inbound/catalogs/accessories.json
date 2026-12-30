@@ -29,6 +29,24 @@
   ],
   "products": [
     {
+      "slug": "accessories-000000001642",
+      "makeshopId": "000000001642",
+      "brandSlug": "dumbo",
+      "name": "★送料無料★ SPRAY Original Design Neck Tube ランニング 登山 バックカントリー 紫外線対策",
+      "priceJpy": 1200,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000001642/I61079/page1/order/",
+      "updatedAt": "2026-05-29T06:08:33.633Z"
+    },
+    {
+      "slug": "accessories-000000004752",
+      "makeshopId": "000000004752",
+      "brandSlug": "owl",
+      "name": "【OWL】アウル 【GOGGLE CASE】ゴーグルケース goggles / ゴーグル",
+      "priceJpy": 2500,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004752/I61079/page1/order/",
+      "updatedAt": "2026-12-30T23:15:39.647Z"
+    },
+    {
       "slug": "accessories-000000004445",
       "makeshopId": "000000004445",
       "brandSlug": "hestra",
@@ -189,15 +207,6 @@
       "priceJpy": 4620,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002495/I61079/page1/order/",
       "updatedAt": "2026-08-28T02:01:47.459Z"
-    },
-    {
-      "slug": "accessories-000000004850",
-      "makeshopId": "000000004850",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【Touch Point Dry Wool】タッチポイント ドライ ウール 2026-2027MODEL 3005130 グローブ 手袋 インナー 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 4950,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004850/I61079/page1/order/",
-      "updatedAt": "2026-12-26T21:22:39.751Z"
     },
     {
       "slug": "accessories-000000004446",
@@ -1016,15 +1025,6 @@
       "name": "ナンガ NANGA ガーシーキーホルダー GAAACY KEY HOLDER",
       "priceJpy": 990,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002320/I61079/page1/order/",
-      "updatedAt": "2026-05-29T06:08:33.633Z"
-    },
-    {
-      "slug": "accessories-000000001642",
-      "makeshopId": "000000001642",
-      "brandSlug": "dumbo",
-      "name": "★送料無料★ SPRAY Original Design Neck Tube ランニング 登山 バックカントリー 紫外線対策",
-      "priceJpy": 1200,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000001642/I61079/page1/order/",
       "updatedAt": "2026-05-29T06:08:33.633Z"
     },
     {
@@ -2654,5 +2654,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T23:04:44.137Z"
+  "syncedAt": "2026-12-30T23:15:39.647Z"
 }

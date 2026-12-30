@@ -10,15 +10,6 @@
   "brands": [],
   "products": [
     {
-      "slug": "layering-000000004473",
-      "makeshopId": "000000004473",
-      "brandSlug": "mont-bell",
-      "name": "【mont-bell】モンベル 【Superior Down Jacket Men's】 スペリオダウン ジャケット メンズ #1101661/ メンズ / 男性用 / パッカブル / アウトドア / 登山",
-      "priceJpy": 19501,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004473/ct302/page1/order/",
-      "updatedAt": "2026-10-13T22:16:41.444Z"
-    },
-    {
       "slug": "layering-000000003183",
       "makeshopId": "000000003183",
       "brandSlug": "un-it-edo",
@@ -26,6 +17,15 @@
       "priceJpy": 4378,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003183/ct302/page1/order/",
       "updatedAt": "2026-05-29T06:08:25.771Z"
+    },
+    {
+      "slug": "layering-000000004473",
+      "makeshopId": "000000004473",
+      "brandSlug": "mont-bell",
+      "name": "【mont-bell】モンベル 【Superior Down Jacket Men's】 スペリオダウン ジャケット メンズ #1101661/ メンズ / 男性用 / パッカブル / アウトドア / 登山",
+      "priceJpy": 19501,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004473/ct302/page1/order/",
+      "updatedAt": "2026-10-13T22:16:41.444Z"
     },
     {
       "slug": "layering-000000004755",
@@ -925,5 +925,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T23:04:32.021Z"
+  "syncedAt": "2026-12-30T23:15:27.670Z"
 }

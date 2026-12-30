@@ -5,7 +5,7 @@
     "title": "Sunglasses",
     "titleJa": "サングラス",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61109/",
-    "totalProducts": 30
+    "totalProducts": 29
   },
   "brands": [],
   "products": [
@@ -142,15 +142,6 @@
       "name": "【Fullon】 フローン 【FGL 004-2】 サングラス 偏光 調光レンズ",
       "priceJpy": 6930,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003999/I61109/page1/order/",
-      "updatedAt": "2026-06-19T19:47:10.004Z"
-    },
-    {
-      "slug": "sunglasses-000000004006",
-      "makeshopId": "000000004006",
-      "brandSlug": "fullon",
-      "name": "【Fullon】 フローン 【FGL 006-2】 サングラス 偏光 調光レンズ",
-      "priceJpy": 6930,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004006/I61109/page1/order/",
       "updatedAt": "2026-06-19T19:47:10.004Z"
     },
     {
@@ -692,5 +683,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-29T23:04:38.438Z"
+  "syncedAt": "2026-12-30T23:15:34.255Z"
 }
