@@ -107,6 +107,24 @@
   ],
   "products": [
     {
+      "slug": "goggles-000000004826",
+      "makeshopId": "000000004826",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×アイヌロゴホワイト①】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 30000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004826/ct327/page1/order/",
+      "updatedAt": "2026-12-22T00:01:48.049Z"
+    },
+    {
+      "slug": "goggles-000000004634",
+      "makeshopId": "000000004634",
+      "brandSlug": "anon",
+      "name": "【anon】アノン 【DAY CASE】デイケース ゴーグルケース / スノーボード / スキー / 小物入れ / バッグ",
+      "priceJpy": 4400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004634/ct327/page1/order/",
+      "updatedAt": "2026-11-15T22:27:40.718Z"
+    },
+    {
       "slug": "goggles-000000004618",
       "makeshopId": "000000004618",
       "brandSlug": "owl-spray",
@@ -132,15 +150,6 @@
       "priceJpy": 33000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004347/ct327/page1/order/",
       "updatedAt": "2026-12-12T09:09:21.894Z"
-    },
-    {
-      "slug": "goggles-000000004826",
-      "makeshopId": "000000004826",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×アイヌロゴホワイト①】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 30000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004826/ct327/page1/order/",
-      "updatedAt": "2026-12-22T00:01:48.049Z"
     },
     {
       "slug": "goggles-000000004619",
@@ -186,15 +195,6 @@
       "priceJpy": 31900,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004362/ct327/page1/order/",
       "updatedAt": "2026-12-27T21:52:36.067Z"
-    },
-    {
-      "slug": "goggles-000000004828",
-      "makeshopId": "000000004828",
-      "brandSlug": "owl-spray",
-      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×等高線ロゴ②】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
-      "priceJpy": 30000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004828/ct327/page1/order/",
-      "updatedAt": "2026-12-22T00:01:48.049Z"
     },
     {
       "slug": "goggles-000000004348",
@@ -248,15 +248,6 @@
       "name": "【anon】アノン 【M4 Toric Goggle Lens】トーリック ゴーグル レンズ Perceive Cloudy Pink クラウディピンク 球面レンズ / goggles / ゴーグル / スノーボード / スペアレンズ",
       "priceJpy": 20900,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004635/ct327/page1/order/",
-      "updatedAt": "2026-11-15T22:27:40.718Z"
-    },
-    {
-      "slug": "goggles-000000004634",
-      "makeshopId": "000000004634",
-      "brandSlug": "anon",
-      "name": "【anon】アノン 【DAY CASE】デイケース ゴーグルケース / スノーボード / スキー / 小物入れ / バッグ",
-      "priceJpy": 4400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004634/ct327/page1/order/",
       "updatedAt": "2026-11-15T22:27:40.718Z"
     },
     {
@@ -852,6 +843,15 @@
       "priceJpy": 23320,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000002957/ct327/page1/order/",
       "updatedAt": "2026-05-29T06:08:23.557Z"
+    },
+    {
+      "slug": "goggles-000000004828",
+      "makeshopId": "000000004828",
+      "brandSlug": "owl-spray",
+      "name": "【OWL×SPRAY別注】アウル×スプレイ別注 【FLOW XL×等高線ロゴ②】フローXL / 限定 / 平面レンズ / FLIP-UP / ボーナスストラップ付",
+      "priceJpy": 30000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004828/ct327/page1/order/",
+      "updatedAt": "2026-12-22T00:01:48.049Z"
     },
     {
       "slug": "goggles-000000004615",
@@ -1948,5 +1948,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-30T23:15:22.898Z"
+  "syncedAt": "2026-12-31T23:08:36.395Z"
 }

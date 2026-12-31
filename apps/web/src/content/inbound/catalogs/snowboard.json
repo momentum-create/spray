@@ -60,7 +60,7 @@
       "slug": "rice28",
       "name": "RICE28",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct396/",
-      "productCount": 4
+      "productCount": 3
     },
     {
       "slug": "november",
@@ -90,7 +90,7 @@
       "slug": "ogasaka",
       "name": "OGASAKA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct332/",
-      "productCount": 4
+      "productCount": 5
     },
     {
       "slug": "capita",
@@ -198,7 +198,7 @@
       "slug": "rice28",
       "name": "RICE28",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct396/",
-      "productCount": 4
+      "productCount": 3
     },
     {
       "slug": "november",
@@ -228,7 +228,7 @@
       "slug": "ogasaka",
       "name": "OGASAKA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct332/",
-      "productCount": 4
+      "productCount": 5
     },
     {
       "slug": "capita",
@@ -336,7 +336,7 @@
       "slug": "rice28",
       "name": "RICE28",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct396/",
-      "productCount": 4
+      "productCount": 3
     },
     {
       "slug": "november",
@@ -366,7 +366,7 @@
       "slug": "ogasaka",
       "name": "OGASAKA",
       "shopBrandUrl": "https://www.spray166.shop/shopbrand/ct332/",
-      "productCount": 4
+      "productCount": 5
     },
     {
       "slug": "capita",
@@ -424,6 +424,24 @@
     }
   ],
   "products": [
+    {
+      "slug": "snowboard-000000004877",
+      "makeshopId": "000000004877",
+      "brandSlug": "ogasaka",
+      "name": "【OGASAKA】オガサカ 【FACET 159】 ファセット 159 2026-2027 MODEL スプリットボード バックカントリー スノーボード",
+      "priceJpy": 204600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004877/I61077/page1/order/",
+      "updatedAt": "2026-12-31T23:08:29.111Z"
+    },
+    {
+      "slug": "snowboard-000000002748",
+      "makeshopId": "000000002748",
+      "brandSlug": "gentemstick",
+      "name": "【GENTEMSTICK】ゲンテンスティック【ROCKET FISH OUTLINE CORE】 2025-2026 MODEL ロケットフィッシュ アウトラインコア 144 バックカントリー フリーライド スノーボード パウダー",
+      "priceJpy": 187000,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000002748/I61077/page1/order/",
+      "updatedAt": "2026-05-29T06:08:21.317Z"
+    },
     {
       "slug": "snowboard-000000004719",
       "makeshopId": "000000004719",
@@ -1271,15 +1289,6 @@
       "updatedAt": "2026-09-25T21:04:41.501Z"
     },
     {
-      "slug": "snowboard-000000004094",
-      "makeshopId": "000000004094",
-      "brandSlug": "rice28",
-      "name": "【RICE28】ライス28 【MP 155】エムピー モーグルパウ 155cm 2026-2027MODEL スノーボード / カービング / フリースタイル / フリーライディング",
-      "priceJpy": 121000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004094/I61077/page1/order/",
-      "updatedAt": "2026-09-25T21:04:41.501Z"
-    },
-    {
       "slug": "snowboard-000000004073",
       "makeshopId": "000000004073",
       "brandSlug": "rice28",
@@ -1503,15 +1512,6 @@
       "priceJpy": 148500,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003763/I61077/page1/order/",
       "updatedAt": "2026-08-22T18:25:15.254Z"
-    },
-    {
-      "slug": "snowboard-000000002748",
-      "makeshopId": "000000002748",
-      "brandSlug": "gentemstick",
-      "name": "【GENTEMSTICK】ゲンテンスティック【ROCKET FISH OUTLINE CORE】 2025-2026 MODEL ロケットフィッシュ アウトラインコア 144 バックカントリー フリーライド スノーボード パウダー",
-      "priceJpy": 187000,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000002748/I61077/page1/order/",
-      "updatedAt": "2026-05-29T06:08:21.317Z"
     },
     {
       "slug": "snowboard-000000002910",
@@ -3566,5 +3566,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-30T23:15:16.063Z"
+  "syncedAt": "2026-12-31T23:08:29.111Z"
 }

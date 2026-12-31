@@ -5,7 +5,7 @@
     "title": "Wear",
     "titleJa": "ウェア",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/ct298/",
-    "totalProducts": 57
+    "totalProducts": 58
   },
   "brands": [
     {
@@ -94,6 +94,15 @@
     }
   ],
   "products": [
+    {
+      "slug": "wear-000000004876",
+      "makeshopId": "000000004876",
+      "brandSlug": "p-rhythm-outerwear-spray",
+      "name": "【P.RHYTHM outerwear × SPRAY別注】 プリズム×スプレイ別注 【SMILE JACKET ＆ PEAK BIB PANTS】 スマイルジャケット＆ピークビブパンツ 上下セット セットアップ",
+      "priceJpy": 157300,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004876/ct298/page1/order/",
+      "updatedAt": "2026-12-31T23:08:34.702Z"
+    },
     {
       "slug": "wear-000000004857",
       "makeshopId": "000000004857",
@@ -1257,5 +1266,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-30T23:15:21.264Z"
+  "syncedAt": "2026-12-31T23:08:34.702Z"
 }

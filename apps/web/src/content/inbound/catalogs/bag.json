@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "bag-000000004634",
+      "makeshopId": "000000004634",
+      "brandSlug": "anon",
+      "name": "【anon】アノン 【DAY CASE】デイケース ゴーグルケース / スノーボード / スキー / 小物入れ / バッグ",
+      "priceJpy": 4400,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004634/I61075/page1/order/",
+      "updatedAt": "2026-11-15T22:27:47.824Z"
+    },
+    {
       "slug": "bag-000000002996",
       "makeshopId": "000000002996",
       "brandSlug": "the-north-face",
@@ -62,15 +71,6 @@
       "priceJpy": 11088,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003472/I61075/page1/order/",
       "updatedAt": "2026-05-29T06:08:27.717Z"
-    },
-    {
-      "slug": "bag-000000004634",
-      "makeshopId": "000000004634",
-      "brandSlug": "anon",
-      "name": "【anon】アノン 【DAY CASE】デイケース ゴーグルケース / スノーボード / スキー / 小物入れ / バッグ",
-      "priceJpy": 4400,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004634/I61075/page1/order/",
-      "updatedAt": "2026-11-15T22:27:47.824Z"
     },
     {
       "slug": "bag-000000004327",
@@ -760,5 +760,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-30T23:15:31.314Z"
+  "syncedAt": "2026-12-31T23:08:47.960Z"
 }

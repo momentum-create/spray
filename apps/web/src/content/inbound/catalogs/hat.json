@@ -59,6 +59,15 @@
   ],
   "products": [
     {
+      "slug": "hat-000000004332",
+      "makeshopId": "000000004332",
+      "brandSlug": "ebs",
+      "name": "【eb's】エビス 【POLARTEC GRID RANGER(LightWarm)】ポーラテック グリッド レンジャー(ライトウォーム) 2026/2027 スノーボード バラクラバ マスク",
+      "priceJpy": 4620,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004332/I61098/page1/order/",
+      "updatedAt": "2026-09-13T20:18:46.071Z"
+    },
+    {
       "slug": "hat-000000003183",
       "makeshopId": "000000003183",
       "brandSlug": "un-it-edo",
@@ -68,13 +77,13 @@
       "updatedAt": "2026-05-29T06:08:31.320Z"
     },
     {
-      "slug": "hat-000000004512",
-      "makeshopId": "000000004512",
-      "brandSlug": "halo-commodity",
-      "name": "【halo commodity】 ハロコモディティー 【Kuna Fleece Cap】 h263-207 男女兼用 ユニセックス キャップ 帽子 ビーニー",
-      "priceJpy": 6600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004512/I61098/page1/order/",
-      "updatedAt": "2026-10-18T20:04:43.379Z"
+      "slug": "hat-000000004330",
+      "makeshopId": "000000004330",
+      "brandSlug": "ebs",
+      "name": "【eb's】エビス 【GIRL’S RANGER】ガールズレンジャー 2026/2027 スノーボード バラクラバ マスク レディース",
+      "priceJpy": 4290,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004330/I61098/page1/order/",
+      "updatedAt": "2026-10-19T21:59:06.819Z"
     },
     {
       "slug": "hat-000000004481",
@@ -86,6 +95,15 @@
       "updatedAt": "2026-12-14T07:22:08.142Z"
     },
     {
+      "slug": "hat-000000004512",
+      "makeshopId": "000000004512",
+      "brandSlug": "halo-commodity",
+      "name": "【halo commodity】 ハロコモディティー 【Kuna Fleece Cap】 h263-207 男女兼用 ユニセックス キャップ 帽子 ビーニー",
+      "priceJpy": 6600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004512/I61098/page1/order/",
+      "updatedAt": "2026-10-18T20:04:43.379Z"
+    },
+    {
       "slug": "hat-000000004333",
       "makeshopId": "000000004333",
       "brandSlug": "ebs",
@@ -93,15 +111,6 @@
       "priceJpy": 4510,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004333/I61098/page1/order/",
       "updatedAt": "2026-10-19T21:59:06.819Z"
-    },
-    {
-      "slug": "hat-000000004332",
-      "makeshopId": "000000004332",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【POLARTEC GRID RANGER(LightWarm)】ポーラテック グリッド レンジャー(ライトウォーム) 2026/2027 スノーボード バラクラバ マスク",
-      "priceJpy": 4620,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004332/I61098/page1/order/",
-      "updatedAt": "2026-09-13T20:18:46.071Z"
     },
     {
       "slug": "hat-000000003490",
@@ -182,15 +191,6 @@
       "name": "【eb's】エビス 【POLARTEC GRID GIRL'S RANGER(Light Warm)】ポーラテック グリッド ガールズレンジャー(ライトウォーム) 2026/2027 スノーボード バラクラバ マスク レディース",
       "priceJpy": 4950,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004329/I61098/page1/order/",
-      "updatedAt": "2026-10-19T21:59:06.819Z"
-    },
-    {
-      "slug": "hat-000000004330",
-      "makeshopId": "000000004330",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【GIRL’S RANGER】ガールズレンジャー 2026/2027 スノーボード バラクラバ マスク レディース",
-      "priceJpy": 4290,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004330/I61098/page1/order/",
       "updatedAt": "2026-10-19T21:59:06.819Z"
     },
     {
@@ -1131,5 +1131,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-30T23:15:35.693Z"
+  "syncedAt": "2026-12-31T23:08:53.617Z"
 }

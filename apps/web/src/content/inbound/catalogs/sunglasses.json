@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "sunglasses-000000004132",
+      "makeshopId": "000000004132",
+      "brandSlug": "dang-shades",
+      "name": "【DANG SHADES】ダン シェイディーズ 【PORTO】ポルト ブラック / べっ甲柄グラデーション x ライトブラウン 激撥水偏光レンズ vidg00525 サングラス スキー スノーボード アウトドア",
+      "priceJpy": 6600,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004132/I61109/page1/order/",
+      "updatedAt": "2026-07-13T19:20:25.536Z"
+    },
+    {
       "slug": "sunglasses-000000004130",
       "makeshopId": "000000004130",
       "brandSlug": "dang-shades",
@@ -115,15 +124,6 @@
       "name": "【DANG SHADES】ダン シェイディーズ 【SELECT】セレクト ブラック x ブラック・スモーク 偏光レンズ vidg00429 サングラス スキー スノーボード アウトドア",
       "priceJpy": 5995,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004133/I61109/page1/order/",
-      "updatedAt": "2026-07-13T19:20:25.536Z"
-    },
-    {
-      "slug": "sunglasses-000000004132",
-      "makeshopId": "000000004132",
-      "brandSlug": "dang-shades",
-      "name": "【DANG SHADES】ダン シェイディーズ 【PORTO】ポルト ブラック / べっ甲柄グラデーション x ライトブラウン 激撥水偏光レンズ vidg00525 サングラス スキー スノーボード アウトドア",
-      "priceJpy": 6600,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004132/I61109/page1/order/",
       "updatedAt": "2026-07-13T19:20:25.536Z"
     },
     {
@@ -683,5 +683,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-30T23:15:34.255Z"
+  "syncedAt": "2026-12-31T23:08:51.694Z"
 }
