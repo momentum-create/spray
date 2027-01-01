@@ -95,6 +95,33 @@
   ],
   "products": [
     {
+      "slug": "gloves-000000004192",
+      "makeshopId": "000000004192",
+      "brandSlug": "ebs",
+      "name": "【eb's】エビス 【GLOVE BAND】グローブバンド GLOVES グローブ 紛失防止 2026/2027 スノーボード",
+      "priceJpy": 1100,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004192/ct299/page1/order/",
+      "updatedAt": "2026-09-13T20:18:34.385Z"
+    },
+    {
+      "slug": "gloves-000000004446",
+      "makeshopId": "000000004446",
+      "brandSlug": "hestra",
+      "name": "【HESTRA】へストラ 【Hand Cuff】ハンドカフ 91881 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
+      "priceJpy": 1870,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004446/ct299/page1/order/",
+      "updatedAt": "2026-10-08T22:51:58.544Z"
+    },
+    {
+      "slug": "gloves-000000004223",
+      "makeshopId": "000000004223",
+      "brandSlug": "ebs",
+      "name": "【eb's】エビス 【GLOVE BAND FAT】グローブバンドファット GLOVES グローブ 紛失防止 2026/2027 スノーボード",
+      "priceJpy": 1430,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004223/ct299/page1/order/",
+      "updatedAt": "2026-09-13T20:18:34.385Z"
+    },
+    {
       "slug": "gloves-000000004445",
       "makeshopId": "000000004445",
       "brandSlug": "hestra",
@@ -122,15 +149,6 @@
       "updatedAt": "2026-12-27T21:52:37.521Z"
     },
     {
-      "slug": "gloves-000000004223",
-      "makeshopId": "000000004223",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【GLOVE BAND FAT】グローブバンドファット GLOVES グローブ 紛失防止 2026/2027 スノーボード",
-      "priceJpy": 1430,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004223/ct299/page1/order/",
-      "updatedAt": "2026-09-13T20:18:34.385Z"
-    },
-    {
       "slug": "gloves-000000004851",
       "makeshopId": "000000004851",
       "brandSlug": "green-clothing",
@@ -138,15 +156,6 @@
       "priceJpy": 16940,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004851/ct299/page1/order/",
       "updatedAt": "2026-12-26T21:22:25.551Z"
-    },
-    {
-      "slug": "gloves-000000004446",
-      "makeshopId": "000000004446",
-      "brandSlug": "hestra",
-      "name": "【HESTRA】へストラ 【Hand Cuff】ハンドカフ 91881 グローブ 手袋 登山 / バックカントリー / スキー / スノーボード",
-      "priceJpy": 1870,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004446/ct299/page1/order/",
-      "updatedAt": "2026-10-08T22:51:58.544Z"
     },
     {
       "slug": "gloves-000000004789",
@@ -219,15 +228,6 @@
       "priceJpy": 18040,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004759/ct299/page1/order/",
       "updatedAt": "2026-12-05T00:37:10.822Z"
-    },
-    {
-      "slug": "gloves-000000004192",
-      "makeshopId": "000000004192",
-      "brandSlug": "ebs",
-      "name": "【eb's】エビス 【GLOVE BAND】グローブバンド GLOVES グローブ 紛失防止 2026/2027 スノーボード",
-      "priceJpy": 1100,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004192/ct299/page1/order/",
-      "updatedAt": "2026-09-13T20:18:34.385Z"
     },
     {
       "slug": "gloves-000000004310",
@@ -1287,5 +1287,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-31T23:08:38.066Z"
+  "syncedAt": "2027-01-01T23:14:41.632Z"
 }

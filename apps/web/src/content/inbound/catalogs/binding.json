@@ -137,6 +137,15 @@
   ],
   "products": [
     {
+      "slug": "binding-000000004508",
+      "makeshopId": "000000004508",
+      "brandSlug": "spark-r-d",
+      "name": "【SPARK R&D】 スパーク 【Arc Asym Rip ‘N’ Flip Highbacks 】 アーク アシム ハイバック 26-27 バインディング スノーボード スプリットボード",
+      "priceJpy": 12650,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000004508/ct296/page1/order/",
+      "updatedAt": "2026-10-18T20:04:31.347Z"
+    },
+    {
       "slug": "binding-000000002823",
       "makeshopId": "000000002823",
       "brandSlug": "spark-r-d",
@@ -243,15 +252,6 @@
       "priceJpy": 66000,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000004827/ct296/page1/order/",
       "updatedAt": "2026-12-22T00:01:43.212Z"
-    },
-    {
-      "slug": "binding-000000004508",
-      "makeshopId": "000000004508",
-      "brandSlug": "spark-r-d",
-      "name": "【SPARK R&D】 スパーク 【Arc Asym Rip ‘N’ Flip Highbacks 】 アーク アシム ハイバック 26-27 バインディング スノーボード スプリットボード",
-      "priceJpy": 12650,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000004508/ct296/page1/order/",
-      "updatedAt": "2026-10-18T20:04:31.347Z"
     },
     {
       "slug": "binding-000000004816",
@@ -2499,5 +2499,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-31T23:08:32.128Z"
+  "syncedAt": "2027-01-01T23:14:35.359Z"
 }

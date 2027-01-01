@@ -5,7 +5,7 @@
     "title": "Sale",
     "titleJa": "SALE",
     "shopCategoryUrl": "https://www.spray166.shop/shopbrand/I61093/",
-    "totalProducts": 189
+    "totalProducts": 188
   },
   "brands": [],
   "products": [
@@ -1150,15 +1150,6 @@
       "name": "【oran'ge】 オレンジ 【SHUTTLE BOARD BAG】 シャトルボードバッグ / トラベルバッグ / スキー / スノーボード / ボードケース / #200103",
       "priceJpy": 15840,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003485/I61093/page1/order/",
-      "updatedAt": "2026-05-29T06:08:35.490Z"
-    },
-    {
-      "slug": "sale-000000003488",
-      "makeshopId": "000000003488",
-      "brandSlug": "orange",
-      "name": "【oran'ge】 オレンジ 【FLEECE TROOPER HAT】 フリーストルーパーハット / フライトキャップ / パイロットキャップ / スキー / スノーボード / 帽子",
-      "priceJpy": 3872,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003488/I61093/page1/order/",
       "updatedAt": "2026-05-29T06:08:35.490Z"
     },
     {
@@ -5642,5 +5633,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-31T23:09:01.541Z"
+  "syncedAt": "2027-01-01T23:15:01.899Z"
 }

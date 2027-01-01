@@ -10,6 +10,15 @@
   "brands": [],
   "products": [
     {
+      "slug": "skateboard-parts-000000003786",
+      "makeshopId": "000000003786",
+      "brandSlug": "independent",
+      "name": "【INDEPENDENT】 インディペンデント 【139 STAGE 11 FORGED HOLLOW SILVER TRUCKS】 スケートボード トラック 139",
+      "priceJpy": 9900,
+      "shopUrl": "https://www.spray166.shop/shopdetail/000000003786/ct307/page1/order/",
+      "updatedAt": "2026-05-29T06:08:32.598Z"
+    },
+    {
       "slug": "skateboard-parts-000000004199",
       "makeshopId": "000000004199",
       "brandSlug": "zulu-wheels",
@@ -35,15 +44,6 @@
       "priceJpy": 9240,
       "shopUrl": "https://www.spray166.shop/shopdetail/000000003794/ct307/page1/order/",
       "updatedAt": "2026-11-17T01:33:55.143Z"
-    },
-    {
-      "slug": "skateboard-parts-000000003786",
-      "makeshopId": "000000003786",
-      "brandSlug": "independent",
-      "name": "【INDEPENDENT】 インディペンデント 【139 STAGE 11 FORGED HOLLOW SILVER TRUCKS】 スケートボード トラック 139",
-      "priceJpy": 9900,
-      "shopUrl": "https://www.spray166.shop/shopdetail/000000003786/ct307/page1/order/",
-      "updatedAt": "2026-05-29T06:08:32.598Z"
     },
     {
       "slug": "skateboard-parts-000000004200",
@@ -1390,5 +1390,5 @@
       ]
     }
   },
-  "syncedAt": "2026-12-31T23:08:56.088Z"
+  "syncedAt": "2027-01-01T23:14:55.777Z"
 }
